@@ -1,0 +1,21 @@
+topic,evidence,decision
+Reporting periods,2020 policy/pandemic disruption; earlier reporting differs,Use 2021 onward for primary diagnosis and priority analysis; compare forecasting histories.
+Geographic data,89.19% coordinates within screening bounds,Use fixed projected grids; retain unmapped records for citywide analysis.
+Count outcomes,"[{'outcome': 'pedestrian_injuries', 'zero_pct': 91.294, 'variance_mean': 1.015}, {'outcome': 'cyclist_injuries', 'zero_pct': 94.982, 'variance_mean': 0.982}, {'outcome': 'motorist_injuries', 'zero_pct': 75.648, 'variance_mean': 1.774}]",Compare count models; use binary occurrence as a separate supplementary outcome.
+Historical ranking,2023 top-25 validation: Injury burden,Freeze historical strategy before evaluating model-based priorities.
+Training-size sensitivity cyclist_injuries,"25,000 to 214,446 records; MAE 0.09181 to 0.09241",Report sample-size sensitivity on development data; retain the prespecified large training cap and evaluate the refit separately.
+Training-size sensitivity motorist_injuries,"25,000 to 214,446 records; MAE 0.46524 to 0.45452",Report sample-size sensitivity on development data; retain the prespecified large training cap and evaluate the refit separately.
+Training-size sensitivity pedestrian_injuries,"25,000 to 214,446 records; MAE 0.08351 to 0.07852",Report sample-size sensitivity on development data; retain the prespecified large training cap and evaluate the refit separately.
+Diagnostic pedestrian_injuries,Random forest; Interactions; validation deviance 0.1685,Report all family tests; unstable refits are rejected without selecting a replacement on test data.
+Diagnostic cyclist_injuries,Random forest; Context + factors; validation deviance 0.2684,Report all family tests; unstable refits are rejected without selecting a replacement on test data.
+Diagnostic motorist_injuries,Random forest; Interactions; validation deviance 0.9065,Report all family tests; unstable refits are rejected without selecting a replacement on test data.
+Forecast cyclist_injuries,SVR; Trends; history from 2017; validation MAE 0.4619,Freeze selected model and parameters.
+Forecast pedestrian_injuries,SVR; Rolling history; history from 2022; validation MAE 0.7188,Freeze selected model and parameters.
+Forecast motorist_injuries,Boosting; Rolling history; history from 2017; validation MAE 2.1154,Freeze selected model and parameters.
+Forecast acceptance pedestrian_injuries,skill=-0.018; capture gain=-0.005; delay skill=-0.019; coverage=0.896,Retain historical priorities; report forecasting limitations.
+Forecast acceptance cyclist_injuries,skill=0.031; capture gain=-0.007; delay skill=0.029; coverage=0.902,Retain historical priorities; report forecasting limitations.
+Forecast acceptance motorist_injuries,skill=-0.016; capture gain=0.001; delay skill=-0.019; coverage=0.890,Retain historical priorities; report forecasting limitations.
+Revision protocol,2024–2026 results previously inspected,All revised tests are retrospective; no claim of untouched evaluation.
+Sparse interaction estimates,Original near-separated coefficients,Use supported main effects; report interaction support separately.
+Road-user involvement,Vehicle identity can proxy involvement,Compare matched samples with vehicle identity and related proxies removed.
+Community priorities,Overall burden may overlook vulnerable users,Compare deduplicated equal-capacity allocations and road-user coverage.

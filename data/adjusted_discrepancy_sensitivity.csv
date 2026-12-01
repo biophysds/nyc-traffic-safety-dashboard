@@ -1,0 +1,205 @@
+split,target,term,original_log_ratio,consistent_log_ratio,sign_agrees,n
+development,pedestrian_injuries,C(time_band)[T.Morning],0.5365670755651353,0.5392779437718469,True,304442
+development,pedestrian_injuries,C(time_band)[T.Midday],0.5683286673651078,0.5708938952674358,True,304442
+development,pedestrian_injuries,C(time_band)[T.Afternoon],0.7876683553326908,0.7923311359329804,True,304442
+development,pedestrian_injuries,C(time_band)[T.Evening],0.6339336997609513,0.641165721386884,True,304442
+development,pedestrian_injuries,"C(weekday, Treatment(reference=0))[T.1]",-0.02069690243592162,-0.016625573671263695,True,304442
+development,pedestrian_injuries,"C(weekday, Treatment(reference=0))[T.2]",0.03435024686523107,0.036862889732578855,True,304442
+development,pedestrian_injuries,"C(weekday, Treatment(reference=0))[T.3]",0.01973577218225473,0.020863219021690832,True,304442
+development,pedestrian_injuries,"C(weekday, Treatment(reference=0))[T.4]",-0.0223619751785369,-0.02327899538995025,True,304442
+development,pedestrian_injuries,"C(weekday, Treatment(reference=0))[T.5]",-0.20592759252574927,-0.208120287279084,True,304442
+development,pedestrian_injuries,"C(weekday, Treatment(reference=0))[T.6]",-0.2647647162549528,-0.26858917143514965,True,304442
+development,pedestrian_injuries,"C(month, Treatment(reference=1))[T.2]",-0.08132001970435768,-0.07981659271006376,True,304442
+development,pedestrian_injuries,"C(month, Treatment(reference=1))[T.3]",-0.0815644754217629,-0.07916478580513225,True,304442
+development,pedestrian_injuries,"C(month, Treatment(reference=1))[T.4]",-0.15764706376036602,-0.1499046544670255,True,304442
+development,pedestrian_injuries,"C(month, Treatment(reference=1))[T.5]",-0.14650569483962333,-0.13658380935171516,True,304442
+development,pedestrian_injuries,"C(month, Treatment(reference=1))[T.6]",-0.21144571526624997,-0.19811667222424806,True,304442
+development,pedestrian_injuries,"C(month, Treatment(reference=1))[T.7]",-0.16873556162488912,-0.15829034549369314,True,304442
+development,pedestrian_injuries,"C(month, Treatment(reference=1))[T.8]",-0.1892267194530482,-0.17229751374971447,True,304442
+development,pedestrian_injuries,"C(month, Treatment(reference=1))[T.9]",-0.04522821008499954,-0.035493425950030695,True,304442
+development,pedestrian_injuries,"C(month, Treatment(reference=1))[T.10]",0.10170941598391439,0.11280402150660702,True,304442
+development,pedestrian_injuries,"C(month, Treatment(reference=1))[T.11]",0.10582562661951664,0.11426630306156496,True,304442
+development,pedestrian_injuries,"C(month, Treatment(reference=1))[T.12]",0.17841689780214817,0.18306377636365784,True,304442
+development,pedestrian_injuries,C(borough)[T.BRONX],0.4123518100448299,0.4173902417816909,True,304442
+development,pedestrian_injuries,C(borough)[T.BROOKLYN],0.34822031098201917,0.35412424877521764,True,304442
+development,pedestrian_injuries,C(borough)[T.MANHATTAN],0.6310622196218199,0.6325040149488699,True,304442
+development,pedestrian_injuries,C(borough)[T.QUEENS],0.1965089875545325,0.19964200430305779,True,304442
+development,pedestrian_injuries,C(borough)[T.STATEN ISLAND],-0.09739870829518635,-0.10454204924588478,True,304442
+development,pedestrian_injuries,veh_truck,-1.0355465681227103,-1.0451511171601964,True,304442
+development,pedestrian_injuries,veh_bicycle,-0.7617632840600739,-0.6719504163938422,True,304442
+development,pedestrian_injuries,veh_bus,-0.8374645681456074,-0.8483957034590222,True,304442
+development,pedestrian_injuries,veh_motorcycle,-0.6705048719743494,-0.6857011962519206,True,304442
+development,pedestrian_injuries,fac_yield,1.0312050720251817,1.0497966276887416,True,304442
+development,pedestrian_injuries,fac_speed,-0.43982849692647197,-0.4361151850828097,True,304442
+development,pedestrian_injuries,fac_distraction,-0.09934433222233963,-0.08900813504922617,True,304442
+development,pedestrian_injuries,fac_turn_lane,-1.4756527381888538,-1.4692295619239304,True,304442
+development,cyclist_injuries,C(time_band)[T.Morning],0.06976294250348024,-0.000956298949423888,False,304442
+development,cyclist_injuries,C(time_band)[T.Midday],0.042847974655047284,-0.014061761430361922,False,304442
+development,cyclist_injuries,C(time_band)[T.Afternoon],0.04464817301850857,-0.0063810094850367365,False,304442
+development,cyclist_injuries,C(time_band)[T.Evening],0.011308659225264054,0.012693727025062825,True,304442
+development,cyclist_injuries,"C(weekday, Treatment(reference=0))[T.1]",-0.006770795455026178,-0.0012152394509387238,True,304442
+development,cyclist_injuries,"C(weekday, Treatment(reference=0))[T.2]",0.007148635768607324,0.007005422864868318,True,304442
+development,cyclist_injuries,"C(weekday, Treatment(reference=0))[T.3]",0.009264321740553652,0.00023717447111899076,True,304442
+development,cyclist_injuries,"C(weekday, Treatment(reference=0))[T.4]",0.020898160443990687,0.010755857020029156,True,304442
+development,cyclist_injuries,"C(weekday, Treatment(reference=0))[T.5]",-0.020388905839100368,-0.012573917776057783,True,304442
+development,cyclist_injuries,"C(weekday, Treatment(reference=0))[T.6]",-0.02087013055931912,-0.0180734168952084,True,304442
+development,cyclist_injuries,"C(month, Treatment(reference=1))[T.2]",-0.0682037423012789,-0.07422534530039403,True,304442
+development,cyclist_injuries,"C(month, Treatment(reference=1))[T.3]",0.010482574230631226,-0.00931470877524391,False,304442
+development,cyclist_injuries,"C(month, Treatment(reference=1))[T.4]",-0.05923577991684592,-0.029200504744641437,True,304442
+development,cyclist_injuries,"C(month, Treatment(reference=1))[T.5]",-0.05640179279934843,-0.0331849100723896,True,304442
+development,cyclist_injuries,"C(month, Treatment(reference=1))[T.6]",-0.017768277905212116,0.012682936406328458,False,304442
+development,cyclist_injuries,"C(month, Treatment(reference=1))[T.7]",-0.018613703533820004,0.012040808041781039,False,304442
+development,cyclist_injuries,"C(month, Treatment(reference=1))[T.8]",-0.028157856876873888,0.0016755010737160674,False,304442
+development,cyclist_injuries,"C(month, Treatment(reference=1))[T.9]",-0.05900377643595486,-0.033276236416444484,True,304442
+development,cyclist_injuries,"C(month, Treatment(reference=1))[T.10]",-0.02840265078484816,-0.014065985056077507,True,304442
+development,cyclist_injuries,"C(month, Treatment(reference=1))[T.11]",-0.009066648391285256,0.015208496886810733,False,304442
+development,cyclist_injuries,"C(month, Treatment(reference=1))[T.12]",-0.02471233597740663,-0.0014735405496623423,True,304442
+development,cyclist_injuries,C(borough)[T.BRONX],-0.03453749684548961,0.029687526856140685,False,304442
+development,cyclist_injuries,C(borough)[T.BROOKLYN],0.07688843466555426,0.11462129666905996,True,304442
+development,cyclist_injuries,C(borough)[T.MANHATTAN],0.08581051604712227,-0.01813640933235437,False,304442
+development,cyclist_injuries,C(borough)[T.QUEENS],-0.022324037715129755,0.058041494940633764,False,304442
+development,cyclist_injuries,C(borough)[T.STATEN ISLAND],0.08058221091711645,0.028638676091010784,True,304442
+development,cyclist_injuries,veh_truck,-0.0410496137412235,-0.03883434501220427,True,304442
+development,cyclist_injuries,veh_bicycle,5.442347299443867,5.701313875212079,True,304442
+development,cyclist_injuries,veh_bus,-0.00854095655950425,-0.01779340956482558,True,304442
+development,cyclist_injuries,veh_motorcycle,-0.005616934976997352,-0.06249246692006005,True,304442
+development,cyclist_injuries,fac_yield,0.12981239947727702,0.13770026739789745,True,304442
+development,cyclist_injuries,fac_speed,-0.10095642832869635,-0.0047054013581990075,True,304442
+development,cyclist_injuries,fac_distraction,0.0712616403531332,0.08917174213180393,True,304442
+development,cyclist_injuries,fac_turn_lane,-0.06772150321174529,-0.0022350253558009042,True,304442
+development,motorist_injuries,C(time_band)[T.Morning],-0.18874014227936625,-0.18519686119859768,True,304442
+development,motorist_injuries,C(time_band)[T.Midday],-0.12072117127097613,-0.11580707578429691,True,304442
+development,motorist_injuries,C(time_band)[T.Afternoon],-0.050483577363508544,-0.04244526060982767,True,304442
+development,motorist_injuries,C(time_band)[T.Evening],0.13090532682412936,0.13668779575856524,True,304442
+development,motorist_injuries,"C(weekday, Treatment(reference=0))[T.1]",0.014861285913480805,0.017575680508092956,True,304442
+development,motorist_injuries,"C(weekday, Treatment(reference=0))[T.2]",0.021655493280817423,0.02333795863944812,True,304442
+development,motorist_injuries,"C(weekday, Treatment(reference=0))[T.3]",-0.005087303062316515,-0.0039013748412796805,True,304442
+development,motorist_injuries,"C(weekday, Treatment(reference=0))[T.4]",-0.0039566481506710304,-0.003891871136101867,True,304442
+development,motorist_injuries,"C(weekday, Treatment(reference=0))[T.5]",0.07844369700148668,0.07753491078889116,True,304442
+development,motorist_injuries,"C(weekday, Treatment(reference=0))[T.6]",0.11249957352484119,0.11127054062308261,True,304442
+development,motorist_injuries,"C(month, Treatment(reference=1))[T.2]",0.0590640756880777,0.05966700789193646,True,304442
+development,motorist_injuries,"C(month, Treatment(reference=1))[T.3]",0.12579099353358658,0.12876174313797042,True,304442
+development,motorist_injuries,"C(month, Treatment(reference=1))[T.4]",0.1768324390248734,0.18052622668252089,True,304442
+development,motorist_injuries,"C(month, Treatment(reference=1))[T.5]",0.18554936950023568,0.1935281719344749,True,304442
+development,motorist_injuries,"C(month, Treatment(reference=1))[T.6]",0.2096166929269107,0.21802422843151506,True,304442
+development,motorist_injuries,"C(month, Treatment(reference=1))[T.7]",0.25607974191824356,0.2664773174411231,True,304442
+development,motorist_injuries,"C(month, Treatment(reference=1))[T.8]",0.2448255898170632,0.2544521386212126,True,304442
+development,motorist_injuries,"C(month, Treatment(reference=1))[T.9]",0.19739160056170826,0.2057517788191386,True,304442
+development,motorist_injuries,"C(month, Treatment(reference=1))[T.10]",0.16314855631264366,0.17096017780598338,True,304442
+development,motorist_injuries,"C(month, Treatment(reference=1))[T.11]",0.17061986161584497,0.17648260149337594,True,304442
+development,motorist_injuries,"C(month, Treatment(reference=1))[T.12]",0.15413811194854887,0.1577235350560836,True,304442
+development,motorist_injuries,C(borough)[T.BRONX],-0.34410099411372774,-0.3424498418113585,True,304442
+development,motorist_injuries,C(borough)[T.BROOKLYN],-0.32541219964706525,-0.321536350185436,True,304442
+development,motorist_injuries,C(borough)[T.MANHATTAN],-0.7254251059694571,-0.7156802171098615,True,304442
+development,motorist_injuries,C(borough)[T.QUEENS],-0.342241535204714,-0.3423904507461324,True,304442
+development,motorist_injuries,C(borough)[T.STATEN ISLAND],-0.25422796643854756,-0.2607098531852584,True,304442
+development,motorist_injuries,veh_truck,-0.046746008174274024,-0.05573697036469688,True,304442
+development,motorist_injuries,veh_bicycle,-2.695335004293633,-2.661502177285998,True,304442
+development,motorist_injuries,veh_bus,0.20706284720723755,0.19818268353518345,True,304442
+development,motorist_injuries,veh_motorcycle,0.7120064556846079,0.6954086567475974,True,304442
+development,motorist_injuries,fac_yield,0.2709751939840829,0.2858886830749303,True,304442
+development,motorist_injuries,fac_speed,0.5636574654263111,0.5684679152936281,True,304442
+development,motorist_injuries,fac_distraction,0.1544628775263616,0.1616994440809768,True,304442
+development,motorist_injuries,fac_turn_lane,-0.15883582549758116,-0.1560552186050212,True,304442
+test replication,pedestrian_injuries,C(time_band)[T.Morning],0.5025531358429571,0.5102987816010881,True,172252
+test replication,pedestrian_injuries,C(time_band)[T.Midday],0.5826447864446409,0.5898342930620091,True,172252
+test replication,pedestrian_injuries,C(time_band)[T.Afternoon],0.7270568235375624,0.7382727993706171,True,172252
+test replication,pedestrian_injuries,C(time_band)[T.Evening],0.5963513173522504,0.601661376778742,True,172252
+test replication,pedestrian_injuries,"C(weekday, Treatment(reference=0))[T.1]",0.06736154980389764,0.07004304072485958,True,172252
+test replication,pedestrian_injuries,"C(weekday, Treatment(reference=0))[T.2]",0.09531619033151728,0.09528455796855331,True,172252
+test replication,pedestrian_injuries,"C(weekday, Treatment(reference=0))[T.3]",0.04207713765916406,0.04687573740580757,True,172252
+test replication,pedestrian_injuries,"C(weekday, Treatment(reference=0))[T.4]",0.02652497381451053,0.02910443763764578,True,172252
+test replication,pedestrian_injuries,"C(weekday, Treatment(reference=0))[T.5]",-0.14837941022495277,-0.1518669518032913,True,172252
+test replication,pedestrian_injuries,"C(weekday, Treatment(reference=0))[T.6]",-0.28185935262190065,-0.28134021678936233,True,172252
+test replication,pedestrian_injuries,"C(month, Treatment(reference=1))[T.2]",-0.05648661477740427,-0.05466659387979708,True,172252
+test replication,pedestrian_injuries,"C(month, Treatment(reference=1))[T.3]",-0.12592996246945315,-0.12295090814522433,True,172252
+test replication,pedestrian_injuries,"C(month, Treatment(reference=1))[T.4]",-0.17122954523689382,-0.1671618885133941,True,172252
+test replication,pedestrian_injuries,"C(month, Treatment(reference=1))[T.5]",-0.21346701953398162,-0.20587800216588317,True,172252
+test replication,pedestrian_injuries,"C(month, Treatment(reference=1))[T.6]",-0.26568830877380195,-0.25468768664798225,True,172252
+test replication,pedestrian_injuries,"C(month, Treatment(reference=1))[T.7]",-0.31057281251613544,-0.2928647727807978,True,172252
+test replication,pedestrian_injuries,"C(month, Treatment(reference=1))[T.8]",-0.301194628203768,-0.28446935492587133,True,172252
+test replication,pedestrian_injuries,"C(month, Treatment(reference=1))[T.9]",-0.10602852675951333,-0.09080604376513596,True,172252
+test replication,pedestrian_injuries,"C(month, Treatment(reference=1))[T.10]",-0.013321626124717469,-0.003212891012518292,True,172252
+test replication,pedestrian_injuries,"C(month, Treatment(reference=1))[T.11]",0.03756544097106771,0.05048923743800776,True,172252
+test replication,pedestrian_injuries,"C(month, Treatment(reference=1))[T.12]",0.06687575328236506,0.07248923994797614,True,172252
+test replication,pedestrian_injuries,C(borough)[T.BRONX],0.5896347553394103,0.6001834317312935,True,172252
+test replication,pedestrian_injuries,C(borough)[T.BROOKLYN],0.46494414580071064,0.4742720056817257,True,172252
+test replication,pedestrian_injuries,C(borough)[T.MANHATTAN],0.7267554730382306,0.7292188439436604,True,172252
+test replication,pedestrian_injuries,C(borough)[T.QUEENS],0.3530483958955898,0.360301781430613,True,172252
+test replication,pedestrian_injuries,C(borough)[T.STATEN ISLAND],0.07189880564253404,0.06728596541720229,True,172252
+test replication,pedestrian_injuries,veh_truck,-0.9013264464148205,-0.9126291087710805,True,172252
+test replication,pedestrian_injuries,veh_bicycle,-0.8914027753219433,-0.8365596429118738,True,172252
+test replication,pedestrian_injuries,veh_bus,-0.7582351017355098,-0.769691724679504,True,172252
+test replication,pedestrian_injuries,veh_motorcycle,-0.6903921322638278,-0.6304005143321039,True,172252
+test replication,pedestrian_injuries,fac_yield,1.0976856149401046,1.1211930165677781,True,172252
+test replication,pedestrian_injuries,fac_speed,-0.5772231904108208,-0.5775465464192568,True,172252
+test replication,pedestrian_injuries,fac_distraction,-0.09556261688168145,-0.08364329361589232,True,172252
+test replication,pedestrian_injuries,fac_turn_lane,-1.5255969539577947,-1.5248695230547886,True,172252
+test replication,cyclist_injuries,C(time_band)[T.Morning],0.06810178914988477,0.016884326416447062,True,172252
+test replication,cyclist_injuries,C(time_band)[T.Midday],0.024994579870656154,-0.014949650389598354,False,172252
+test replication,cyclist_injuries,C(time_band)[T.Afternoon],0.05982858095369739,0.018337792947521803,True,172252
+test replication,cyclist_injuries,C(time_band)[T.Evening],0.035922019060826205,0.009200237899165513,True,172252
+test replication,cyclist_injuries,"C(weekday, Treatment(reference=0))[T.1]",-0.0651162863307666,-0.06353720879677653,True,172252
+test replication,cyclist_injuries,"C(weekday, Treatment(reference=0))[T.2]",-0.005807622112911167,-0.013063800745490224,True,172252
+test replication,cyclist_injuries,"C(weekday, Treatment(reference=0))[T.3]",-0.027751835734281124,-0.02605773451418942,True,172252
+test replication,cyclist_injuries,"C(weekday, Treatment(reference=0))[T.4]",0.007685884957593319,0.013935807982930676,True,172252
+test replication,cyclist_injuries,"C(weekday, Treatment(reference=0))[T.5]",0.008632343636856457,0.022953326627478572,True,172252
+test replication,cyclist_injuries,"C(weekday, Treatment(reference=0))[T.6]",-0.024116694608410816,-0.009182174563575602,True,172252
+test replication,cyclist_injuries,"C(month, Treatment(reference=1))[T.2]",-0.002993810479468159,-0.008427901741850888,True,172252
+test replication,cyclist_injuries,"C(month, Treatment(reference=1))[T.3]",0.03158054528399907,0.02737122342758847,True,172252
+test replication,cyclist_injuries,"C(month, Treatment(reference=1))[T.4]",0.04587833595056448,0.040640039730576005,True,172252
+test replication,cyclist_injuries,"C(month, Treatment(reference=1))[T.5]",-0.04165128146227256,0.012321350630228538,False,172252
+test replication,cyclist_injuries,"C(month, Treatment(reference=1))[T.6]",0.0270378185443186,0.05610377167475708,True,172252
+test replication,cyclist_injuries,"C(month, Treatment(reference=1))[T.7]",0.06071007753099259,0.07423848565935776,True,172252
+test replication,cyclist_injuries,"C(month, Treatment(reference=1))[T.8]",0.09854277697174556,0.09162528020674895,True,172252
+test replication,cyclist_injuries,"C(month, Treatment(reference=1))[T.9]",0.0743374101092899,0.08811280515831646,True,172252
+test replication,cyclist_injuries,"C(month, Treatment(reference=1))[T.10]",0.04502866162797674,0.06370293250789247,True,172252
+test replication,cyclist_injuries,"C(month, Treatment(reference=1))[T.11]",0.012365777525473319,0.04615741326975245,True,172252
+test replication,cyclist_injuries,"C(month, Treatment(reference=1))[T.12]",-0.013602588324837996,0.017706862816450935,False,172252
+test replication,cyclist_injuries,C(borough)[T.BRONX],0.1202790561137272,0.14160511205503262,True,172252
+test replication,cyclist_injuries,C(borough)[T.BROOKLYN],0.12517876158376512,0.1582961032987116,True,172252
+test replication,cyclist_injuries,C(borough)[T.MANHATTAN],0.043183112270363117,-0.01754426127089386,False,172252
+test replication,cyclist_injuries,C(borough)[T.QUEENS],0.13282692241473937,0.13908316823019273,True,172252
+test replication,cyclist_injuries,C(borough)[T.STATEN ISLAND],0.018514018140905107,0.013282487823581646,True,172252
+test replication,cyclist_injuries,veh_truck,-0.01894286848689436,-0.00811119324345614,True,172252
+test replication,cyclist_injuries,veh_bicycle,5.385864660165968,5.6098033180426885,True,172252
+test replication,cyclist_injuries,veh_bus,0.07556924491191573,0.09205199402444583,True,172252
+test replication,cyclist_injuries,veh_motorcycle,-0.12031292703255125,-0.1006774663813517,True,172252
+test replication,cyclist_injuries,fac_yield,0.14723945802435953,0.1474860237861679,True,172252
+test replication,cyclist_injuries,fac_speed,-0.18502242862072815,-0.12089218543988182,True,172252
+test replication,cyclist_injuries,fac_distraction,0.08503743312668993,0.09406268548523428,True,172252
+test replication,cyclist_injuries,fac_turn_lane,-0.030920828959850592,0.005156374845386301,False,172252
+test replication,motorist_injuries,C(time_band)[T.Morning],-0.15558232790706833,-0.15125075717802405,True,172252
+test replication,motorist_injuries,C(time_band)[T.Midday],-0.11323856891236461,-0.10850517127262843,True,172252
+test replication,motorist_injuries,C(time_band)[T.Afternoon],-0.03943572875089661,-0.03233552924744129,True,172252
+test replication,motorist_injuries,C(time_band)[T.Evening],0.08180683004931005,0.08430186414766633,True,172252
+test replication,motorist_injuries,"C(weekday, Treatment(reference=0))[T.1]",-0.003490120679055108,-0.003851927767898893,True,172252
+test replication,motorist_injuries,"C(weekday, Treatment(reference=0))[T.2]",0.012318312607785717,0.01227146426002639,True,172252
+test replication,motorist_injuries,"C(weekday, Treatment(reference=0))[T.3]",-0.03621520499478981,-0.035033166672400105,True,172252
+test replication,motorist_injuries,"C(weekday, Treatment(reference=0))[T.4]",-0.028034404618834774,-0.027128255706971683,True,172252
+test replication,motorist_injuries,"C(weekday, Treatment(reference=0))[T.5]",0.04058195814499599,0.03812838743659623,True,172252
+test replication,motorist_injuries,"C(weekday, Treatment(reference=0))[T.6]",0.07078642173128277,0.06896170714974395,True,172252
+test replication,motorist_injuries,"C(month, Treatment(reference=1))[T.2]",0.0333231943969686,0.03403558324541715,True,172252
+test replication,motorist_injuries,"C(month, Treatment(reference=1))[T.3]",0.055574326738841384,0.054697464071461,True,172252
+test replication,motorist_injuries,"C(month, Treatment(reference=1))[T.4]",0.06968228498759084,0.07092690547195535,True,172252
+test replication,motorist_injuries,"C(month, Treatment(reference=1))[T.5]",0.16044345470503935,0.1624446996634216,True,172252
+test replication,motorist_injuries,"C(month, Treatment(reference=1))[T.6]",0.1573491196783237,0.16845920148877253,True,172252
+test replication,motorist_injuries,"C(month, Treatment(reference=1))[T.7]",0.19471903124571963,0.21426752892986217,True,172252
+test replication,motorist_injuries,"C(month, Treatment(reference=1))[T.8]",0.22609232310831615,0.2423457568665649,True,172252
+test replication,motorist_injuries,"C(month, Treatment(reference=1))[T.9]",0.15988706353052087,0.17927647585242318,True,172252
+test replication,motorist_injuries,"C(month, Treatment(reference=1))[T.10]",0.1276303283269914,0.143632159122552,True,172252
+test replication,motorist_injuries,"C(month, Treatment(reference=1))[T.11]",0.08066031791525013,0.09190728258331532,True,172252
+test replication,motorist_injuries,"C(month, Treatment(reference=1))[T.12]",0.059790820718033114,0.06859121312015592,True,172252
+test replication,motorist_injuries,C(borough)[T.BRONX],-0.3209586022851376,-0.3130355398326585,True,172252
+test replication,motorist_injuries,C(borough)[T.BROOKLYN],-0.38572136738112905,-0.3788369404135381,True,172252
+test replication,motorist_injuries,C(borough)[T.MANHATTAN],-0.8162417865059207,-0.812695701683849,True,172252
+test replication,motorist_injuries,C(borough)[T.QUEENS],-0.3897588232473109,-0.3864652486082123,True,172252
+test replication,motorist_injuries,C(borough)[T.STATEN ISLAND],-0.4010415850031851,-0.40819675447733483,True,172252
+test replication,motorist_injuries,veh_truck,0.14466744861168063,0.13502923555868243,True,172252
+test replication,motorist_injuries,veh_bicycle,-2.96518192696308,-2.992195159396766,True,172252
+test replication,motorist_injuries,veh_bus,0.20549749662868527,0.19545958661109425,True,172252
+test replication,motorist_injuries,veh_motorcycle,0.4612997197230979,0.537239301994148,True,172252
+test replication,motorist_injuries,fac_yield,0.11905077985775218,0.1403663979405657,True,172252
+test replication,motorist_injuries,fac_speed,0.5487293407957553,0.5592345177551363,True,172252
+test replication,motorist_injuries,fac_distraction,0.15082942731364948,0.15953668900716628,True,172252
+test replication,motorist_injuries,fac_turn_lane,-0.027485292128074056,-0.024783267515450413,True,172252

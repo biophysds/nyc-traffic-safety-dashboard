@@ -1,0 +1,3684 @@
+original,category,records,field
+"""lime mope",other,1,vehicle_1
+.,other,1,vehicle_1
+0,other,1,vehicle_1
+0000,other,1,vehicle_1
+1,other,3,vehicle_1
+10 paaseng,other,1,vehicle_1
+100th truc,other,1,vehicle_1
+11-va,other,1,vehicle_1
+11111,other,1,vehicle_1
+12 pa,other,2,vehicle_1
+12 passage,other,1,vehicle_1
+12 passeng,other,1,vehicle_1
+13,other,1,vehicle_1
+15 pa,other,3,vehicle_1
+18 wh,other,1,vehicle_1
+18 wheeler,other,3,vehicle_1
+197209,other,1,vehicle_1
+1c,other,1,vehicle_1
+1s,other,1,vehicle_1
+2 doo,other,1,vehicle_1
+2 dr,passenger,1,vehicle_1
+2 dr sedan,passenger,3353,vehicle_1
+2 ton,other,1,vehicle_1
+2 whe,other,1,vehicle_1
+2 wheel sc,other,1,vehicle_1
+2- to,other,1,vehicle_1
+2000,other,1,vehicle_1
+2015,other,1,vehicle_1
+250-3,other,1,vehicle_1
+26 ft,other,1,vehicle_1
+3 doo,other,1,vehicle_1
+3 whe,other,3,vehicle_1
+3-door,other,370,vehicle_1
+3-whe,other,2,vehicle_1
+315 e,other,1,vehicle_1
+35 ft,other,1,vehicle_1
+3dc-,other,1,vehicle_1
+3door,other,1,vehicle_1
+4,other,1,vehicle_1
+4 axe,other,1,vehicle_1
+4 door,other,1,vehicle_1
+4 dr sedan,passenger,60593,vehicle_1
+4 run,other,1,vehicle_1
+4d,other,3,vehicle_1
+4door,other,2,vehicle_1
+4dr,other,2,vehicle_1
+4ds,other,3,vehicle_1
+4dsd,other,4,vehicle_1
+4sedn,other,1,vehicle_1
+4whee,other,1,vehicle_1
+5,other,2,vehicle_1
+50cc mini,other,1,vehicle_1
+50cc scoot,other,2,vehicle_1
+5x8 t,other,1,vehicle_1
+7,other,1,vehicle_1
+7532433,other,1,vehicle_1
+985,other,1,vehicle_1
+994,other,1,vehicle_1
+997,other,1,vehicle_1
+999,other,1,vehicle_1
+9999,other,1,vehicle_1
+99999,other,1,vehicle_1
+?omme,other,1,vehicle_1
+a,other,8,vehicle_1
+"a,n",other,1,vehicle_1
+a-one,other,1,vehicle_1
+abula,other,1,vehicle_1
+abulance,other,2,vehicle_1
+acces,other,6,vehicle_1
+access a r,other,2,vehicle_1
+access a ride,other,1,vehicle_1
+access ride van,van,1,vehicle_1
+access-a-r,other,2,vehicle_1
+access-a-ride,other,2,vehicle_1
+access-aride bus,bus,1,vehicle_1
+aeria,other,1,vehicle_1
+all terrai,other,1,vehicle_1
+all-terrain vehicle,other,12,vehicle_1
+almbulance,other,1,vehicle_1
+amabu,other,1,vehicle_1
+amazon del,other,1,vehicle_1
+amazon tru,other,2,vehicle_1
+amazon van,van,1,vehicle_1
+amb,other,58,vehicle_1
+ambalance,other,1,vehicle_1
+ambu,other,120,vehicle_1
+ambukance,other,1,vehicle_1
+ambul,other,557,vehicle_1
+ambulace,other,3,vehicle_1
+ambulance,other,8481,vehicle_1
+ambulance`,other,1,vehicle_1
+ambulances,other,1,vehicle_1
+ambulane,other,3,vehicle_1
+ambulanve,other,1,vehicle_1
+ambulence,other,9,vehicle_1
+ambulette,other,10,vehicle_1
+amdu,other,1,vehicle_1
+amubulance,other,1,vehicle_1
+amulance,other,2,vehicle_1
+animal drawn conveyance,other,1,vehicle_1
+aport,other,1,vehicle_1
+app,other,2,vehicle_1
+appor,other,3,vehicle_1
+armor,other,1,vehicle_1
+armored truck,truck,375,vehicle_1
+army,other,1,vehicle_1
+asphalt pa,other,1,vehicle_1
+asphalt ro,other,1,vehicle_1
+attac,other,1,vehicle_1
+attechment,other,1,vehicle_1
+atv p,other,1,vehicle_1
+back,other,4,vehicle_1
+back hoe,other,1,vehicle_1
+backh,other,19,vehicle_1
+backhoe,other,4,vehicle_1
+backhoe lo,other,1,vehicle_1
+backhoe re,other,1,vehicle_1
+barri,other,1,vehicle_1
+bearcat,other,1,vehicle_1
+bed t,other,1,vehicle_1
+beverage truck,truck,316,vehicle_1
+bicyc,other,2,vehicle_1
+bicycle,bicycle,560,vehicle_1
+bicyclist,other,1615,vehicle_1
+bike,bicycle,18666,vehicle_1
+bk,other,2,vehicle_1
+bkhoe,other,1,vehicle_1
+black,other,1,vehicle_1
+black scooter,scooter,1,vehicle_1
+block,other,1,vehicle_1
+boat,other,1,vehicle_1
+bobca,other,8,vehicle_1
+bobcat,other,10,vehicle_1
+bobcat for,other,1,vehicle_1
+bobct,other,1,vehicle_1
+boom,other,2,vehicle_1
+boom lift,other,4,vehicle_1
+boom moped,motorcycle,1,vehicle_1
+box,other,7,vehicle_1
+box car,other,1,vehicle_1
+box h,other,1,vehicle_1
+box t,other,66,vehicle_1
+box truck,truck,27234,vehicle_1
+box trucking,truck,1,vehicle_1
+box van,van,1,vehicle_1
+boxtr,other,2,vehicle_1
+boxtruck,truck,1,vehicle_1
+bread truc,other,1,vehicle_1
+broom,other,1,vehicle_1
+bs,other,2,vehicle_1
+bsd,other,1,vehicle_1
+btm,other,1,vehicle_1
+bucke,other,2,vehicle_1
+bucket tru,other,2,vehicle_1
+bucketload,other,1,vehicle_1
+budge,other,2,vehicle_1
+bulk agriculture,other,81,vehicle_1
+bulld,other,5,vehicle_1
+bulldozer,other,4,vehicle_1
+bus,bus,39221,vehicle_1
+bus (omnib,bus,1,vehicle_1
+bus (omnibus),bus,829,vehicle_1
+c 1,other,1,vehicle_1
+c0mme,other,1,vehicle_1
+c1,other,22,vehicle_1
+c2,other,2,vehicle_1
+c3,other,4,vehicle_1
+cab,other,1,vehicle_1
+cabin,other,1,vehicle_1
+cadil,other,1,vehicle_1
+camp,other,1,vehicle_1
+camper tra,other,1,vehicle_1
+camper van,van,1,vehicle_1
+can,other,2,vehicle_1
+car c,other,1,vehicle_1
+car carrie,other,1,vehicle_1
+car/suv,suv,1,vehicle_1
+cargo,other,9,vehicle_1
+cargo van,van,8,vehicle_1
+carri,other,1,vehicle_1
+carriage,other,1,vehicle_1
+carrier,other,1,vehicle_1
+carry all,other,2159,vehicle_1
+carry on trailer,truck,1,vehicle_1
+cart,other,2,vehicle_1
+case,other,3,vehicle_1
+cat,other,2,vehicle_1
+cat 9,other,1,vehicle_1
+cat forkli,other,1,vehicle_1
+cat p,other,1,vehicle_1
+cat.,other,1,vehicle_1
+catapillar,other,1,vehicle_1
+cater,other,4,vehicle_1
+catip,other,1,vehicle_1
+cemen,other,11,vehicle_1
+cement mixer,other,10,vehicle_1
+cement tru,other,6,vehicle_1
+cement truck,truck,1,vehicle_1
+chart,other,1,vehicle_1
+charter bu,other,1,vehicle_1
+chassis &,other,1,vehicle_1
+chassis cab,other,1034,vehicle_1
+cherr,other,1,vehicle_1
+cherv,other,1,vehicle_1
+chev,other,2,vehicle_1
+chevr,other,1,vehicle_1
+chevrolet,other,1,vehicle_1
+chevrolet van,van,1,vehicle_1
+chevy,other,3,vehicle_1
+chevy expr,other,1,vehicle_1
+citi bike,other,1,vehicle_1
+city,other,9,vehicle_1
+city bus,bus,1,vehicle_1
+city of ne,other,2,vehicle_1
+city owned,other,2,vehicle_1
+city truck,truck,1,vehicle_1
+city vehic,other,1,vehicle_1
+citywide,other,1,vehicle_1
+cm,other,1,vehicle_1
+cmix,other,5,vehicle_1
+cmixer,other,1,vehicle_1
+cms-t,other,1,vehicle_1
+co,other,6,vehicle_1
+coach,other,1,vehicle_1
+coll,other,1,vehicle_1
+collection,other,1,vehicle_1
+columbia uni,other,1,vehicle_1
+com,other,86,vehicle_1
+com delive,other,1,vehicle_1
+com t,other,1,vehicle_1
+com trans,other,1,vehicle_1
+com v,other,1,vehicle_1
+comb,other,1,vehicle_1
+combinatio,other,1,vehicle_1
+comer,other,1,vehicle_1
+comercial,other,1,vehicle_1
+comix,other,1,vehicle_1
+comm,other,11,vehicle_1
+comm trail,other,1,vehicle_1
+comm van,van,1,vehicle_1
+comm.,other,1,vehicle_1
+comme,other,74,vehicle_1
+commer veh,other,1,vehicle_1
+commercial,other,82,vehicle_1
+commercial truck,truck,1,vehicle_1
+commercial type,other,1,vehicle_1
+commercial van,van,4,vehicle_1
+commerial,other,1,vehicle_1
+commerical,other,4,vehicle_1
+commericia,other,1,vehicle_1
+commm,other,1,vehicle_1
+commmerical,other,1,vehicle_1
+commu,other,1,vehicle_1
+comp skid steer,other,1,vehicle_1
+compact suv,suv,1,vehicle_1
+con e,other,1,vehicle_1
+con ed tru,other,3,vehicle_1
+concr,other,2,vehicle_1
+concrete mixer,other,531,vehicle_1
+const,other,13,vehicle_1
+constructi,other,2,vehicle_1
+construction,other,1,vehicle_1
+construction equip.,other,23,vehicle_1
+cont,other,1,vehicle_1
+conta,other,1,vehicle_1
+conti,other,1,vehicle_1
+contr,other,1,vehicle_1
+conve,other,1,vehicle_1
+convertible,other,4366,vehicle_1
+cot,other,1,vehicle_1
+coupe,other,1,vehicle_1
+couri,other,4,vehicle_1
+courier,other,8,vehicle_1
+courier van,van,1,vehicle_1
+cp,other,1,vehicle_1
+crane,other,14,vehicle_1
+crane boom,other,1,vehicle_1
+crf carria,other,1,vehicle_1
+cross,other,1,vehicle_1
+cushm,other,1,vehicle_1
+d,other,1,vehicle_1
+d/v wb,other,1,vehicle_1
+d1,other,5,vehicle_1
+d2,other,1,vehicle_1
+d3,other,3,vehicle_1
+dark color,other,1,vehicle_1
+deiv,other,1,vehicle_1
+del,other,1,vehicle_1
+del truck,truck,1,vehicle_1
+delie,other,1,vehicle_1
+deliv,other,77,vehicle_1
+delivery,taxi,12,vehicle_1
+delivery t,taxi,16,vehicle_1
+delivery truck,truck,566,vehicle_1
+delivery v,taxi,6,vehicle_1
+delivery van,taxi,2,vehicle_1
+delivry tr,other,1,vehicle_1
+delv,other,62,vehicle_1
+delv br,other,1,vehicle_1
+delv wh,other,1,vehicle_1
+delvi,other,1,vehicle_1
+delviery,other,1,vehicle_1
+dema-,other,1,vehicle_1
+dent and s,other,1,vehicle_1
+depar,other,1,vehicle_1
+department,other,1,vehicle_1
+dept tow t,other,1,vehicle_1
+dept van,van,1,vehicle_1
+dept van #,van,1,vehicle_1
+detached t,other,2,vehicle_1
+dhl t,other,1,vehicle_1
+diese,other,1,vehicle_1
+dilevery t,other,1,vehicle_1
+dirt,other,4,vehicle_1
+dirt bike,other,42,vehicle_1
+dirtb,other,2,vehicle_1
+dlr/transporter,other,31,vehicle_1
+dodge,other,3,vehicle_1
+dodge ram,other,2,vehicle_1
+dollar van,van,1,vehicle_1
+dolly,other,2,vehicle_1
+dos truck,truck,1,vehicle_1
+dot,other,2,vehicle_1
+dot equipm,other,1,vehicle_1
+dot r,other,1,vehicle_1
+dot t,other,1,vehicle_1
+dot truck,truck,2,vehicle_1
+dot vehicl,other,1,vehicle_1
+dp,other,1,vehicle_1
+drill rig,other,1,vehicle_1
+dsny,other,2,vehicle_1
+dsny sweeper,other,1,vehicle_1
+dsny truck,truck,1,vehicle_1
+dumb truck,truck,1,vehicle_1
+dump,truck,4759,vehicle_1
+dump truck,truck,39,vehicle_1
+dump trucks,truck,1,vehicle_1
+dump truk,truck,1,vehicle_1
+dumps,truck,3,vehicle_1
+dumpster t,truck,1,vehicle_1
+dumpt,truck,2,vehicle_1
+dumptruck,truck,1,vehicle_1
+e - b,other,1,vehicle_1
+e amb,other,2,vehicle_1
+e bik,other,8,vehicle_1
+e bike,bicycle,4,vehicle_1
+e bike uni,bicycle,1,vehicle_1
+e bike w p,bicycle,1,vehicle_1
+e com,other,2,vehicle_1
+e motorcyc,other,1,vehicle_1
+e one,other,1,vehicle_1
+e revel sc,other,1,vehicle_1
+e sco,other,2,vehicle_1
+e scooter,scooter,8,vehicle_1
+e skate bo,other,1,vehicle_1
+e tow,other,1,vehicle_1
+e- bi,other,1,vehicle_1
+e-350,other,1,vehicle_1
+e-bik,other,98,vehicle_1
+e-bike,bicycle,4412,vehicle_1
+e-bike (must have pedals),bicycle,428,vehicle_1
+e-mot,other,1,vehicle_1
+e-sco,other,111,vehicle_1
+e-scooter,scooter,2752,vehicle_1
+e-scooter (sitting),scooter,30,vehicle_1
+e-scooter (standing),scooter,482,vehicle_1
+e-skateboa,other,1,vehicle_1
+e-unicycle,other,1,vehicle_1
+e.m.s,other,1,vehicle_1
+e1,other,2,vehicle_1
+e3,other,1,vehicle_1
+e450,other,1,vehicle_1
+eamb,other,1,vehicle_1
+earth mover,other,1,vehicle_1
+east,other,1,vehicle_1
+ebike,other,8,vehicle_1
+ec3,other,1,vehicle_1
+ecom,other,1,vehicle_1
+econo,other,3,vehicle_1
+econoline,other,3,vehicle_1
+ele motorc,other,1,vehicle_1
+ele. unicy,other,1,vehicle_1
+elec.,other,1,vehicle_1
+elec. unic,other,1,vehicle_1
+elect,other,44,vehicle_1
+electric b,other,1,vehicle_1
+electric bike,other,1,vehicle_1
+electric c,other,1,vehicle_1
+electric m,other,7,vehicle_1
+electric moped,motorcycle,1,vehicle_1
+electric s,other,12,vehicle_1
+electric scooter,scooter,6,vehicle_1
+electronic,other,1,vehicle_1
+emergency,other,1,vehicle_1
+emi- trail,other,1,vehicle_1
+emrgn,other,1,vehicle_1
+ems,other,14,vehicle_1
+ems -bus,bus,1,vehicle_1
+ems a,other,2,vehicle_1
+ems ambula,other,2,vehicle_1
+ems ambulance,other,1,vehicle_1
+ems ambulence,other,1,vehicle_1
+ems b,other,1,vehicle_1
+ems bus,bus,8,vehicle_1
+ems fdny,other,1,vehicle_1
+ems fdny b,other,1,vehicle_1
+ems t,other,2,vehicle_1
+ems truck,truck,6,vehicle_1
+ems/van,van,1,vehicle_1
+emt ambula,other,2,vehicle_1
+enclosed body - nonremovable enclosure,other,12,vehicle_1
+enclosed body - removable enclosure,other,8,vehicle_1
+engin,other,2,vehicle_1
+engine 26,other,1,vehicle_1
+engine sp0,other,1,vehicle_1
+escavator,other,1,vehicle_1
+escooter,scooter,1,vehicle_1
+escooter s,scooter,1,vehicle_1
+esu rep,other,1,vehicle_1
+esu rescue,other,1,vehicle_1
+esu t,other,2,vehicle_1
+excav,other,5,vehicle_1
+excavator,other,7,vehicle_1
+f-250,other,1,vehicle_1
+f1,other,1,vehicle_1
+f15,other,1,vehicle_1
+f150xl pic,other,1,vehicle_1
+f550,other,12,vehicle_1
+f550 esu r,other,1,vehicle_1
+f650,other,1,vehicle_1
+farm,other,1,vehicle_1
+farm tractor,truck,4,vehicle_1
+farm vehicle,other,2,vehicle_1
+fd ambulan,other,2,vehicle_1
+fd fi,other,1,vehicle_1
+fd ladder,other,1,vehicle_1
+fd tr,other,3,vehicle_1
+fd truck,truck,1,vehicle_1
+fdny,other,158,vehicle_1
+fdny #226,other,1,vehicle_1
+fdny 245 e,other,1,vehicle_1
+fdny ambul,other,58,vehicle_1
+fdny ambulance,other,17,vehicle_1
+fdny chief,other,1,vehicle_1
+fdny ems,other,9,vehicle_1
+fdny ems t,other,1,vehicle_1
+fdny ems v,other,3,vehicle_1
+fdny ems#1,other,1,vehicle_1
+fdny emt,other,1,vehicle_1
+fdny eng. 73,other,1,vehicle_1
+fdny engin,other,7,vehicle_1
+fdny engine 168,other,1,vehicle_1
+fdny ferrara,other,1,vehicle_1
+fdny fire,other,37,vehicle_1
+fdny fire truck,truck,10,vehicle_1
+fdny firet,other,10,vehicle_1
+fdny firetruck,truck,1,vehicle_1
+fdny insur,other,1,vehicle_1
+fdny ladde,other,6,vehicle_1
+fdny ladder,other,1,vehicle_1
+fdny ladder 103,other,1,vehicle_1
+fdny ladder 117,other,1,vehicle_1
+fdny lader,other,1,vehicle_1
+fdny mecha,other,1,vehicle_1
+fdny truck,truck,47,vehicle_1
+fdny truck 154,truck,1,vehicle_1
+fdny utili,other,1,vehicle_1
+fdny vehic,other,2,vehicle_1
+fdny vehicle,other,1,vehicle_1
+fdny- fire,other,1,vehicle_1
+fdnytruckf,truck,1,vehicle_1
+fed e,other,3,vehicle_1
+fed ex tru,other,2,vehicle_1
+feder,other,1,vehicle_1
+fedex,other,5,vehicle_1
+fedex box,other,1,vehicle_1
+fedex truc,other,1,vehicle_1
+fedx,other,1,vehicle_1
+feig,other,1,vehicle_1
+fire,other,245,vehicle_1
+fire appar,other,4,vehicle_1
+fire apparatus,other,1,vehicle_1
+fire dept truck,truck,1,vehicle_1
+fire engin,other,16,vehicle_1
+fire engine,other,2,vehicle_1
+fire enginge,other,1,vehicle_1
+fire ladder,other,1,vehicle_1
+fire truck,truck,996,vehicle_1
+fire truvk,other,1,vehicle_1
+fire vehicle,other,179,vehicle_1
+firer,other,1,vehicle_1
+firet,other,59,vehicle_1
+firet truc,other,1,vehicle_1
+firetruck,truck,81,vehicle_1
+firtruck,truck,1,vehicle_1
+flat,other,28,vehicle_1
+flat bed,other,2729,vehicle_1
+flat bed t,other,1,vehicle_1
+flat bed truck,truck,79,vehicle_1
+flat rack,other,464,vehicle_1
+flat-,other,1,vehicle_1
+flat/,other,2,vehicle_1
+flatb,other,12,vehicle_1
+flatbed,other,7,vehicle_1
+flatbed fr,other,1,vehicle_1
+flatbed pi,other,1,vehicle_1
+flatbed to,other,2,vehicle_1
+flatbed truck,truck,1,vehicle_1
+fled,other,1,vehicle_1
+fleet,other,2,vehicle_1
+flywing mo,other,1,vehicle_1
+food,other,10,vehicle_1
+food cart,other,2,vehicle_1
+food trail,other,1,vehicle_1
+food truck,truck,5,vehicle_1
+for,other,1,vehicle_1
+ford,other,37,vehicle_1
+ford ambul,other,1,vehicle_1
+ford black van,van,1,vehicle_1
+ford couri,other,1,vehicle_1
+ford ec2,other,1,vehicle_1
+ford econo,other,1,vehicle_1
+ford f-150,other,1,vehicle_1
+ford f150,other,1,vehicle_1
+ford ff,other,1,vehicle_1
+ford pick gy,other,1,vehicle_1
+ford picku,other,1,vehicle_1
+ford sprin,other,2,vehicle_1
+ford trans,other,4,vehicle_1
+ford transit,other,1,vehicle_1
+ford van,van,6,vehicle_1
+fork,other,21,vehicle_1
+fork lift,other,21,vehicle_1
+fork-,other,1,vehicle_1
+forkl,other,47,vehicle_1
+forklift,other,45,vehicle_1
+forklift vehicle,other,1,vehicle_1
+forlift,other,1,vehicle_1
+fr`,other,1,vehicle_1
+fre,other,1,vehicle_1
+free,other,1,vehicle_1
+freig,other,24,vehicle_1
+freig delv,other,1,vehicle_1
+freight,other,4,vehicle_1
+freight fl,other,1,vehicle_1
+freight tr,other,3,vehicle_1
+freight va,other,1,vehicle_1
+freightlin,other,5,vehicle_1
+freigt van,van,1,vehicle_1
+frh,other,1,vehicle_1
+frht,other,3,vehicle_1
+frht trail,other,1,vehicle_1
+frieg,other,3,vehicle_1
+front,other,2,vehicle_1
+front load,other,1,vehicle_1
+front-load,other,1,vehicle_1
+frt,other,1,vehicle_1
+fuel,other,2,vehicle_1
+fusion,other,1,vehicle_1
+fuso,other,1,vehicle_1
+fuso truck,truck,1,vehicle_1
+g,other,1,vehicle_1
+g amb,other,2,vehicle_1
+g com,other,7,vehicle_1
+g psd,other,3,vehicle_1
+g scl,other,1,vehicle_1
+g sem,other,1,vehicle_1
+g spc,other,1,vehicle_1
+g tow,other,2,vehicle_1
+g1,other,1,vehicle_1
+g1`,other,1,vehicle_1
+g2,other,1,vehicle_1
+garba,other,37,vehicle_1
+garbage,other,1,vehicle_1
+garbage or refuse,other,2744,vehicle_1
+garbage st,other,1,vehicle_1
+garbage tr,other,36,vehicle_1
+garbage truck,truck,9,vehicle_1
+gas dirt b,other,1,vehicle_1
+gas mo ped,other,1,vehicle_1
+gas moped,motorcycle,7,vehicle_1
+gas powere,other,1,vehicle_1
+gas scoote,other,9,vehicle_1
+gator,other,8,vehicle_1
+gator 4x4,other,1,vehicle_1
+ge/sc,other,1,vehicle_1
+geico,other,4,vehicle_1
+gen ambul,other,1,vehicle_1
+glass rack,other,14,vehicle_1
+glben,other,4,vehicle_1
+gmc ecom,other,1,vehicle_1
+gmc pick up,truck,1,vehicle_1
+go kart,other,1,vehicle_1
+gokar,other,1,vehicle_1
+golf,other,15,vehicle_1
+golf car,other,1,vehicle_1
+golf cart,other,26,vehicle_1
+golfcart,other,1,vehicle_1
+gov owned,other,1,vehicle_1
+gov v,other,1,vehicle_1
+govenment,other,1,vehicle_1
+gover,other,4,vehicle_1
+goverment,other,1,vehicle_1
+government,other,10,vehicle_1
+govt,other,1,vehicle_1
+govt p/u t,other,1,vehicle_1
+govt.,other,1,vehicle_1
+grail,other,1,vehicle_1
+grain,other,4,vehicle_1
+gray,other,2,vehicle_1
+green,other,1,vehicle_1
+grumm,other,1,vehicle_1
+grumman ll,other,2,vehicle_1
+h carriage,other,1,vehicle_1
+h1,other,2,vehicle_1
+h3,other,1,vehicle_1
+hd,other,1,vehicle_1
+hd to,other,1,vehicle_1
+hdc,other,1,vehicle_1
+hearse,other,1,vehicle_1
+hearse (ambulance),other,11,vehicle_1
+heavy,other,2,vehicle_1
+heavy truc,other,1,vehicle_1
+hertz ram,other,1,vehicle_1
+hi ta,other,1,vehicle_1
+hi-lo,other,1,vehicle_1
+high,other,1,vehicle_1
+highl,other,1,vehicle_1
+hino,other,6,vehicle_1
+honda hrv,other,1,vehicle_1
+hopper,other,25,vehicle_1
+horse,other,8,vehicle_1
+horse carr,other,2,vehicle_1
+horse draw,other,1,vehicle_1
+horse trai,other,4,vehicle_1
+hosre,other,1,vehicle_1
+hosre drawn cab,other,1,vehicle_1
+house,other,2,vehicle_1
+house on w,other,3,vehicle_1
+hoverboard,other,1,vehicle_1
+hrse,other,3,vehicle_1
+humvee,other,1,vehicle_1
+hwh,other,1,vehicle_1
+i-haul,other,1,vehicle_1
+i1,other,2,vehicle_1
+ice c,other,5,vehicle_1
+ice cream,other,2,vehicle_1
+ice cream truck,truck,3,vehicle_1
+icecr,other,1,vehicle_1
+in line sk,other,1,vehicle_1
+inter,other,5,vehicle_1
+isuzu,other,1,vehicle_1
+j1,other,1,vehicle_1
+jeep,other,5,vehicle_1
+jetski,other,1,vehicle_1
+john,other,1,vehicle_1
+john deer,other,1,vehicle_1
+john deere,other,2,vehicle_1
+kenwo,other,2,vehicle_1
+kick scoot,other,1,vehicle_1
+kme/f,other,1,vehicle_1
+kp160,other,1,vehicle_1
+kubot,other,1,vehicle_1
+kubota bac,other,1,vehicle_1
+kw,other,1,vehicle_1
+l1,other,3,vehicle_1
+ladde,other,2,vehicle_1
+ladder,other,2,vehicle_1
+ladder 169,other,1,vehicle_1
+ladder 34,other,1,vehicle_1
+ladder co,other,1,vehicle_1
+ladder tru,other,4,vehicle_1
+ladder truck,truck,2,vehicle_1
+landscapin,other,1,vehicle_1
+large com veh(6 or more tires),other,14397,vehicle_1
+lawn mower,other,1,vehicle_1
+lawnmower,other,1,vehicle_1
+lcom,other,1,vehicle_1
+lcomm,other,1,vehicle_1
+ld,other,1,vehicle_1
+leased amb,other,1,vehicle_1
+left,other,2,vehicle_1
+leu,other,1,vehicle_1
+liabitiy,other,1,vehicle_1
+liber,other,1,vehicle_1
+liebh,other,1,vehicle_1
+lift,other,1,vehicle_1
+lift boom,other,261,vehicle_1
+light,other,4,vehicle_1
+light trai,other,2,vehicle_1
+lim,other,1,vehicle_1
+lime scoot,other,1,vehicle_1
+limo,other,393,vehicle_1
+limo (omnibus),bus,15,vehicle_1
+limou,other,3,vehicle_1
+limousine,other,2,vehicle_1
+lit direct,other,1,vehicle_1
+liver,other,4,vehicle_1
+livery,taxi,1,vehicle_1
+livery bus,bus,1,vehicle_1
+livery vehicle,taxi,10481,vehicle_1
+livestock rack,other,14,vehicle_1
+lmb,other,2,vehicle_1
+lmtv,other,1,vehicle_1
+loade,other,1,vehicle_1
+locomotive,other,1,vehicle_1
+log,other,11,vehicle_1
+low speed vehicle,other,16,vehicle_1
+low speed vehicle - truck,truck,14,vehicle_1
+lsa,other,1,vehicle_1
+lsv,other,1,vehicle_1
+ltr,other,2,vehicle_1
+ltrl,other,1,vehicle_1
+lunch wagon,other,40,vehicle_1
+m2,other,1,vehicle_1
+mac,other,1,vehicle_1
+mac t,other,1,vehicle_1
+mack,other,20,vehicle_1
+mack truck,truck,9,vehicle_1
+macktruck,truck,1,vehicle_1
+mail,other,17,vehicle_1
+mail carri,other,1,vehicle_1
+mail truck,truck,10,vehicle_1
+mailtruck,truck,3,vehicle_1
+manpower s,other,1,vehicle_1
+manual sco,other,1,vehicle_1
+mark,other,1,vehicle_1
+marke,other,3,vehicle_1
+marked rmp,other,1,vehicle_1
+marked van,van,2,vehicle_1
+maxim,other,1,vehicle_1
+mc,other,5,vehicle_1
+mcy,other,5,vehicle_1
+mcy b,other,1,vehicle_1
+mdx,other,1,vehicle_1
+me/be,other,1,vehicle_1
+mecha,other,1,vehicle_1
+mechanical,other,1,vehicle_1
+medallion taxi,taxi,1,vehicle_1
+mercedes,other,3,vehicle_1
+message si,other,1,vehicle_1
+metro tran,other,1,vehicle_1
+military,other,1,vehicle_1
+military v,other,1,vehicle_1
+mini,other,8,vehicle_1
+mini bus,bus,2,vehicle_1
+mini motor bike,other,1,vehicle_1
+mini packer,other,1,vehicle_1
+mini schoo,other,1,vehicle_1
+mini vahn,other,1,vehicle_1
+mini van,van,6,vehicle_1
+minibike,other,40,vehicle_1
+minicycle,other,29,vehicle_1
+miniv,other,3,vehicle_1
+minivan,van,1,vehicle_1
+mixer,other,1,vehicle_1
+mo pa,other,1,vehicle_1
+mo pe,other,1,vehicle_1
+mo-ped,other,1,vehicle_1
+mobil,other,4,vehicle_1
+mobility s,other,1,vehicle_1
+mobility scooter,scooter,1,vehicle_1
+model cms t4260,other,1,vehicle_1
+mooper,other,1,vehicle_1
+mopad,other,3,vehicle_1
+mopd,other,6,vehicle_1
+moped,motorcycle,4144,vehicle_1
+moped 150c,motorcycle,1,vehicle_1
+moped scoo,motorcycle,1,vehicle_1
+mopped,other,3,vehicle_1
+mot,other,3,vehicle_1
+moter,other,1,vehicle_1
+motor,other,31,vehicle_1
+motor home,other,7,vehicle_1
+motor scoo,other,15,vehicle_1
+motor skat,other,1,vehicle_1
+motor unicycle,other,1,vehicle_1
+motor. personal conv.,other,25,vehicle_1
+motorbike,motorcycle,583,vehicle_1
+motorcycle,motorcycle,15006,vehicle_1
+motorhome,other,1,vehicle_1
+motorized,other,3,vehicle_1
+motorized home,other,35,vehicle_1
+motorizeds,other,2,vehicle_1
+motorscoot,other,5,vehicle_1
+motorscooter,scooter,849,vehicle_1
+movin,other,5,vehicle_1
+moving tru,other,2,vehicle_1
+moving van,van,1,vehicle_1
+mta,other,9,vehicle_1
+mta b,other,17,vehicle_1
+mta bus,bus,30,vehicle_1
+mta bus company,bus,1,vehicle_1
+mta c,other,1,vehicle_1
+mta transi,other,2,vehicle_1
+mta truck,truck,1,vehicle_1
+mta u,other,1,vehicle_1
+mta v,other,1,vehicle_1
+mta van,van,1,vehicle_1
+mtr h,other,1,vehicle_1
+mtr s,other,1,vehicle_1
+multi-wheeled vehicle,other,121,vehicle_1
+mvp,other,1,vehicle_1
+na,other,1,vehicle_1
+nat grid t,other,1,vehicle_1
+navig,other,2,vehicle_1
+new y,other,2,vehicle_1
+ninebot,other,1,vehicle_1
+nissa,other,3,vehicle_1
+nissan,other,1,vehicle_1
+niu,other,1,vehicle_1
+nj transit,other,1,vehicle_1
+no/bu,other,1,vehicle_1
+non-motor. pers. conv.,other,5,vehicle_1
+none,other,1,vehicle_1
+nonmotords,other,1,vehicle_1
+not i,other,2,vehicle_1
+nova,other,1,vehicle_1
+ns am,other,1,vehicle_1
+nt tr,other,1,vehicle_1
+nttrl,other,1,vehicle_1
+ny city mt,other,1,vehicle_1
+nyc,other,2,vehicle_1
+nyc a,other,1,vehicle_1
+nyc ambula,other,2,vehicle_1
+nyc ambulance,other,1,vehicle_1
+nyc bus,bus,1,vehicle_1
+nyc d,other,2,vehicle_1
+nyc ems,other,1,vehicle_1
+nyc f,other,2,vehicle_1
+nyc fd,other,1,vehicle_1
+nyc fdny #,other,1,vehicle_1
+nyc fire t,other,3,vehicle_1
+nyc m,other,1,vehicle_1
+nyc mta bu,other,1,vehicle_1
+nyc parks,other,1,vehicle_1
+nyc sanita,other,3,vehicle_1
+nyc school bus,bus,1,vehicle_1
+nyc transi,other,2,vehicle_1
+nycha,other,2,vehicle_1
+nycha van,van,1,vehicle_1
+nycta,other,1,vehicle_1
+nyfd,other,1,vehicle_1
+nyfd ambul,other,1,vehicle_1
+nynj rail,other,1,vehicle_1
+nypd,other,8,vehicle_1
+nypd rmp,other,1,vehicle_1
+nypd tow t,other,2,vehicle_1
+nypd tow truck,truck,1,vehicle_1
+nypd towtruck,truck,1,vehicle_1
+nypd traff,other,1,vehicle_1
+nypd truck,truck,1,vehicle_1
+nypd van,van,1,vehicle_1
+nys a,other,1,vehicle_1
+nys ambula,other,8,vehicle_1
+nys ambulance,other,3,vehicle_1
+nys insurance,other,1,vehicle_1
+nyu s,other,1,vehicle_1
+off road vehicle,other,4,vehicle_1
+oil t,other,3,vehicle_1
+olc,other,1,vehicle_1
+old republic,other,1,vehicle_1
+oml,other,11,vehicle_1
+oml/omnibu,other,1,vehicle_1
+omni,other,1,vehicle_1
+omnib,other,8,vehicle_1
+omnibus,bus,2,vehicle_1
+omr,other,17,vehicle_1
+oms,other,2,vehicle_1
+omt,other,13,vehicle_1
+omt/t,other,1,vehicle_1
+one wheel,other,2,vehicle_1
+open body,other,85,vehicle_1
+orion,other,1,vehicle_1
+oth,other,1,vehicle_1
+other,unspecified,22973,vehicle_1
+oz mo,other,1,vehicle_1
+p psd,other,1,vehicle_1
+p/se,other,1,vehicle_1
+p/sh,other,11,vehicle_1
+p/u,other,1,vehicle_1
+pa,other,1,vehicle_1
+pallet,other,58,vehicle_1
+panel van,van,1,vehicle_1
+parce,other,1,vehicle_1
+pas,other,54,vehicle_1
+pas (4dr s,other,1,vehicle_1
+pas v,other,1,vehicle_1
+pass,other,8,vehicle_1
+pass van,van,1,vehicle_1
+pass-,other,1,vehicle_1
+passa,other,1,vehicle_1
+passanger,other,4,vehicle_1
+passe,other,8,vehicle_1
+passenger,passenger,22,vehicle_1
+passenger van,passenger,1,vehicle_1
+passenger vehicle,passenger,416206,vehicle_1
+pavin,other,2,vehicle_1
+pay loader,other,1,vehicle_1
+paylo,other,3,vehicle_1
+pc,other,12,vehicle_1
+pedal bike,bicycle,1,vehicle_1
+pedic,other,2,vehicle_1
+pedicab,other,112,vehicle_1
+penske box,other,1,vehicle_1
+pepsi deli,other,1,vehicle_1
+perm,other,2,vehicle_1
+pet,other,1,vehicle_1
+petit cab,other,1,vehicle_1
+pick,other,38,vehicle_1
+pick up,truck,45,vehicle_1
+pick up tr,truck,26,vehicle_1
+pick up truck,truck,8,vehicle_1
+pick wh,other,1,vehicle_1
+pick-,other,9,vehicle_1
+pick-up,truck,6,vehicle_1
+pick-up f-150,truck,1,vehicle_1
+pick-up tr,truck,7,vehicle_1
+pick-up truck,truck,51806,vehicle_1
+picku,other,25,vehicle_1
+pickup,truck,26,vehicle_1
+pickup tow,truck,1,vehicle_1
+pickup tru,truck,14,vehicle_1
+pickup truck,truck,6,vehicle_1
+pickup with mounted camper,truck,64,vehicle_1
+piggy back,other,2,vehicle_1
+pk,other,2983,vehicle_1
+pkup,other,4,vehicle_1
+plow,other,3,vehicle_1
+pois,other,1,vehicle_1
+polic,other,1,vehicle_1
+police rep,other,1,vehicle_1
+police veh,other,1,vehicle_1
+police vehicle,other,836,vehicle_1
+post offic,other,2,vehicle_1
+posta,other,32,vehicle_1
+postal box,other,1,vehicle_1
+postal bus,bus,1,vehicle_1
+postal ser,other,2,vehicle_1
+postal tru,other,9,vehicle_1
+postal truck,truck,2,vehicle_1
+postal van,van,1,vehicle_1
+postal veh,other,1,vehicle_1
+posto,other,1,vehicle_1
+postoffice,other,1,vehicle_1
+power,other,16,vehicle_1
+power ladd,other,1,vehicle_1
+power shov,other,13,vehicle_1
+power shovel,other,3,vehicle_1
+principle,other,1,vehicle_1
+priva,other,1,vehicle_1
+prks,other,1,vehicle_1
+pro master,other,1,vehicle_1
+progr,other,1,vehicle_1
+progressiv,other,2,vehicle_1
+promaster,other,1,vehicle_1
+ps,other,1,vehicle_1
+psd,other,15,vehicle_1
+psh,other,2,vehicle_1
+psp,other,1,vehicle_1
+psr,other,1,vehicle_1
+psvan,van,1,vehicle_1
+pu,other,1,vehicle_1
+pump,other,2,vehicle_1
+pumpe,other,1,vehicle_1
+pumper,other,2,vehicle_1
+push,other,1,vehicle_1
+push scoot,other,1,vehicle_1
+pv holding,other,1,vehicle_1
+pvt ambula,other,1,vehicle_1
+quadricycle,other,1,vehicle_1
+quality tr,other,1,vehicle_1
+r.m.p.,other,1,vehicle_1
+r/v,other,3,vehicle_1
+r/v c,other,1,vehicle_1
+ram,other,4,vehicle_1
+ram promas,other,1,vehicle_1
+range,other,1,vehicle_1
+razor scoo,other,2,vehicle_1
+razor150 m,other,1,vehicle_1
+rd/s,other,6,vehicle_1
+rec vehicle,other,1,vehicle_1
+red moped,motorcycle,1,vehicle_1
+red t,other,1,vehicle_1
+ref box tr,other,1,vehicle_1
+refg,other,20,vehicle_1
+refr,other,1,vehicle_1
+refri,other,6,vehicle_1
+refrigerated van,van,497,vehicle_1
+refrigerator truck,truck,23,vehicle_1
+refuse tru,other,1,vehicle_1
+reg,other,1,vehicle_1
+ren,other,1,vehicle_1
+renta,other,4,vehicle_1
+rep,other,5,vehicle_1
+repai,other,1,vehicle_1
+rescu,other,4,vehicle_1
+rescue tru,other,1,vehicle_1
+revel,other,1,vehicle_1
+revel mope,other,1,vehicle_1
+revel scoo,other,1,vehicle_1
+rgr,other,1,vehicle_1
+rgs,other,2,vehicle_1
+ringo,other,1,vehicle_1
+riv 2022,other,1,vehicle_1
+rmb,other,1,vehicle_1
+rmp,other,8,vehicle_1
+rmp v,other,1,vehicle_1
+rmp vehicle,other,1,vehicle_1
+road,other,13,vehicle_1
+road sweep,other,19,vehicle_1
+road sweeper,other,12,vehicle_1
+roads,other,1,vehicle_1
+rood,other,1,vehicle_1
+rubbe,other,1,vehicle_1
+rv,other,31,vehicle_1
+rv/tr,other,1,vehicle_1
+rv/van,van,1,vehicle_1
+rz,other,1,vehicle_1
+sand or agricultural,other,2,vehicle_1
+sanit,other,27,vehicle_1
+sanitaion,other,1,vehicle_1
+sanitation,other,25,vehicle_1
+sanitation truck,truck,7,vehicle_1
+sanitaton,other,1,vehicle_1
+sanmen cou,other,1,vehicle_1
+santa,other,1,vehicle_1
+santi,other,1,vehicle_1
+savana,van,1,vehicle_1
+sc,other,1,vehicle_1
+schoo,other,84,vehicle_1
+schoo lbus,bus,1,vehicle_1
+school bu,other,1,vehicle_1
+school bus,bus,296,vehicle_1
+school van,van,2,vehicle_1
+schoolbus,bus,2,vehicle_1
+scl,other,1,vehicle_1
+scom,other,3,vehicle_1
+scomm,other,1,vehicle_1
+scoo,other,2,vehicle_1
+scooc,other,1,vehicle_1
+scoot,other,63,vehicle_1
+scooter,scooter,324,vehicle_1
+scooter ga,scooter,2,vehicle_1
+scootor,other,1,vehicle_1
+sd,other,1,vehicle_1
+se,other,3,vehicle_1
+sea,other,1,vehicle_1
+seagr,other,1,vehicle_1
+seated scooter,scooter,1,vehicle_1
+sedan,passenger,660996,vehicle_1
+sedona,other,1,vehicle_1
+segwa,other,2,vehicle_1
+self,other,29,vehicle_1
+self insur,other,13,vehicle_1
+self insured,other,2,vehicle_1
+self-,other,1,vehicle_1
+self-insur,other,1,vehicle_1
+semi,other,16,vehicle_1
+semi comm truck,truck,1,vehicle_1
+semi trail,other,2,vehicle_1
+semi truck,truck,2,vehicle_1
+semi-,other,3,vehicle_1
+semi-trail,other,1,vehicle_1
+semi-truck,truck,1,vehicle_1
+seniorcare,other,1,vehicle_1
+servi,other,1,vehicle_1
+sfi,other,1,vehicle_1
+sgws,other,1,vehicle_1
+shove,other,1,vehicle_1
+shuttle bu,other,1,vehicle_1
+skate,other,3,vehicle_1
+skateboard,other,10,vehicle_1
+skid loade,other,1,vehicle_1
+skid steer,other,4,vehicle_1
+skid-,other,1,vehicle_1
+skywatch,other,2,vehicle_1
+slingshot,other,1,vehicle_1
+sm yw,other,1,vehicle_1
+small,other,1,vehicle_1
+small bus,bus,1,vehicle_1
+small com veh(4 tires),other,13216,vehicle_1
+small schoolbus,bus,1,vehicle_1
+smart,other,2,vehicle_1
+smart car,other,1,vehicle_1
+smyellscho,other,1,vehicle_1
+snow,other,1,vehicle_1
+snow plow,other,160,vehicle_1
+snowmobile,other,2,vehicle_1
+sonata,other,1,vehicle_1
+sp purpose,other,2,vehicle_1
+spark150 s,other,1,vehicle_1
+spc,other,12,vehicle_1
+spec,other,3,vehicle_1
+special co,other,1,vehicle_1
+sport utility / station wagon,suv,180291,vehicle_1
+spr,other,1,vehicle_1
+sprin,other,11,vehicle_1
+sprinter,other,3,vehicle_1
+sprinter 2500,other,1,vehicle_1
+sprinter v,other,20,vehicle_1
+sprinter van,van,6,vehicle_1
+sprinter w,other,1,vehicle_1
+ss,other,3,vehicle_1
+st,other,3,vehicle_1
+st clean truck,truck,1,vehicle_1
+st150,other,1,vehicle_1
+stack,other,1,vehicle_1
+stak,other,12,vehicle_1
+stake,other,1,vehicle_1
+stake or rack,other,215,vehicle_1
+stake truck,truck,1,vehicle_1
+stand up s,other,2,vehicle_1
+standing s,other,3,vehicle_1
+standing scooter,scooter,515,vehicle_1
+state,other,1,vehicle_1
+state farm,other,1,vehicle_1
+state national,other,1,vehicle_1
+station wa,other,1,vehicle_1
+station wagon/sport utility vehicle,suv,528910,vehicle_1
+sterl,other,2,vehicle_1
+stree,other,34,vehicle_1
+street,other,1,vehicle_1
+street cle,other,2,vehicle_1
+street swe,other,13,vehicle_1
+street sweeper,other,1,vehicle_1
+sub,other,2,vehicle_1
+subar,other,1,vehicle_1
+subn,other,185,vehicle_1
+subn - amb,other,1,vehicle_1
+subn whi,other,1,vehicle_1
+subn/van,van,1,vehicle_1
+subr,other,2,vehicle_1
+subur,other,6,vehicle_1
+suburban,other,9,vehicle_1
+sudn,other,1,vehicle_1
+surburban,other,1,vehicle_1
+suret,other,1,vehicle_1
+suv,suv,20,vehicle_1
+sw,other,2,vehicle_1
+sw/suv,suv,2,vehicle_1
+sw/van,van,1,vehicle_1
+sweep,other,4,vehicle_1
+sweeper,other,4,vehicle_1
+sweeper tr,other,1,vehicle_1
+swepe,other,1,vehicle_1
+swt,other,2,vehicle_1
+sybn,other,2,vehicle_1
+t/ cr,other,1,vehicle_1
+t880,other,1,vehicle_1
+tailg,other,1,vehicle_1
+tan p,other,1,vehicle_1
+tank,other,29,vehicle_1
+tank truck,truck,20,vehicle_1
+tanke,other,4,vehicle_1
+tanker,other,936,vehicle_1
+taxi,taxi,89956,vehicle_1
+tc,other,1,vehicle_1
+tcm,other,1,vehicle_1
+tcn,other,2,vehicle_1
+te,other,1,vehicle_1
+tf,other,2,vehicle_1
+thomas,other,1,vehicle_1
+tir,other,1,vehicle_1
+tk,other,10,vehicle_1
+tktr,other,1,vehicle_1
+tl,other,3,vehicle_1
+tl tr,other,1,vehicle_1
+tlc,other,4,vehicle_1
+tlc p,other,1,vehicle_1
+tlr,other,1,vehicle_1
+token,other,1,vehicle_1
+toolcat,other,1,vehicle_1
+tour,other,1,vehicle_1
+tow,other,20,vehicle_1
+tow t,other,74,vehicle_1
+tow truck,truck,165,vehicle_1
+tow truck / wrecker,truck,1564,vehicle_1
+tow-t,other,1,vehicle_1
+tow-truck,truck,2,vehicle_1
+towe truck,truck,1,vehicle_1
+tower,other,4,vehicle_1
+towing truck,truck,1,vehicle_1
+towma,other,1,vehicle_1
+towtr,other,2,vehicle_1
+toy mini van,van,1,vehicle_1
+toyot,other,2,vehicle_1
+toyota,other,1,vehicle_1
+tr,other,7,vehicle_1
+tr-trailer,truck,1,vehicle_1
+tr/ki,other,1,vehicle_1
+tr/tr,other,1,vehicle_1
+trac,other,25,vehicle_1
+trac.,other,1,vehicle_1
+track,other,3,vehicle_1
+track exca,other,1,vehicle_1
+track trai,other,1,vehicle_1
+tract,other,113,vehicle_1
+traction engine,other,1,vehicle_1
+tractor,truck,18,vehicle_1
+tractor cr,truck,1,vehicle_1
+tractor tr,truck,16,vehicle_1
+tractor trailer,truck,335,vehicle_1
+tractor truck diesel,truck,11586,vehicle_1
+tractor truck gasoline,truck,1737,vehicle_1
+traffic to,other,1,vehicle_1
+trail,other,265,vehicle_1
+trailee,other,1,vehicle_1
+trailer,truck,158,vehicle_1
+trailer ca,truck,1,vehicle_1
+trailer/fl,truck,1,vehicle_1
+trailor,other,1,vehicle_1
+trali,other,1,vehicle_1
+tralier,other,1,vehicle_1
+tram,other,1,vehicle_1
+trans,other,5,vehicle_1
+transit,other,1,vehicle_1
+transit va,other,1,vehicle_1
+transport,other,2,vehicle_1
+transport van,van,2,vehicle_1
+transporte,other,1,vehicle_1
+trc,other,4,vehicle_1
+trk,other,22,vehicle_1
+trk-m1,other,1,vehicle_1
+trl,other,25,vehicle_1
+trlr,other,7,vehicle_1
+"trlr plt,",other,1,vehicle_1
+trolley,other,1,vehicle_1
+trolley ri,other,1,vehicle_1
+trt,other,1,vehicle_1
+truck,truck,330,vehicle_1
+truck comm,truck,1,vehicle_1
+truck cran,truck,1,vehicle_1
+truck crane,truck,3,vehicle_1
+truck flat,truck,1,vehicle_1
+truck trai,truck,2,vehicle_1
+truck van,truck,1,vehicle_1
+truck w/ small wheels,truck,41,vehicle_1
+truck w/tr,truck,1,vehicle_1
+truck/bus,truck,1,vehicle_1
+truck/van,truck,1,vehicle_1
+tructor trailor,other,1,vehicle_1
+ttailer,other,1,vehicle_1
+ttrailer,truck,1,vehicle_1
+two wheel,other,1,vehicle_1
+u hau,other,2,vehicle_1
+u haul tru,other,1,vehicle_1
+u-hal,other,1,vehicle_1
+u-hau,other,5,vehicle_1
+u-haul,other,3,vehicle_1
+u-haul min,other,1,vehicle_1
+u-haul tru,other,1,vehicle_1
+u.s. posta,other,1,vehicle_1
+uhal,other,1,vehicle_1
+uhaul,other,12,vehicle_1
+uhaul truck,truck,1,vehicle_1
+uhual,other,1,vehicle_1
+ukn,other,1,vehicle_1
+ulili,other,1,vehicle_1
+unicycle,other,1,vehicle_1
+unk,other,82,vehicle_1
+unk box tr,other,1,vehicle_1
+unkn,other,1,vehicle_1
+unkno,other,86,vehicle_1
+unknown,unspecified,19969,vehicle_1
+unknown car,other,315,vehicle_1
+unknown truck,truck,238,vehicle_1
+unknown ve,other,1,vehicle_1
+unknown vehicle,other,67,vehicle_1
+unknw,other,1,vehicle_1
+unkow,other,5,vehicle_1
+unkown,other,2,vehicle_1
+unkwown,other,1,vehicle_1
+unmarked v,other,1,vehicle_1
+ups,other,1,vehicle_1
+ups m,other,1,vehicle_1
+ups t,other,4,vehicle_1
+ups truck,truck,6,vehicle_1
+us,other,2,vehicle_1
+us go,other,1,vehicle_1
+us ma,other,1,vehicle_1
+us mail #1,other,1,vehicle_1
+us mail tr,other,1,vehicle_1
+us po,other,18,vehicle_1
+us postal,other,9,vehicle_1
+usaa,other,1,vehicle_1
+usp m,other,1,vehicle_1
+uspcs,other,1,vehicle_1
+uspos,other,2,vehicle_1
+usps,other,89,vehicle_1
+usps # 487,other,1,vehicle_1
+usps #6530,other,1,vehicle_1
+usps #7530,other,1,vehicle_1
+usps 88716,other,1,vehicle_1
+usps deliv,other,1,vehicle_1
+usps mail,other,5,vehicle_1
+usps posta,other,3,vehicle_1
+usps small,other,1,vehicle_1
+"usps truc,",other,1,vehicle_1
+usps truck,truck,25,vehicle_1
+usps van,van,5,vehicle_1
+usps vehic,other,2,vehicle_1
+usps/govt,other,1,vehicle_1
+usps2,other,1,vehicle_1
+ut,other,5,vehicle_1
+util,other,44,vehicle_1
+utili,other,65,vehicle_1
+utility,other,626,vehicle_1
+utility task vehicle,other,158,vehicle_1
+utility tr,other,10,vehicle_1
+utility truck,truck,1,vehicle_1
+utility va,other,1,vehicle_1
+utility van,van,1,vehicle_1
+utility ve,other,11,vehicle_1
+utility vehicle,other,1,vehicle_1
+utility wh,other,1,vehicle_1
+utility.,other,1,vehicle_1
+utlit,other,1,vehicle_1
+utv,other,3,vehicle_1
+utv bobcat,other,1,vehicle_1
+va,other,1,vehicle_1
+vab,other,1,vehicle_1
+vagon,other,1,vehicle_1
+van,van,37099,vehicle_1
+van (,van,1,vehicle_1
+van (trans,van,2,vehicle_1
+van a,van,1,vehicle_1
+van bus,bus,1,vehicle_1
+van c,van,1,vehicle_1
+van camper,van,38,vehicle_1
+van e,van,1,vehicle_1
+van t,van,17,vehicle_1
+van truck,truck,23,vehicle_1
+van w,van,2,vehicle_1
+van wh,van,1,vehicle_1
+van/b,van,1,vehicle_1
+van/t,van,4,vehicle_1
+van/truck,truck,2,vehicle_1
+vanet,van,1,vehicle_1
+vanette,van,17,vehicle_1
+vang,van,1,vehicle_1
+vav,other,2,vehicle_1
+veriz,other,3,vehicle_1
+verizon truck,truck,1,vehicle_1
+verzion va,other,1,vehicle_1
+vespa,other,2,vehicle_1
+vms,other,3,vehicle_1
+volks,other,1,vehicle_1
+volvo,other,1,vehicle_1
+vpg,other,2,vehicle_1
+wag,other,1,vehicle_1
+wagon,other,27,vehicle_1
+waste truc,other,1,vehicle_1
+well driller,other,13,vehicle_1
+wh ford co,other,1,vehicle_1
+wheel,other,2,vehicle_1
+whit,other,1,vehicle_1
+white,other,8,vehicle_1
+white ambu,other,1,vehicle_1
+white suburban,other,1,vehicle_1
+white van,van,2,vehicle_1
+wineb,other,1,vehicle_1
+winne,other,4,vehicle_1
+winniebago j 32,other,1,vehicle_1
+work,other,7,vehicle_1
+work truck,truck,3,vehicle_1
+work van,van,7,vehicle_1
+workh,other,1,vehicle_1
+workm,other,1,vehicle_1
+x amb,other,2,vehicle_1
+x com,other,1,vehicle_1
+x trl,other,1,vehicle_1
+yale,other,1,vehicle_1
+yale fork,other,1,vehicle_1
+yamah,other,1,vehicle_1
+yamaha,other,1,vehicle_1
+yello,other,9,vehicle_1
+yellow bus,bus,4,vehicle_1
+yellow cab,other,2,vehicle_1
+yellow sch,other,1,vehicle_1
+yellow tax,other,1,vehicle_1
+yellowbus,bus,1,vehicle_1
+yellowpowe,other,1,vehicle_1
+yellowscho,other,1,vehicle_1
+yw po,other,1,vehicle_1
+yw school,other,1,vehicle_1
+yy,other,1,vehicle_1
+omm,other,1,vehicle_1
+ämbu,other,1,vehicle_1
+ð¥ð 06,other,1,vehicle_1
+(ceme,other,1,vehicle_2
+-,other,1,vehicle_2
+.,other,1,vehicle_2
+0,other,5,vehicle_2
+00,other,2,vehicle_2
+000,other,4,vehicle_2
+0000,other,1,vehicle_2
+00000,other,1,vehicle_2
+013,other,1,vehicle_2
+09,other,1,vehicle_2
+1,other,1,vehicle_2
+11 pa,other,1,vehicle_2
+12 fe,other,1,vehicle_2
+12 pa,other,1,vehicle_2
+12 pass va,other,1,vehicle_2
+12 passeng,other,2,vehicle_2
+12' o,other,1,vehicle_2
+16m,other,2,vehicle_2
+17,other,1,vehicle_2
+18 weeler,other,1,vehicle_2
+18 wh,other,3,vehicle_2
+18 wheel,other,1,vehicle_2
+18 wheeler,other,1,vehicle_2
+2,other,3,vehicle_2
+2 doo,other,3,vehicle_2
+2 dr sedan,passenger,2313,vehicle_2
+2 hor,other,1,vehicle_2
+2003,other,1,vehicle_2
+2015,other,1,vehicle_2
+263,other,1,vehicle_2
+2dcp,other,1,vehicle_2
+2dr,other,1,vehicle_2
+2ton,other,1,vehicle_2
+2ydswheell,other,1,vehicle_2
+3 whe,other,1,vehicle_2
+3 wheel sc,other,1,vehicle_2
+3 wheel ve,other,1,vehicle_2
+3-door,other,340,vehicle_2
+3-whe,other,1,vehicle_2
+325flcr,other,1,vehicle_2
+340aj,other,1,vehicle_2
+4,other,1,vehicle_2
+4 door,other,1,vehicle_2
+4 dr sedan,passenger,40913,vehicle_2
+4 wheeler,other,1,vehicle_2
+430,other,1,vehicle_2
+4d,other,2,vehicle_2
+4dr,other,2,vehicle_2
+4ds,other,1,vehicle_2
+4dsd,other,4,vehicle_2
+50 cc moto,other,1,vehicle_2
+52? t,other,1,vehicle_2
+600aj,other,2,vehicle_2
+72000,other,1,vehicle_2
+787,other,1,vehicle_2
+8x20,other,1,vehicle_2
+994,other,1,vehicle_2
+999,other,2,vehicle_2
+a,other,1,vehicle_2
+a bulance,other,1,vehicle_2
+abmu,other,1,vehicle_2
+accee,other,1,vehicle_2
+acces,other,7,vehicle_2
+access a r,other,4,vehicle_2
+access a ride,other,4,vehicle_2
+access-a- ride,other,1,vehicle_2
+acur,other,1,vehicle_2
+aerial lif,other,1,vehicle_2
+all-terrain vehicle,other,12,vehicle_2
+alumi,other,1,vehicle_2
+am/tr,other,1,vehicle_2
+amazon spr,other,1,vehicle_2
+amazon tru,other,3,vehicle_2
+amazon van,van,3,vehicle_2
+amb,other,31,vehicle_2
+ambiance,other,1,vehicle_2
+ambluance,other,1,vehicle_2
+ambu,other,62,vehicle_2
+ambul,other,358,vehicle_2
+ambulamce,other,1,vehicle_2
+ambulance,other,4575,vehicle_2
+ambulance`,other,1,vehicle_2
+ambulances fdny,other,1,vehicle_2
+ambulcance,other,1,vehicle_2
+ambulence,other,6,vehicle_2
+ambulette,other,7,vehicle_2
+amsgc,other,1,vehicle_2
+amula,other,1,vehicle_2
+anbul,other,1,vehicle_2
+animal drawn conveyance,other,1,vehicle_2
+ap,other,1,vehicle_2
+app c,other,1,vehicle_2
+appor,other,2,vehicle_2
+apportione,other,2,vehicle_2
+apurp,other,1,vehicle_2
+arcimoto,other,1,vehicle_2
+ariel,other,1,vehicle_2
+armor,other,7,vehicle_2
+armored tr,other,2,vehicle_2
+armored truck,truck,338,vehicle_2
+art m,other,1,vehicle_2
+aspha,other,1,vehicle_2
+astro,other,1,vehicle_2
+autotrlr t,other,1,vehicle_2
+axo,other,1,vehicle_2
+b,other,1,vehicle_2
+b5-44,other,1,vehicle_2
+b55 excava,other,1,vehicle_2
+back,other,8,vehicle_2
+back ho,other,1,vehicle_2
+back hoe,other,2,vehicle_2
+backh,other,19,vehicle_2
+backhoe,other,8,vehicle_2
+backhoe lo,other,3,vehicle_2
+basic psd,other,1,vehicle_2
+bay crane,other,1,vehicle_2
+bed,other,1,vehicle_2
+beverage truck,truck,316,vehicle_2
+beyond sco,other,1,vehicle_2
+bicycle,bicycle,18556,vehicle_2
+bicyclist,other,2597,vehicle_2
+big r,other,1,vehicle_2
+bike,bicycle,39373,vehicle_2
+bk,other,2,vehicle_2
+black,other,2,vehicle_2
+black mope,other,1,vehicle_2
+black suv,suv,1,vehicle_2
+blu bus,bus,1,vehicle_2
+blue,other,1,vehicle_2
+blue chevy,other,1,vehicle_2
+bmw,other,1,vehicle_2
+boat,other,2,vehicle_2
+bob c,other,2,vehicle_2
+bob cat,other,1,vehicle_2
+bob cat ma,other,1,vehicle_2
+bobby,other,1,vehicle_2
+bobca,other,16,vehicle_2
+bobcat,other,10,vehicle_2
+bobcat 216,other,1,vehicle_2
+bobcat s630,other,1,vehicle_2
+bobcat sno,other,1,vehicle_2
+bobcat t76,other,1,vehicle_2
+bobcat/for,other,1,vehicle_2
+boom,other,6,vehicle_2
+boom crane,other,1,vehicle_2
+boom lift,other,6,vehicle_2
+boom lift/,other,1,vehicle_2
+boom sky rider,other,1,vehicle_2
+booml,other,1,vehicle_2
+box,other,9,vehicle_2
+box car,other,1,vehicle_2
+box cargo,other,1,vehicle_2
+box m,other,1,vehicle_2
+box mail t,other,1,vehicle_2
+box p,other,1,vehicle_2
+box t,other,87,vehicle_2
+box truck,truck,32223,vehicle_2
+box van,van,4,vehicle_2
+boxtr,other,2,vehicle_2
+boxtruck,truck,1,vehicle_2
+bronx care,other,1,vehicle_2
+broom,other,1,vehicle_2
+brown,other,1,vehicle_2
+bs,other,2,vehicle_2
+bucke,other,1,vehicle_2
+bucket tru,other,2,vehicle_2
+budge,other,2,vehicle_2
+buldozer,other,1,vehicle_2
+bulk agriculture,other,101,vehicle_2
+bull dozer,other,2,vehicle_2
+bulld,other,10,vehicle_2
+bulldozer,other,4,vehicle_2
+bump,other,1,vehicle_2
+bus,bus,34149,vehicle_2
+bus (omnibus),bus,717,vehicle_2
+bus m,bus,1,vehicle_2
+bus y,bus,1,vehicle_2
+buss,bus,2,vehicle_2
+busv,bus,1,vehicle_2
+c,other,2,vehicle_2
+c-1,other,1,vehicle_2
+c1,other,26,vehicle_2
+c3,other,6,vehicle_2
+c40,other,1,vehicle_2
+c45 boc tr,other,1,vehicle_2
+c7c,other,1,vehicle_2
+cab,other,2,vehicle_2
+cadet,other,1,vehicle_2
+camp,other,1,vehicle_2
+campe,other,3,vehicle_2
+camper,other,1,vehicle_2
+camper tra,other,2,vehicle_2
+can,other,2,vehicle_2
+car,passenger,1,vehicle_2
+car c,other,2,vehicle_2
+car hauler,other,1,vehicle_2
+car t,other,1,vehicle_2
+car traile,other,4,vehicle_2
+caravan,van,1,vehicle_2
+cargo,other,14,vehicle_2
+cargo trai,other,1,vehicle_2
+cargo truc,other,1,vehicle_2
+cargo truck,truck,1,vehicle_2
+cargo van,van,11,vehicle_2
+carri,other,2,vehicle_2
+carrier,other,1,vehicle_2
+carry all,other,2350,vehicle_2
+carry all 500,other,1,vehicle_2
+cart,other,3,vehicle_2
+case,other,4,vehicle_2
+cat,other,8,vehicle_2
+cat 3,other,1,vehicle_2
+cat 4,other,1,vehicle_2
+cat caterp,other,1,vehicle_2
+cat escaba,other,1,vehicle_2
+cat payloa,other,1,vehicle_2
+cat32,other,1,vehicle_2
+cate,other,1,vehicle_2
+cater,other,14,vehicle_2
+caterpilla,other,1,vehicle_2
+caterpillar,other,1,vehicle_2
+cb534,other,1,vehicle_2
+cemen,other,8,vehicle_2
+cement mix,other,2,vehicle_2
+cement mixer,other,18,vehicle_2
+cement truck,truck,1,vehicle_2
+chart,other,1,vehicle_2
+charter bu,other,1,vehicle_2
+chassis &,other,1,vehicle_2
+chassis cab,other,996,vehicle_2
+cherry pic,other,3,vehicle_2
+chev,other,1,vehicle_2
+chevr,other,1,vehicle_2
+chevrolet,other,1,vehicle_2
+chevy,other,1,vehicle_2
+chevy carg,other,1,vehicle_2
+chevy van,van,1,vehicle_2
+churc,other,1,vehicle_2
+chvey,other,1,vehicle_2
+ci,other,1,vehicle_2
+citibike,other,1,vehicle_2
+city,other,2,vehicle_2
+city care van,van,1,vehicle_2
+city mta b,other,1,vehicle_2
+city mta bus,bus,1,vehicle_2
+city of ne,other,1,vehicle_2
+city of new york,other,1,vehicle_2
+city vehic,other,1,vehicle_2
+clean,other,2,vehicle_2
+club,other,1,vehicle_2
+cmix,other,9,vehicle_2
+co,other,3,vehicle_2
+collection,other,1,vehicle_2
+com,other,68,vehicle_2
+com t,other,3,vehicle_2
+com van,van,1,vehicle_2
+com.,other,1,vehicle_2
+com/a,other,1,vehicle_2
+comer,other,1,vehicle_2
+comm,other,8,vehicle_2
+comm food,other,1,vehicle_2
+comm trk,other,1,vehicle_2
+comm truck,truck,2,vehicle_2
+comm van,van,3,vehicle_2
+comm vehic,other,1,vehicle_2
+command po,other,2,vehicle_2
+comme,other,64,vehicle_2
+commercial,other,46,vehicle_2
+commercial van,van,2,vehicle_2
+commerial,other,1,vehicle_2
+commerical,other,8,vehicle_2
+compa,other,2,vehicle_2
+compact lo,other,1,vehicle_2
+con ed box,other,1,vehicle_2
+con edison truck,truck,1,vehicle_2
+con/a,other,1,vehicle_2
+concr,other,1,vehicle_2
+concrete mixer,other,603,vehicle_2
+conedison,other,1,vehicle_2
+const,other,25,vehicle_2
+const equi,other,1,vehicle_2
+construct,other,1,vehicle_2
+constructi,other,8,vehicle_2
+construction equip.,other,31,vehicle_2
+cont,other,1,vehicle_2
+cont-,other,1,vehicle_2
+conta,other,1,vehicle_2
+container truck,truck,1,vehicle_2
+contructio,other,1,vehicle_2
+conv,other,2,vehicle_2
+convertible,other,2795,vehicle_2
+couri,other,2,vehicle_2
+courier,other,5,vehicle_2
+courier va,other,2,vehicle_2
+crane,other,22,vehicle_2
+crane truc,other,1,vehicle_2
+crwzk,other,1,vehicle_2
+ct,other,1,vehicle_2
+d,other,1,vehicle_2
+d1,other,3,vehicle_2
+d2,other,1,vehicle_2
+d3,other,1,vehicle_2
+dart bike,other,1,vehicle_2
+db,other,1,vehicle_2
+deagr,other,1,vehicle_2
+dei v,other,1,vehicle_2
+del,other,1,vehicle_2
+del t,other,1,vehicle_2
+delie,other,1,vehicle_2
+deliv,other,81,vehicle_2
+delivery,taxi,15,vehicle_2
+delivery t,taxi,31,vehicle_2
+delivery truck,truck,799,vehicle_2
+delivery v,taxi,3,vehicle_2
+delivery van,taxi,3,vehicle_2
+delivery vehicle,taxi,1,vehicle_2
+delivery w,taxi,1,vehicle_2
+delv,other,55,vehicle_2
+delv.,other,2,vehicle_2
+delvr,other,1,vehicle_2
+dep v,other,1,vehicle_2
+depar,other,1,vehicle_2
+department,other,3,vehicle_2
+dept,other,1,vehicle_2
+derelict v,other,1,vehicle_2
+detac,other,3,vehicle_2
+detached t,other,2,vehicle_2
+diese,other,1,vehicle_2
+dig-i,other,1,vehicle_2
+dirt,other,8,vehicle_2
+dirt bike,other,111,vehicle_2
+dirtb,other,3,vehicle_2
+dirtbike,other,11,vehicle_2
+distributo,other,1,vehicle_2
+dl,other,1,vehicle_2
+dlev,other,1,vehicle_2
+dlr,other,1,vehicle_2
+dlr/transporter,other,39,vehicle_2
+dlvr,other,1,vehicle_2
+dodge,other,1,vehicle_2
+dollar van,van,2,vehicle_2
+doosk,other,1,vehicle_2
+dot #,other,1,vehicle_2
+dot mack truck,truck,1,vehicle_2
+dot rental,other,1,vehicle_2
+dot safety,other,1,vehicle_2
+dot t,other,2,vehicle_2
+dot tow tr,other,2,vehicle_2
+dot truck,truck,4,vehicle_2
+dot v,other,1,vehicle_2
+dot vehicl,other,1,vehicle_2
+dp,other,2,vehicle_2
+drone,other,2,vehicle_2
+dsny,other,4,vehicle_2
+dsny sanit,other,1,vehicle_2
+dsny sweep,other,2,vehicle_2
+dsny truck,truck,3,vehicle_2
+dump,truck,4866,vehicle_2
+dump gr,truck,1,vehicle_2
+dump truck,truck,34,vehicle_2
+dumpe,truck,1,vehicle_2
+dumps,truck,6,vehicle_2
+dumpster,truck,1,vehicle_2
+dumpster t,truck,1,vehicle_2
+dumpt,truck,3,vehicle_2
+dumptruck,truck,1,vehicle_2
+dunba,other,1,vehicle_2
+e,other,1,vehicle_2
+e amb,other,1,vehicle_2
+e bik,other,17,vehicle_2
+e bike,bicycle,4,vehicle_2
+e bike no pedels,bicycle,1,vehicle_2
+e bike w p,bicycle,1,vehicle_2
+e com,other,3,vehicle_2
+e moped,motorcycle,1,vehicle_2
+e pas,other,1,vehicle_2
+e sco,other,3,vehicle_2
+e scooter,scooter,10,vehicle_2
+e skateboa,other,2,vehicle_2
+e wheelcha,other,1,vehicle_2
+e wheelchair,other,1,vehicle_2
+e- motor b,other,1,vehicle_2
+e- scooter,scooter,1,vehicle_2
+e-bik,other,181,vehicle_2
+e-bike,bicycle,7895,vehicle_2
+e-bike (must have pedals),bicycle,512,vehicle_2
+e-bike no pedals,bicycle,1,vehicle_2
+e-sco,other,182,vehicle_2
+e-scooter,scooter,4762,vehicle_2
+e-scooter (sitting),scooter,51,vehicle_2
+e-scooter (standing),scooter,745,vehicle_2
+e-scoter,other,1,vehicle_2
+e-ska,other,1,vehicle_2
+e-skateboa,other,3,vehicle_2
+e-sooter,other,1,vehicle_2
+e-unicycle,other,3,vehicle_2
+e/bik,other,1,vehicle_2
+e1,other,2,vehicle_2
+e250,other,2,vehicle_2
+e350,other,3,vehicle_2
+e450,other,1,vehicle_2
+earth mover,other,1,vehicle_2
+ebike,other,11,vehicle_2
+ec2,other,1,vehicle_2
+ec3,other,1,vehicle_2
+ecoli,other,1,vehicle_2
+ecoline va,other,1,vehicle_2
+ecom,other,1,vehicle_2
+econo,other,3,vehicle_2
+econoline,other,1,vehicle_2
+elec,other,2,vehicle_2
+elecr,other,2,vehicle_2
+elect,other,89,vehicle_2
+electric bike,other,1,vehicle_2
+electric m,other,10,vehicle_2
+electric moped,motorcycle,2,vehicle_2
+electric s,other,19,vehicle_2
+electric scooter,scooter,15,vehicle_2
+electrict,other,1,vehicle_2
+electricun,other,2,vehicle_2
+electronic,other,1,vehicle_2
+eletr,other,1,vehicle_2
+eletric bike,other,1,vehicle_2
+embulance,other,1,vehicle_2
+emergancy,other,1,vehicle_2
+emptybox t,other,1,vehicle_2
+ems,other,8,vehicle_2
+ems a,other,1,vehicle_2
+ems ambula,other,4,vehicle_2
+ems b,other,1,vehicle_2
+ems fdny,other,1,vehicle_2
+ems h,other,1,vehicle_2
+ems truck,truck,4,vehicle_2
+emt,other,1,vehicle_2
+emt ambula,other,1,vehicle_2
+emt truck,truck,1,vehicle_2
+enclo,other,1,vehicle_2
+enclosed body - nonremovable enclosure,other,11,vehicle_2
+enclosed body - removable enclosure,other,5,vehicle_2
+engi,other,1,vehicle_2
+engin,other,5,vehicle_2
+engine,other,1,vehicle_2
+enterprise,other,1,vehicle_2
+epo,other,1,vehicle_2
+es,other,1,vehicle_2
+escavater,other,1,vehicle_2
+escavator,other,2,vehicle_2
+escoo,other,1,vehicle_2
+escooter,scooter,5,vehicle_2
+escooter s,scooter,3,vehicle_2
+escooter w,scooter,1,vehicle_2
+escootersi,scooter,1,vehicle_2
+escovator,other,1,vehicle_2
+esu,other,1,vehicle_2
+esu rep,other,1,vehicle_2
+evolveskat,other,1,vehicle_2
+excabator,other,1,vehicle_2
+excav,other,9,vehicle_2
+excavator,other,14,vehicle_2
+expre,other,2,vehicle_2
+ez go,other,1,vehicle_2
+f,other,1,vehicle_2
+f 55 tow truck,truck,1,vehicle_2
+f1,other,1,vehicle_2
+f350,other,2,vehicle_2
+f45,other,1,vehicle_2
+f550,other,3,vehicle_2
+farm tractor,truck,5,vehicle_2
+farm vehicle,other,1,vehicle_2
+fd ambulan,other,1,vehicle_2
+fd apparat,other,1,vehicle_2
+fd engine,other,2,vehicle_2
+fd la,other,2,vehicle_2
+fd ladder,other,1,vehicle_2
+fd ny,other,1,vehicle_2
+fd pickup,truck,1,vehicle_2
+fd tr,other,1,vehicle_2
+fd truck,truck,8,vehicle_2
+fdny,other,196,vehicle_2
+fdny 331 k,other,1,vehicle_2
+fdny ambu,other,1,vehicle_2
+fdny ambul,other,32,vehicle_2
+fdny ambulance,other,12,vehicle_2
+fdny bus,bus,1,vehicle_2
+fdny ems,other,6,vehicle_2
+fdny ems truck,truck,1,vehicle_2
+fdny ems vehicle,other,2,vehicle_2
+fdny emt,other,2,vehicle_2
+fdny engin,other,4,vehicle_2
+fdny engine,other,2,vehicle_2
+fdny engine 5,other,1,vehicle_2
+fdny engine 50,other,1,vehicle_2
+fdny ferra,other,1,vehicle_2
+fdny fire,other,49,vehicle_2
+fdny fire engine,other,1,vehicle_2
+fdny fire truck,truck,17,vehicle_2
+fdny fire turck,other,1,vehicle_2
+fdny firet,other,14,vehicle_2
+fdny firetruck,truck,5,vehicle_2
+fdny ladde,other,7,vehicle_2
+fdny ladder,other,1,vehicle_2
+fdny ladder 11,other,1,vehicle_2
+fdny ladder 170,other,1,vehicle_2
+fdny ladder 33,other,1,vehicle_2
+fdny picku,other,1,vehicle_2
+fdny rig,other,2,vehicle_2
+fdny sp200,other,1,vehicle_2
+fdny super,other,1,vehicle_2
+fdny truck,truck,70,vehicle_2
+fdny van,van,1,vehicle_2
+fdny vehic,other,2,vehicle_2
+fdnyemsamb,other,1,vehicle_2
+fdnyladder,other,1,vehicle_2
+fed,other,1,vehicle_2
+fed e,other,3,vehicle_2
+fed ex,other,3,vehicle_2
+fed ex truck,truck,1,vehicle_2
+fed ex van,van,3,vehicle_2
+feder,other,2,vehicle_2
+federal ex,other,1,vehicle_2
+fedex,other,4,vehicle_2
+fedex box,other,1,vehicle_2
+fedex box van,van,1,vehicle_2
+fedex boxtruck,truck,1,vehicle_2
+fedex truc,other,5,vehicle_2
+fedex truck,truck,3,vehicle_2
+fedex van,van,1,vehicle_2
+fire,other,261,vehicle_2
+fire appar,other,1,vehicle_2
+fire apparatus,other,1,vehicle_2
+fire bus,bus,1,vehicle_2
+fire depar,other,1,vehicle_2
+fire dept,other,1,vehicle_2
+fire dept truck,truck,1,vehicle_2
+fire engin,other,10,vehicle_2
+fire engine,other,1,vehicle_2
+fire ruck,other,1,vehicle_2
+fire truck,truck,859,vehicle_2
+fire truck l127,truck,1,vehicle_2
+fire turck,other,1,vehicle_2
+fire vehicle,other,187,vehicle_2
+fire-truck,truck,1,vehicle_2
+firet,other,66,vehicle_2
+firetruck,truck,107,vehicle_2
+fireturck,other,1,vehicle_2
+flat,other,38,vehicle_2
+flat bed,other,3004,vehicle_2
+flat bed t,other,3,vehicle_2
+flat bed truck,truck,108,vehicle_2
+flat rack,other,330,vehicle_2
+flatb,other,15,vehicle_2
+flatbed,other,12,vehicle_2
+flatbed tr,other,2,vehicle_2
+flatbed trailer,truck,1,vehicle_2
+fleet,other,4,vehicle_2
+fllet,other,1,vehicle_2
+fltrl,other,1,vehicle_2
+fly bird,other,1,vehicle_2
+flywing,other,1,vehicle_2
+fndy ems,other,1,vehicle_2
+foglift,other,1,vehicle_2
+folk lift,other,1,vehicle_2
+food,other,13,vehicle_2
+food cart,other,9,vehicle_2
+food deliv,other,1,vehicle_2
+food trail,other,1,vehicle_2
+food truck,truck,7,vehicle_2
+food vende,other,1,vehicle_2
+foor,other,1,vehicle_2
+foot,other,2,vehicle_2
+for van,van,1,vehicle_2
+ford,other,18,vehicle_2
+ford ambul,other,1,vehicle_2
+ford ambulance,other,1,vehicle_2
+ford ec2,other,1,vehicle_2
+ford nontr,other,1,vehicle_2
+ford trans,other,2,vehicle_2
+ford transit,other,1,vehicle_2
+ford transit van,van,1,vehicle_2
+ford two t,other,1,vehicle_2
+ford van,van,1,vehicle_2
+fork,other,43,vehicle_2
+fork lift,other,33,vehicle_2
+forkl,other,108,vehicle_2
+forklift,other,94,vehicle_2
+forklift l,other,1,vehicle_2
+forklift t,other,2,vehicle_2
+fortl,other,1,vehicle_2
+fre,other,2,vehicle_2
+fre t,other,1,vehicle_2
+freig,other,24,vehicle_2
+freighntli,other,1,vehicle_2
+freight,other,2,vehicle_2
+freight li,other,1,vehicle_2
+freight to,other,1,vehicle_2
+freight tr,other,1,vehicle_2
+freight truck,truck,1,vehicle_2
+freight va,other,3,vehicle_2
+freightlin,other,1,vehicle_2
+freightliner,other,3,vehicle_2
+freih,other,1,vehicle_2
+frht vehic,other,1,vehicle_2
+frht-spr,other,1,vehicle_2
+frieg,other,3,vehicle_2
+frieghtlin,other,1,vehicle_2
+front,other,7,vehicle_2
+front end,other,1,vehicle_2
+front end loader,other,1,vehicle_2
+front loader,other,2,vehicle_2
+frt,other,1,vehicle_2
+ftl,other,1,vehicle_2
+g amb,other,2,vehicle_2
+g co,other,1,vehicle_2
+g com,other,3,vehicle_2
+g omr,other,1,vehicle_2
+g pas,other,2,vehicle_2
+g scl,other,1,vehicle_2
+g tow,other,2,vehicle_2
+garab,other,1,vehicle_2
+garage,other,1,vehicle_2
+garba,other,34,vehicle_2
+garbage,other,2,vehicle_2
+garbage or refuse,other,2587,vehicle_2
+garbage tr,other,38,vehicle_2
+garbage truck,truck,6,vehicle_2
+garbage ve,other,1,vehicle_2
+gargage tr,other,1,vehicle_2
+gas bicycl,other,2,vehicle_2
+gas bike,other,2,vehicle_2
+gas mo-ped,other,1,vehicle_2
+gas moped,motorcycle,5,vehicle_2
+gas pwr sc,other,1,vehicle_2
+gas s,other,1,vehicle_2
+gas scoote,other,19,vehicle_2
+gas scooter,scooter,1,vehicle_2
+gas t,other,2,vehicle_2
+gator,other,6,vehicle_2
+gene,other,1,vehicle_2
+genie,other,1,vehicle_2
+genui,other,1,vehicle_2
+glass rack,other,20,vehicle_2
+glben,other,4,vehicle_2
+glnen,other,1,vehicle_2
+glp050vxev,other,1,vehicle_2
+gmc,other,3,vehicle_2
+gmc delive,other,1,vehicle_2
+gmc savann,van,1,vehicle_2
+gmc traile,other,1,vehicle_2
+gmc v,other,3,vehicle_2
+gmc van,van,1,vehicle_2
+go kart,other,1,vehicle_2
+golf,other,9,vehicle_2
+golf cart,other,11,vehicle_2
+golf kart,other,1,vehicle_2
+gov,other,2,vehicle_2
+gov v,other,1,vehicle_2
+gov vehicl,other,1,vehicle_2
+gov't,other,1,vehicle_2
+gover,other,4,vehicle_2
+government,other,2,vehicle_2
+government owned,other,1,vehicle_2
+govt,other,1,vehicle_2
+gr hs,other,1,vehicle_2
+grain,other,4,vehicle_2
+grater,other,1,vehicle_2
+gray,other,1,vehicle_2
+greeb,other,1,vehicle_2
+green,other,2,vehicle_2
+gspc,other,1,vehicle_2
+gth-1056,other,1,vehicle_2
+h1,other,1,vehicle_2
+hand,other,4,vehicle_2
+handicap scooter,scooter,1,vehicle_2
+harve,other,1,vehicle_2
+haul for h,other,1,vehicle_2
+hearse,other,1,vehicle_2
+hearse (ambulance),other,7,vehicle_2
+heavy truc,other,1,vehicle_2
+heil,other,1,vehicle_2
+hi lo,other,1,vehicle_2
+hi-lo,other,2,vehicle_2
+hilow,other,1,vehicle_2
+hino,other,9,vehicle_2
+hino tank,other,1,vehicle_2
+hino truck,truck,1,vehicle_2
+historical,other,1,vehicle_2
+hoe-l,other,1,vehicle_2
+hook,other,1,vehicle_2
+hopper,other,38,vehicle_2
+horse,other,14,vehicle_2
+horse carr,other,8,vehicle_2
+horse drawn cab,other,1,vehicle_2
+hotdo,other,1,vehicle_2
+house,other,2,vehicle_2
+house on w,other,1,vehicle_2
+hoverboard,other,2,vehicle_2
+humme,other,1,vehicle_2
+hwy c,other,1,vehicle_2
+hyster for,other,1,vehicle_2
+hyund,other,1,vehicle_2
+i1,other,2,vehicle_2
+ic,other,1,vehicle_2
+ice c,other,6,vehicle_2
+ice cream,other,5,vehicle_2
+icecream t,other,1,vehicle_2
+impal,other,1,vehicle_2
+industrial,other,1,vehicle_2
+inte truck,truck,1,vehicle_2
+inter,other,5,vehicle_2
+inter trac,other,1,vehicle_2
+internatio,other,1,vehicle_2
+intl,other,2,vehicle_2
+ip,other,2,vehicle_2
+isuzu,other,2,vehicle_2
+itas,other,1,vehicle_2
+j i case c,other,1,vehicle_2
+j1,other,1,vehicle_2
+j3,other,1,vehicle_2
+jcb40,other,1,vehicle_2
+jeep,other,6,vehicle_2
+jetski,other,1,vehicle_2
+jj150t-4a,other,1,vehicle_2
+jlg b,other,1,vehicle_2
+jlg l,other,1,vehicle_2
+jlg m,other,1,vehicle_2
+jlg ultra,other,1,vehicle_2
+john,other,3,vehicle_2
+john deere,other,4,vehicle_2
+johnd,other,3,vehicle_2
+johndeere,other,1,vehicle_2
+junst,other,1,vehicle_2
+ken,other,1,vehicle_2
+kenwo,other,2,vehicle_2
+kenworth t,other,1,vehicle_2
+kick scoot,other,2,vehicle_2
+kme,other,2,vehicle_2
+komatsu lo,other,1,vehicle_2
+kw tr,other,1,vehicle_2
+l1,other,2,vehicle_2
+ladd,other,1,vehicle_2
+ladde,other,3,vehicle_2
+ladder,other,1,vehicle_2
+ladder tru,other,1,vehicle_2
+large com veh(6 or more tires),other,13687,vehicle_2
+lateral tr,other,1,vehicle_2
+laund,other,1,vehicle_2
+lawn,other,1,vehicle_2
+lawn mower,other,2,vehicle_2
+lawnmower,other,1,vehicle_2
+lcom,other,4,vehicle_2
+left,other,9,vehicle_2
+left scene,other,6,vehicle_2
+left the s,other,1,vehicle_2
+liebh,other,1,vehicle_2
+lift,other,10,vehicle_2
+lift boom,other,197,vehicle_2
+light,other,7,vehicle_2
+light towe,other,1,vehicle_2
+light tower,other,1,vehicle_2
+light trai,other,2,vehicle_2
+lime scoot,other,1,vehicle_2
+lime scooter,scooter,1,vehicle_2
+limit use,other,1,vehicle_2
+limo,other,240,vehicle_2
+limo (omnibus),bus,8,vehicle_2
+limo van,van,1,vehicle_2
+limo/,other,1,vehicle_2
+limou,other,7,vehicle_2
+liver,other,5,vehicle_2
+livery omn,taxi,1,vehicle_2
+livery vehicle,taxi,8458,vehicle_2
+livestock rack,other,17,vehicle_2
+llv,other,1,vehicle_2
+llv mail t,other,1,vehicle_2
+lma,other,1,vehicle_2
+lmb,other,1,vehicle_2
+loade,other,1,vehicle_2
+log,other,9,vehicle_2
+low speed vehicle,other,18,vehicle_2
+low speed vehicle - truck,truck,17,vehicle_2
+lp,other,1,vehicle_2
+lsa,other,1,vehicle_2
+ltr,other,1,vehicle_2
+ltrl,other,1,vehicle_2
+lull,other,1,vehicle_2
+lumbe,other,1,vehicle_2
+lunch wagon,other,45,vehicle_2
+luv,other,1,vehicle_2
+m/a,other,1,vehicle_2
+m/c,other,1,vehicle_2
+m21,other,1,vehicle_2
+mac 1,other,1,vehicle_2
+mac f,other,1,vehicle_2
+mac t,other,1,vehicle_2
+mack,other,23,vehicle_2
+mack dump,truck,1,vehicle_2
+mail,other,16,vehicle_2
+mail truck,truck,8,vehicle_2
+mailtruck,truck,2,vehicle_2
+mailvan#5500268,van,1,vehicle_2
+maint. truck,truck,1,vehicle_2
+maintenanc,other,1,vehicle_2
+man b,other,1,vehicle_2
+man l,other,3,vehicle_2
+marked van,van,1,vehicle_2
+"marsh ,ope",other,1,vehicle_2
+mc,other,2,vehicle_2
+mcr,other,1,vehicle_2
+mcy,other,3,vehicle_2
+me/be,other,1,vehicle_2
+me/be subn,other,1,vehicle_2
+mecha,other,5,vehicle_2
+mechanical,other,2,vehicle_2
+metal,other,1,vehicle_2
+metrotech,other,1,vehicle_2
+mi/fu,other,1,vehicle_2
+milli,other,1,vehicle_2
+mini,other,11,vehicle_2
+mini schoool bus,bus,1,vehicle_2
+mini truck,truck,2,vehicle_2
+mini van,van,5,vehicle_2
+minibike,other,85,vehicle_2
+minicycle,other,27,vehicle_2
+miniv,other,5,vehicle_2
+minivan,van,7,vehicle_2
+mni-motorc,other,1,vehicle_2
+mo ped,other,1,vehicle_2
+mo-pe,other,1,vehicle_2
+mobil,other,2,vehicle_2
+mobile,other,1,vehicle_2
+mobile foo,other,2,vehicle_2
+mobility,other,1,vehicle_2
+mobility s,other,3,vehicle_2
+mop,other,1,vehicle_2
+mop pad,other,1,vehicle_2
+mopad,other,3,vehicle_2
+mopd,other,6,vehicle_2
+moped,motorcycle,5808,vehicle_2
+moped bike,motorcycle,2,vehicle_2
+moped clas,motorcycle,3,vehicle_2
+moped elec,motorcycle,1,vehicle_2
+moped gas,motorcycle,1,vehicle_2
+moped gaso,motorcycle,1,vehicle_2
+moped scoo,motorcycle,5,vehicle_2
+moped/scoo,motorcycle,1,vehicle_2
+mopen,other,1,vehicle_2
+moper,other,1,vehicle_2
+mopet,other,3,vehicle_2
+mopoed,other,1,vehicle_2
+mopped,other,3,vehicle_2
+mot,other,2,vehicle_2
+mot s,other,2,vehicle_2
+moto-scoot,other,1,vehicle_2
+motor,other,42,vehicle_2
+motor dirt,other,1,vehicle_2
+motor home,other,6,vehicle_2
+motor scoo,other,21,vehicle_2
+motor scooter,scooter,2,vehicle_2
+motor unic,other,1,vehicle_2
+motor whee,other,1,vehicle_2
+motor wheelchair,other,1,vehicle_2
+motor. personal conv.,other,17,vehicle_2
+motor. sco,other,1,vehicle_2
+motorbike,motorcycle,803,vehicle_2
+motorcycle,motorcycle,12947,vehicle_2
+motored sc,other,1,vehicle_2
+motorhome,other,1,vehicle_2
+motorist scooter,scooter,1,vehicle_2
+motorized,other,4,vehicle_2
+motorized gator,other,1,vehicle_2
+motorized home,other,28,vehicle_2
+motorizeds,other,3,vehicle_2
+motorscoot,other,1,vehicle_2
+motorscooter,scooter,1010,vehicle_2
+mountain air van,van,1,vehicle_2
+movie,other,1,vehicle_2
+movin,other,3,vehicle_2
+moving truck,truck,2,vehicle_2
+moving van,van,1,vehicle_2
+mower,other,1,vehicle_2
+mp,other,1,vehicle_2
+mta,other,8,vehicle_2
+mta b,other,26,vehicle_2
+mta bus,bus,31,vehicle_2
+mta bus 4,bus,1,vehicle_2
+mta bus 40,bus,1,vehicle_2
+mta city bus,bus,1,vehicle_2
+mta esu ve,other,1,vehicle_2
+mta nyc bu,other,1,vehicle_2
+mta t,other,1,vehicle_2
+mta transit bus,bus,1,vehicle_2
+mta truck,truck,2,vehicle_2
+mta work t,other,1,vehicle_2
+mtabus,bus,1,vehicle_2
+mtriz,other,1,vehicle_2
+multi-wheeled vehicle,other,146,vehicle_2
+n/a,other,2,vehicle_2
+n?a,other,1,vehicle_2
+n\a,other,1,vehicle_2
+na,other,5,vehicle_2
+naa,other,1,vehicle_2
+navig,other,1,vehicle_2
+nd,other,1,vehicle_2
+ne/fl,other,1,vehicle_2
+new flyer,other,1,vehicle_2
+new y,other,2,vehicle_2
+nice bus,bus,1,vehicle_2
+nissa,other,2,vehicle_2
+non-motor. pers. conv.,other,5,vehicle_2
+none,other,1,vehicle_2
+not i,other,2,vehicle_2
+nv ca,other,1,vehicle_2
+nv150,other,1,vehicle_2
+ny ems,other,1,vehicle_2
+nyc,other,1,vehicle_2
+nyc a,other,2,vehicle_2
+nyc acs va,other,1,vehicle_2
+nyc ambula,other,1,vehicle_2
+nyc b,other,2,vehicle_2
+nyc bus,bus,1,vehicle_2
+nyc dot,other,1,vehicle_2
+nyc ems,other,1,vehicle_2
+nyc f,other,9,vehicle_2
+nyc fdny,other,1,vehicle_2
+nyc fire d,other,1,vehicle_2
+nyc fire t,other,3,vehicle_2
+nyc firetr,other,1,vehicle_2
+nyc g,other,1,vehicle_2
+nyc m,other,1,vehicle_2
+nyc s,other,3,vehicle_2
+nyc sanita,other,3,vehicle_2
+nyc transi,other,2,vehicle_2
+nyc truck,truck,1,vehicle_2
+nyc van,van,1,vehicle_2
+nyc-s,other,1,vehicle_2
+nycfiredep,other,1,vehicle_2
+nycha bobcat,other,1,vehicle_2
+nycha fork,other,1,vehicle_2
+nycta,other,1,vehicle_2
+nyfd,other,2,vehicle_2
+nypd,other,2,vehicle_2
+nypd esu t,other,1,vehicle_2
+nypd signa,other,1,vehicle_2
+nypd tow t,other,2,vehicle_2
+nypd van,van,2,vehicle_2
+nys ambula,other,5,vehicle_2
+nys ambulance,other,2,vehicle_2
+objec,other,1,vehicle_2
+off r,other,2,vehicle_2
+off road vehicle,other,5,vehicle_2
+offic,other,1,vehicle_2
+office trailer,truck,1,vehicle_2
+oil t,other,4,vehicle_2
+oil tanker,other,1,vehicle_2
+omc,other,1,vehicle_2
+oml,other,6,vehicle_2
+oml/,other,1,vehicle_2
+omni,other,1,vehicle_2
+omnib,other,2,vehicle_2
+omnibus,bus,3,vehicle_2
+omr,other,4,vehicle_2
+oms,other,1,vehicle_2
+omt,other,12,vehicle_2
+open body,other,130,vehicle_2
+orange jlg,other,1,vehicle_2
+other,unspecified,21697,vehicle_2
+p psd,other,1,vehicle_2
+p/sh,other,16,vehicle_2
+p/sh yw,other,1,vehicle_2
+p/u,other,5,vehicle_2
+p/v,other,1,vehicle_2
+palfinger,other,1,vehicle_2
+palle,other,1,vehicle_2
+pallet,other,75,vehicle_2
+pallet jac,other,1,vehicle_2
+parke,other,3,vehicle_2
+parked,other,1,vehicle_2
+parks golf,other,1,vehicle_2
+pas,other,28,vehicle_2
+pas v,other,1,vehicle_2
+pasorgvwor,other,1,vehicle_2
+pass,other,11,vehicle_2
+passe,other,3,vehicle_2
+passenger,passenger,8,vehicle_2
+passenger van,passenger,1,vehicle_2
+passenger vehicle,passenger,318607,vehicle_2
+paylo,other,1,vehicle_2
+payloader,other,1,vehicle_2
+pc,other,8,vehicle_2
+pch,other,1,vehicle_2
+pedestrian,other,2,vehicle_2
+pedi cab,other,2,vehicle_2
+pedic,other,7,vehicle_2
+pedicab,other,281,vehicle_2
+penske box,other,1,vehicle_2
+peter,other,1,vehicle_2
+pi,other,1,vehicle_2
+pick,other,33,vehicle_2
+pick rd,other,1,vehicle_2
+pick truck,truck,1,vehicle_2
+pick up,truck,27,vehicle_2
+pick up tr,truck,27,vehicle_2
+pick up truck,truck,5,vehicle_2
+pick-,other,8,vehicle_2
+pick-up,truck,3,vehicle_2
+pick-up tr,truck,6,vehicle_2
+pick-up truck,truck,46370,vehicle_2
+picku,other,25,vehicle_2
+pickup,truck,19,vehicle_2
+pickup sl,truck,1,vehicle_2
+pickup tow,truck,2,vehicle_2
+pickup trailer,truck,1,vehicle_2
+pickup tru,truck,12,vehicle_2
+pickup truck,truck,2,vehicle_2
+pickup w/t,truck,1,vehicle_2
+pickup with mounted camper,truck,52,vehicle_2
+pickup-tow,truck,1,vehicle_2
+pish,other,1,vehicle_2
+pk,other,2620,vehicle_2
+pkup,other,2,vehicle_2
+platf,other,1,vehicle_2
+plow,other,4,vehicle_2
+plow truc,other,1,vehicle_2
+plow truck,truck,2,vehicle_2
+polic,other,2,vehicle_2
+police van,van,1,vehicle_2
+police veh,other,1,vehicle_2
+police vehicle,other,281,vehicle_2
+porta,other,1,vehicle_2
+post,other,4,vehicle_2
+post offic,other,2,vehicle_2
+posta,other,39,vehicle_2
+postal car,other,1,vehicle_2
+postal ser,other,1,vehicle_2
+postal tru,other,12,vehicle_2
+postal truck,truck,1,vehicle_2
+postal van,van,2,vehicle_2
+postal veh,other,4,vehicle_2
+postalvan,van,1,vehicle_2
+postoffice,other,1,vehicle_2
+potal,other,1,vehicle_2
+power,other,23,vehicle_2
+power shov,other,23,vehicle_2
+power shovel,other,8,vehicle_2
+pratt cran,other,1,vehicle_2
+priv ambul,other,1,vehicle_2
+private,other,1,vehicle_2
+private am,other,1,vehicle_2
+psd,other,15,vehicle_2
+pu,other,2,vehicle_2
+pump,other,1,vehicle_2
+pumpe,other,1,vehicle_2
+pumper,other,1,vehicle_2
+pumper tru,other,1,vehicle_2
+push,other,2,vehicle_2
+push cart,other,1,vehicle_2
+push scoot,other,5,vehicle_2
+pz,other,2,vehicle_2
+qbe i,other,1,vehicle_2
+qmz,other,1,vehicle_2
+quad,other,1,vehicle_2
+r/v,other,2,vehicle_2
+ram,other,5,vehicle_2
+ram comm.,other,1,vehicle_2
+ram fb,other,1,vehicle_2
+ram prm,other,1,vehicle_2
+razor,other,1,vehicle_2
+razor scoo,other,4,vehicle_2
+rd bldng m,other,1,vehicle_2
+rd/s,other,10,vehicle_2
+rd\s,other,1,vehicle_2
+rds,other,1,vehicle_2
+rear end,other,1,vehicle_2
+red,other,1,vehicle_2
+red m,other,1,vehicle_2
+red scooter,scooter,1,vehicle_2
+red t,other,1,vehicle_2
+red trailer,truck,1,vehicle_2
+red vehicl,other,1,vehicle_2
+"red,",other,1,vehicle_2
+ref g,other,1,vehicle_2
+refg,other,17,vehicle_2
+refg/,other,1,vehicle_2
+refq,other,1,vehicle_2
+refrg,other,1,vehicle_2
+refri,other,4,vehicle_2
+refriger t,other,1,vehicle_2
+refrigerated van,van,554,vehicle_2
+refrigerator truck,truck,34,vehicle_2
+reg.ambula,other,1,vehicle_2
+renta,other,2,vehicle_2
+rental tru,other,1,vehicle_2
+rental truck,truck,1,vehicle_2
+rented boo,other,1,vehicle_2
+rep,other,5,vehicle_2
+rescu,other,1,vehicle_2
+revel,other,2,vehicle_2
+revel mo'e,other,1,vehicle_2
+revel mope,other,2,vehicle_2
+revel scoo,other,4,vehicle_2
+ride on sc,other,1,vehicle_2
+ridingmown,other,1,vehicle_2
+rmp,other,6,vehicle_2
+rmp v,other,3,vehicle_2
+road,other,12,vehicle_2
+road bldg. machine,other,1,vehicle_2
+road building,other,1,vehicle_2
+road roller,other,1,vehicle_2
+road sweep,other,17,vehicle_2
+road sweeper,other,14,vehicle_2
+roadroller,other,1,vehicle_2
+rolle,other,1,vehicle_2
+rollerblad,other,1,vehicle_2
+rolli,other,1,vehicle_2
+rolloff,other,1,vehicle_2
+roro,other,1,vehicle_2
+rt,other,1,vehicle_2
+rv,other,23,vehicle_2
+ryder,other,1,vehicle_2
+rz,other,1,vehicle_2
+s,other,1,vehicle_2
+s/sp,other,1,vehicle_2
+safet,other,1,vehicle_2
+salt,other,1,vehicle_2
+sanat,other,1,vehicle_2
+sand or agricultural,other,1,vehicle_2
+sand truck,truck,1,vehicle_2
+sanit,other,41,vehicle_2
+sanitation,other,47,vehicle_2
+sanitation truck,truck,3,vehicle_2
+santiation,other,1,vehicle_2
+savana van,van,1,vehicle_2
+sbn,other,2,vehicle_2
+sc,other,2,vehicle_2
+scaff,other,1,vehicle_2
+scava,other,1,vehicle_2
+scho,other,1,vehicle_2
+schoo,other,61,vehicle_2
+school bu,other,1,vehicle_2
+school bus,bus,244,vehicle_2
+school van,van,1,vehicle_2
+schoolbus,bus,1,vehicle_2
+sciss,other,3,vehicle_2
+scl,other,3,vehicle_2
+scom,other,4,vehicle_2
+scoo,other,1,vehicle_2
+scoot,other,87,vehicle_2
+scooter,scooter,407,vehicle_2
+scooter (g,scooter,1,vehicle_2
+scooter bi,scooter,1,vehicle_2
+scooter ga,scooter,1,vehicle_2
+scooter no,scooter,1,vehicle_2
+scooter si,scooter,1,vehicle_2
+scooter w seat,scooter,1,vehicle_2
+scooter/mo,scooter,2,vehicle_2
+scotter,other,1,vehicle_2
+se,other,2,vehicle_2
+seagrave t,other,1,vehicle_2
+seagrave truck,truck,1,vehicle_2
+seated sco,other,1,vehicle_2
+sedan,passenger,451696,vehicle_2
+segway,other,2,vehicle_2
+self,other,15,vehicle_2
+self insur,other,9,vehicle_2
+self insured,other,3,vehicle_2
+self-,other,1,vehicle_2
+self-insured,other,1,vehicle_2
+sem,other,1,vehicle_2
+semi,other,18,vehicle_2
+semi trail,other,5,vehicle_2
+semi-,other,11,vehicle_2
+semi-trail,other,6,vehicle_2
+semitraile,other,1,vehicle_2
+sen,other,1,vehicle_2
+shcoo,other,1,vehicle_2
+short bus,bus,1,vehicle_2
+short scho,other,1,vehicle_2
+shovel,other,1,vehicle_2
+shuttle bus,bus,1,vehicle_2
+silve,other,1,vehicle_2
+single unit,other,1,vehicle_2
+siting mop,other,1,vehicle_2
+skatboard,other,1,vehicle_2
+skate,other,6,vehicle_2
+skate boar,other,3,vehicle_2
+skateboard,other,25,vehicle_2
+skid,other,5,vehicle_2
+skid loade,other,2,vehicle_2
+skid steer,other,2,vehicle_2
+skidsteerl,other,1,vehicle_2
+slingshoot,other,1,vehicle_2
+small,other,4,vehicle_2
+small com veh(4 tires),other,12962,vehicle_2
+small food,other,1,vehicle_2
+small trac,other,1,vehicle_2
+smart,other,2,vehicle_2
+snow,other,1,vehicle_2
+snow mini truck,truck,1,vehicle_2
+snow plow,other,140,vehicle_2
+snow plowe,other,1,vehicle_2
+snowmobile,other,4,vehicle_2
+solid waste,other,1,vehicle_2
+spc,other,8,vehicle_2
+spc p,other,1,vehicle_2
+speac,other,1,vehicle_2
+spec-,other,1,vehicle_2
+speci,other,1,vehicle_2
+special co,other,1,vehicle_2
+special mobile,other,1,vehicle_2
+special pu,other,2,vehicle_2
+special purp com,other,1,vehicle_2
+spinter va,other,1,vehicle_2
+sport utility / station wagon,suv,140204,vehicle_2
+sprin,other,5,vehicle_2
+sprinter,other,5,vehicle_2
+sprinter v,other,17,vehicle_2
+sprinter van,van,2,vehicle_2
+srf,other,2,vehicle_2
+stak,other,8,vehicle_2
+stake or rack,other,183,vehicle_2
+stake truc,other,2,vehicle_2
+stake truck,truck,8,vehicle_2
+stand up s,other,3,vehicle_2
+stand up scooter,scooter,1,vehicle_2
+stand-up s,other,1,vehicle_2
+standing s,other,5,vehicle_2
+standing scooter,scooter,901,vehicle_2
+standup sc,other,1,vehicle_2
+starc,other,1,vehicle_2
+state farm,other,1,vehicle_2
+station wagon/sport utility vehicle,suv,369437,vehicle_2
+sterl,other,1,vehicle_2
+straight t,other,1,vehicle_2
+stree,other,28,vehicle_2
+street cle,other,4,vehicle_2
+street swe,other,22,vehicle_2
+street sweeper,other,4,vehicle_2
+sub,other,2,vehicle_2
+subn,other,132,vehicle_2
+subn tn,other,1,vehicle_2
+subn-,other,1,vehicle_2
+subn/,other,1,vehicle_2
+subn/ambul,other,1,vehicle_2
+subur,other,9,vehicle_2
+suburban,other,14,vehicle_2
+sudan,other,1,vehicle_2
+supercab,other,1,vehicle_2
+suv,suv,10,vehicle_2
+sw,other,2,vehicle_2
+sweep,other,3,vehicle_2
+sweeper,other,7,vehicle_2
+swingloade,other,1,vehicle_2
+swt,other,1,vehicle_2
+t2,other,1,vehicle_2
+t350hd,other,1,vehicle_2
+t630 forkl,other,1,vehicle_2
+t650,other,1,vehicle_2
+tac,other,1,vehicle_2
+tandu,other,1,vehicle_2
+tank,other,15,vehicle_2
+tank truck,truck,20,vehicle_2
+tank wh,other,1,vehicle_2
+tanke,other,4,vehicle_2
+tanker,other,899,vehicle_2
+tariler,other,1,vehicle_2
+taxi,taxi,67956,vehicle_2
+tcr,other,1,vehicle_2
+telehandle,other,1,vehicle_2
+tf,other,3,vehicle_2
+tilla,other,1,vehicle_2
+tilt tande,other,1,vehicle_2
+tk,other,8,vehicle_2
+tkp,other,1,vehicle_2
+tl,other,5,vehicle_2
+tl tr,other,1,vehicle_2
+tl trailer,truck,2,vehicle_2
+tlc v,other,1,vehicle_2
+tlr,other,2,vehicle_2
+toolcat,other,1,vehicle_2
+toolcat fo,other,1,vehicle_2
+tour,other,1,vehicle_2
+tour bus,bus,1,vehicle_2
+tow,other,15,vehicle_2
+tow r,other,1,vehicle_2
+tow t,other,65,vehicle_2
+tow trick,other,1,vehicle_2
+tow trk,other,1,vehicle_2
+tow truck,truck,151,vehicle_2
+tow truck / wrecker,truck,1540,vehicle_2
+tow4,other,1,vehicle_2
+towe,other,1,vehicle_2
+tower,other,2,vehicle_2
+towin,other,1,vehicle_2
+towtr,other,3,vehicle_2
+towtruck,truck,1,vehicle_2
+toyot,other,1,vehicle_2
+toyota,other,2,vehicle_2
+tr,other,3,vehicle_2
+tr/c,other,1,vehicle_2
+tr/c rd,other,1,vehicle_2
+tra,other,1,vehicle_2
+tra/r,other,1,vehicle_2
+trac,other,21,vehicle_2
+track,other,7,vehicle_2
+tracktor t,other,1,vehicle_2
+tract,other,91,vehicle_2
+traction engine,other,1,vehicle_2
+tractor,truck,25,vehicle_2
+tractor crane,truck,2,vehicle_2
+tractor tr,truck,29,vehicle_2
+tractor trailer,truck,372,vehicle_2
+tractor trailor,truck,1,vehicle_2
+tractor truck diesel,truck,11566,vehicle_2
+tractor truck gasoline,truck,1939,vehicle_2
+traffic,other,1,vehicle_2
+trai,other,1,vehicle_2
+trail,other,320,vehicle_2
+trailer,truck,233,vehicle_2
+trailer bo,truck,1,vehicle_2
+trailer fl,truck,1,vehicle_2
+trailer no,truck,2,vehicle_2
+trailer tr,truck,5,vehicle_2
+trailer truck,truck,1,vehicle_2
+trailer-va,truck,1,vehicle_2
+trailer.,truck,1,vehicle_2
+trailer/tr,truck,1,vehicle_2
+trailor,other,9,vehicle_2
+train,other,5,vehicle_2
+train cart,other,1,vehicle_2
+trans,other,2,vehicle_2
+transit,other,1,vehicle_2
+transit mt,other,1,vehicle_2
+transit va,other,3,vehicle_2
+transit van,van,1,vehicle_2
+transport,other,2,vehicle_2
+trash,other,1,vehicle_2
+trc,other,2,vehicle_2
+trc m,other,1,vehicle_2
+trcic,other,1,vehicle_2
+tree cutte,other,1,vehicle_2
+trial,other,2,vehicle_2
+trim,other,1,vehicle_2
+trk,other,21,vehicle_2
+trl,other,31,vehicle_2
+trlpm,other,1,vehicle_2
+trlr,other,8,vehicle_2
+tropicana truck,truck,1,vehicle_2
+trt,other,2,vehicle_2
+truc,other,1,vehicle_2
+trucj,other,1,vehicle_2
+truck,truck,391,vehicle_2
+truck 18 wheeler,truck,1,vehicle_2
+truck cran,truck,1,vehicle_2
+truck crane,truck,3,vehicle_2
+truck ladd,truck,1,vehicle_2
+truck trac,truck,1,vehicle_2
+truck trai,truck,1,vehicle_2
+truck trailer,truck,1,vehicle_2
+truck w/ small wheels,truck,21,vehicle_2
+tt,other,1,vehicle_2
+tuck,other,1,vehicle_2
+tugge,other,1,vehicle_2
+u hau,other,1,vehicle_2
+u haul,other,4,vehicle_2
+u haul mov,other,1,vehicle_2
+u haul tra,other,1,vehicle_2
+u haul tru,other,1,vehicle_2
+u-hau,other,9,vehicle_2
+u-haul,other,4,vehicle_2
+u-haul box truck,truck,1,vehicle_2
+u-haul tru,other,1,vehicle_2
+u-haul truck,truck,1,vehicle_2
+u-haul van,van,3,vehicle_2
+u-tru,other,1,vehicle_2
+u.s p,other,1,vehicle_2
+u.s.p,other,1,vehicle_2
+u/k,other,1,vehicle_2
+uber,other,1,vehicle_2
+ud,other,2,vehicle_2
+uhal,other,1,vehicle_2
+uhal truck,truck,1,vehicle_2
+uhaul,other,15,vehicle_2
+uhaul box,other,1,vehicle_2
+uhaul trai,other,1,vehicle_2
+uhaul truc,other,7,vehicle_2
+uhaul van,van,4,vehicle_2
+uhaulwtowd,other,1,vehicle_2
+uhual,other,4,vehicle_2
+uk,other,2,vehicle_2
+ukn,other,3,vehicle_2
+uknown,other,6,vehicle_2
+uliti,other,1,vehicle_2
+uni,other,1,vehicle_2
+uni e-bike,bicycle,1,vehicle_2
+unicycle,other,2,vehicle_2
+unk,other,479,vehicle_2
+unk female,other,1,vehicle_2
+unk l,other,2,vehicle_2
+unk motor veh,other,1,vehicle_2
+unk t,other,1,vehicle_2
+unk vehicl,other,1,vehicle_2
+"unk,",other,1,vehicle_2
+unk.,other,1,vehicle_2
+unk/l,other,2,vehicle_2
+unkl,other,1,vehicle_2
+unkn,other,11,vehicle_2
+unkno,other,433,vehicle_2
+unknow,other,2,vehicle_2
+unknown,unspecified,81703,vehicle_2
+unknown ca,other,1,vehicle_2
+unknown car,other,755,vehicle_2
+unknown truck,truck,385,vehicle_2
+unknown ve,other,12,vehicle_2
+unknown vehicle,other,205,vehicle_2
+unknw,other,1,vehicle_2
+unkow,other,11,vehicle_2
+unkowm,other,1,vehicle_2
+unkown,other,8,vehicle_2
+unkown veh,other,1,vehicle_2
+unkw,other,1,vehicle_2
+unkwn,other,1,vehicle_2
+unl,other,1,vehicle_2
+unlno,other,1,vehicle_2
+unnko,other,1,vehicle_2
+unnown,other,1,vehicle_2
+ups,other,1,vehicle_2
+ups t,other,1,vehicle_2
+ups truck,truck,4,vehicle_2
+ups van,van,1,vehicle_2
+ups van truck,truck,1,vehicle_2
+us go,other,1,vehicle_2
+us govt ve,other,1,vehicle_2
+us ma,other,1,vehicle_2
+us po,other,23,vehicle_2
+us postal,other,8,vehicle_2
+us sanitat,other,1,vehicle_2
+uspcs truc,other,1,vehicle_2
+uspos,other,1,vehicle_2
+usps,other,108,vehicle_2
+usps box t,other,1,vehicle_2
+usps deliv,other,1,vehicle_2
+usps mail,other,8,vehicle_2
+usps mail truck,truck,1,vehicle_2
+usps mailt,other,1,vehicle_2
+usps post,other,1,vehicle_2
+usps posta,other,2,vehicle_2
+usps self,other,1,vehicle_2
+usps suv,suv,1,vehicle_2
+usps truck,truck,30,vehicle_2
+usps van,van,4,vehicle_2
+usps vehic,other,2,vehicle_2
+usps vehicle,other,1,vehicle_2
+usps#,other,1,vehicle_2
+uspst,other,1,vehicle_2
+ut,other,3,vehicle_2
+util,other,38,vehicle_2
+util truck,truck,1,vehicle_2
+util wh,other,2,vehicle_2
+util.,other,1,vehicle_2
+utili,other,51,vehicle_2
+utility,other,448,vehicle_2
+utility ca,other,1,vehicle_2
+utility task vehicle,other,133,vehicle_2
+utility tr,other,7,vehicle_2
+utility va,other,1,vehicle_2
+utility ve,other,4,vehicle_2
+utilt,other,1,vehicle_2
+utilty van,van,1,vehicle_2
+utlit,other,1,vehicle_2
+utll,other,1,vehicle_2
+utyli,other,1,vehicle_2
+vam,other,1,vehicle_2
+van,van,33596,vehicle_2
+van (,van,1,vehicle_2
+van a,van,1,vehicle_2
+van box tr,van,1,vehicle_2
+van c,van,2,vehicle_2
+van camper,van,50,vehicle_2
+van f,van,2,vehicle_2
+van h,van,1,vehicle_2
+van s,van,1,vehicle_2
+van t,van,17,vehicle_2
+van truck,truck,17,vehicle_2
+van u,van,1,vehicle_2
+van u-haul,van,1,vehicle_2
+van/,van,1,vehicle_2
+van/r,van,1,vehicle_2
+van/t,van,4,vehicle_2
+van/transi,van,1,vehicle_2
+van/truck,truck,5,vehicle_2
+van\t,van,1,vehicle_2
+van`,van,1,vehicle_2
+vanette,van,16,vehicle_2
+vas,other,1,vehicle_2
+vav,other,1,vehicle_2
+veh l,other,1,vehicle_2
+vehic,other,1,vehicle_2
+vehicle 2,other,1,vehicle_2
+vehicle tr,other,1,vehicle_2
+vend,other,1,vehicle_2
+vendor cha,other,1,vehicle_2
+vendor foo,other,1,vehicle_2
+verizon truck,truck,1,vehicle_2
+verizon va,other,1,vehicle_2
+vespa,other,2,vehicle_2
+vms sign,other,1,vehicle_2
+vms t,other,1,vehicle_2
+vn,other,1,vehicle_2
+vol,other,1,vehicle_2
+volvo,other,1,vehicle_2
+wagon,other,16,vehicle_2
+wanc,other,1,vehicle_2
+waste,other,3,vehicle_2
+wc,other,1,vehicle_2
+well driller,other,10,vehicle_2
+wells,other,1,vehicle_2
+wesco,other,2,vehicle_2
+wg,other,1,vehicle_2
+wh,other,1,vehicle_2
+whbl,other,1,vehicle_2
+wheel,other,1,vehicle_2
+wheel barr,other,1,vehicle_2
+wheel load,other,1,vehicle_2
+wheelchair,other,7,vehicle_2
+white,other,13,vehicle_2
+white box,other,1,vehicle_2
+white car,other,1,vehicle_2
+white dodg,other,1,vehicle_2
+white ford,other,1,vehicle_2
+white subu,other,1,vehicle_2
+white tow truck,truck,1,vehicle_2
+white truc,other,1,vehicle_2
+white van,van,8,vehicle_2
+white work,other,2,vehicle_2
+wood chipp,other,1,vehicle_2
+work,other,8,vehicle_2
+work truck,truck,1,vehicle_2
+work van,van,9,vehicle_2
+workcart,other,1,vehicle_2
+workh,other,1,vehicle_2
+workh util,other,1,vehicle_2
+workhorse van,van,1,vehicle_2
+wstr,other,1,vehicle_2
+x,other,1,vehicle_2
+x com,other,4,vehicle_2
+x tow,other,1,vehicle_2
+x trailer,truck,1,vehicle_2
+yello,other,8,vehicle_2
+yellow bus,bus,7,vehicle_2
+yll p,other,1,vehicle_2
+ynk,other,1,vehicle_2
+yps,other,1,vehicle_2
+yw,other,1,vehicle_2
+2 dr sedan,passenger,247,vehicle_3
+3-door,other,14,vehicle_3
+38ab-,other,1,vehicle_3
+4 dr sedan,passenger,4103,vehicle_3
+all-terrain vehicle,other,1,vehicle_3
+amb,other,1,vehicle_3
+ambul,other,13,vehicle_3
+ambulance,other,107,vehicle_3
+amubl,other,1,vehicle_3
+armored truck,truck,7,vehicle_3
+barri,other,1,vehicle_3
+beverage truck,truck,5,vehicle_3
+bicycle,bicycle,187,vehicle_3
+bicyclist,other,24,vehicle_3
+bike,bicycle,544,vehicle_3
+bk,other,1,vehicle_3
+bmw moped,motorcycle,1,vehicle_3
+bobcat,other,1,vehicle_3
+boom,other,1,vehicle_3
+boom 60ft,other,1,vehicle_3
+box,other,1,vehicle_3
+box t,other,2,vehicle_3
+box truck,truck,1023,vehicle_3
+bsd,other,1,vehicle_3
+budget tru,other,1,vehicle_3
+bulk agriculture,other,7,vehicle_3
+bus,bus,1111,vehicle_3
+bus (omnibus),bus,25,vehicle_3
+c1,other,2,vehicle_3
+c3,other,1,vehicle_3
+cargo,other,2,vehicle_3
+cargo van,van,1,vehicle_3
+carry all,other,55,vehicle_3
+chassis cab,other,35,vehicle_3
+cmix,other,1,vehicle_3
+com,other,4,vehicle_3
+comme,other,2,vehicle_3
+commercial,other,3,vehicle_3
+concrete m,other,1,vehicle_3
+concrete mixer,other,28,vehicle_3
+const,other,1,vehicle_3
+constructi,other,1,vehicle_3
+construction equip.,other,4,vehicle_3
+convertible,other,290,vehicle_3
+deliv,other,1,vehicle_3
+delivery t,taxi,1,vehicle_3
+delivery truck,truck,29,vehicle_3
+delivery v,taxi,1,vehicle_3
+delv,other,1,vehicle_3
+dirt bike,other,1,vehicle_3
+dirt-,other,1,vehicle_3
+dlr/transporter,other,2,vehicle_3
+dollar van,van,1,vehicle_3
+dsny garba,other,1,vehicle_3
+dual,other,1,vehicle_3
+dump,truck,145,vehicle_3
+dump truck,truck,3,vehicle_3
+e - moped,motorcycle,1,vehicle_3
+e-bik,other,4,vehicle_3
+e-bike,bicycle,93,vehicle_3
+e-bike (must have pedals),bicycle,7,vehicle_3
+e-scooter,scooter,63,vehicle_3
+e-scooter (sitting),scooter,2,vehicle_3
+e-scooter (standing),scooter,3,vehicle_3
+ecoline va,other,1,vehicle_3
+elect,other,2,vehicle_3
+electric s,other,1,vehicle_3
+ems,other,1,vehicle_3
+enclosed trailer,truck,1,vehicle_3
+f1,other,1,vehicle_3
+fdny,other,2,vehicle_3
+fdny ambulance,other,1,vehicle_3
+fdny fire,other,3,vehicle_3
+fdny firet,other,2,vehicle_3
+fdny ladde,other,1,vehicle_3
+fdny truck,truck,1,vehicle_3
+fdny285 en,other,1,vehicle_3
+fire,other,3,vehicle_3
+fire rig t,other,1,vehicle_3
+fire truck,truck,23,vehicle_3
+fire vehicle,other,6,vehicle_3
+firet,other,2,vehicle_3
+flat,other,2,vehicle_3
+flat bed,other,116,vehicle_3
+flat bed truck,truck,6,vehicle_3
+flat rack,other,10,vehicle_3
+flatbed,other,2,vehicle_3
+food,other,3,vehicle_3
+food truck,truck,1,vehicle_3
+ford,other,3,vehicle_3
+ford-tcn,other,1,vehicle_3
+fork,other,1,vehicle_3
+forkl,other,1,vehicle_3
+forklift,other,1,vehicle_3
+fre,other,1,vehicle_3
+freig,other,1,vehicle_3
+g omt,other,1,vehicle_3
+garbage or refuse,other,69,vehicle_3
+garbage tr,other,4,vehicle_3
+garbage truck,truck,1,vehicle_3
+gator,other,1,vehicle_3
+glass rack,other,1,vehicle_3
+gmc sienna,other,1,vehicle_3
+gmc t,other,1,vehicle_3
+golf cart,other,1,vehicle_3
+gover,other,1,vehicle_3
+harve,other,1,vehicle_3
+hearse (ambulance),other,2,vehicle_3
+heavy,other,1,vehicle_3
+hino motor,other,1,vehicle_3
+home made,other,1,vehicle_3
+horse,other,1,vehicle_3
+horse carriage,other,1,vehicle_3
+house on w,other,1,vehicle_3
+hrse,other,1,vehicle_3
+hurse,other,1,vehicle_3
+ice cream,other,1,vehicle_3
+jeep,other,1,vehicle_3
+jo/de,other,1,vehicle_3
+large com veh(6 or more tires),other,441,vehicle_3
+left scene,other,1,vehicle_3
+lift boom,other,13,vehicle_3
+limo,other,31,vehicle_3
+limo (omnibus),bus,3,vehicle_3
+livery vehicle,taxi,424,vehicle_3
+livestock rack,other,1,vehicle_3
+low speed vehicle,other,1,vehicle_3
+low speed vehicle - truck,truck,1,vehicle_3
+lunch wagon,other,1,vehicle_3
+minicycle,other,1,vehicle_3
+minivan,van,1,vehicle_3
+moped,motorcycle,139,vehicle_3
+moped scoo,motorcycle,1,vehicle_3
+motor,other,1,vehicle_3
+motor home,other,3,vehicle_3
+motor. personal conv.,other,3,vehicle_3
+motorbike,motorcycle,31,vehicle_3
+motorcycle,motorcycle,633,vehicle_3
+motorhome,other,1,vehicle_3
+motorized home,other,3,vehicle_3
+motorscooter,scooter,37,vehicle_3
+moving van,van,1,vehicle_3
+mta b,other,2,vehicle_3
+mta bus,bus,3,vehicle_3
+multi-wheeled vehicle,other,12,vehicle_3
+nyc ambula,other,1,vehicle_3
+nyc sanita,other,1,vehicle_3
+off road vehicle,other,1,vehicle_3
+olm,other,1,vehicle_3
+omt,other,2,vehicle_3
+open body,other,3,vehicle_3
+other,unspecified,1045,vehicle_3
+p/sh,other,1,vehicle_3
+pallet,other,4,vehicle_3
+pas,other,2,vehicle_3
+passenger,passenger,3,vehicle_3
+passenger vehicle,passenger,27713,vehicle_3
+pedicab,other,15,vehicle_3
+pick up,truck,4,vehicle_3
+pick up tr,truck,1,vehicle_3
+pick-up tr,truck,1,vehicle_3
+pick-up truck,truck,3455,vehicle_3
+pickup,truck,3,vehicle_3
+pickup tru,truck,1,vehicle_3
+pickup truck,truck,2,vehicle_3
+pickup with mounted camper,truck,2,vehicle_3
+pk,other,133,vehicle_3
+police veh,other,1,vehicle_3
+police vehicle,other,15,vehicle_3
+posta,other,1,vehicle_3
+postal tru,other,1,vehicle_3
+power,other,1,vehicle_3
+power shov,other,2,vehicle_3
+progressiv,other,1,vehicle_3
+psd,other,1,vehicle_3
+refrigerated van,van,12,vehicle_3
+refrigerator truck,truck,1,vehicle_3
+rental van,van,1,vehicle_3
+ridgeline,other,1,vehicle_3
+road,other,1,vehicle_3
+road sweeper,other,1,vehicle_3
+rv,other,5,vehicle_3
+rv motor h,other,1,vehicle_3
+saltspread,other,1,vehicle_3
+sanit,other,2,vehicle_3
+sanitation truck,truck,2,vehicle_3
+schoo,other,4,vehicle_3
+school bus,bus,10,vehicle_3
+scoot,other,1,vehicle_3
+scooter,scooter,14,vehicle_3
+sedan,passenger,51414,vehicle_3
+semitraile,other,1,vehicle_3
+short,other,1,vehicle_3
+sierra,other,1,vehicle_3
+small com veh(4 tires),other,435,vehicle_3
+snow plow,other,2,vehicle_3
+spc,other,1,vehicle_3
+sport utility / station wagon,suv,13358,vehicle_3
+sprinter,other,2,vehicle_3
+sprinter v,other,2,vehicle_3
+sprinter van,van,1,vehicle_3
+stake or rack,other,7,vehicle_3
+standing scooter,scooter,7,vehicle_3
+station wa,other,1,vehicle_3
+station wagon/sport utility vehicle,suv,42958,vehicle_3
+stree,other,1,vehicle_3
+street swe,other,1,vehicle_3
+subn,other,23,vehicle_3
+suburban,other,1,vehicle_3
+suv /,suv,1,vehicle_3
+tank,other,1,vehicle_3
+tank truck,truck,1,vehicle_3
+tanker,other,23,vehicle_3
+taxi,taxi,3452,vehicle_3
+tlr,other,1,vehicle_3
+tow,other,1,vehicle_3
+tow t,other,3,vehicle_3
+tow truck,truck,13,vehicle_3
+tow truck / wrecker,truck,101,vehicle_3
+tow-truck,truck,1,vehicle_3
+trac,other,1,vehicle_3
+tract,other,8,vehicle_3
+tractor tr,truck,2,vehicle_3
+tractor trailer,truck,13,vehicle_3
+tractor truck diesel,truck,430,vehicle_3
+tractor truck gasoline,truck,63,vehicle_3
+trail,other,14,vehicle_3
+trailer,truck,30,vehicle_3
+trailor,other,1,vehicle_3
+transport,other,2,vehicle_3
+trialer,other,1,vehicle_3
+trl,other,2,vehicle_3
+truck,truck,15,vehicle_3
+u haul,other,1,vehicle_3
+uhal renta,other,1,vehicle_3
+uhaul,other,2,vehicle_3
+uhaul box,other,1,vehicle_3
+uhaul box truck,truck,1,vehicle_3
+uhaul trai,other,1,vehicle_3
+uhaul van,van,1,vehicle_3
+unattached,other,1,vehicle_3
+unicycle,other,1,vehicle_3
+unk,other,13,vehicle_3
+unkno,other,2,vehicle_3
+unknown,unspecified,3294,vehicle_3
+unknown car,other,52,vehicle_3
+unknown truck,truck,15,vehicle_3
+unknown vehicle,other,9,vehicle_3
+unkown,other,1,vehicle_3
+ups truck,truck,1,vehicle_3
+ups van,van,1,vehicle_3
+us goverme,other,1,vehicle_3
+usps,other,3,vehicle_3
+usps mail,other,1,vehicle_3
+usps posta,other,1,vehicle_3
+utili,other,2,vehicle_3
+utility,other,53,vehicle_3
+utility task vehicle,other,13,vehicle_3
+utility tr,other,1,vehicle_3
+utility va,other,1,vehicle_3
+van,van,1973,vehicle_3
+van camper,van,2,vehicle_3
+van truck,truck,3,vehicle_3
+vanette,van,1,vehicle_3
+vehicle tr,other,1,vehicle_3
+veriz,other,1,vehicle_3
+vs2,other,1,vehicle_3
+well driller,other,1,vehicle_3
+white van,van,1,vehicle_3
+work van,van,2,vehicle_3
+wubn,other,1,vehicle_3
+yello,other,1,vehicle_3
+2 dr sedan,passenger,61,vehicle_4
+3-door,other,2,vehicle_4
+4 dr sedan,passenger,980,vehicle_4
+ambul,other,1,vehicle_4
+ambulance,other,11,vehicle_4
+beverage truck,truck,3,vehicle_4
+bicycle,bicycle,23,vehicle_4
+bike,bicycle,42,vehicle_4
+boat,other,1,vehicle_4
+box,other,1,vehicle_4
+box truck,truck,160,vehicle_4
+bulk agriculture,other,1,vehicle_4
+bulldozer,other,1,vehicle_4
+burg,other,1,vehicle_4
+bus,bus,168,vehicle_4
+bus (omnibus),bus,7,vehicle_4
+cargo van,van,1,vehicle_4
+carry all,other,14,vehicle_4
+chassis cab,other,5,vehicle_4
+com,other,1,vehicle_4
+commercial,other,1,vehicle_4
+commercial truck,truck,1,vehicle_4
+concrete mixer,other,1,vehicle_4
+convertible,other,55,vehicle_4
+courier,other,1,vehicle_4
+deliv,other,1,vehicle_4
+delivery t,taxi,1,vehicle_4
+delivery truck,truck,5,vehicle_4
+dlr/transporter,other,1,vehicle_4
+dump,truck,35,vehicle_4
+dump truck,truck,1,vehicle_4
+e-bike,bicycle,15,vehicle_4
+e-scooter,scooter,10,vehicle_4
+econoline,other,2,vehicle_4
+elecric mo,other,1,vehicle_4
+electric m,other,1,vehicle_4
+fdny,other,1,vehicle_4
+fdny frie truck,truck,1,vehicle_4
+fire truck,truck,2,vehicle_4
+firetruck,truck,2,vehicle_4
+flat bed,other,15,vehicle_4
+flat bed truck,truck,2,vehicle_4
+flatbed tr,other,1,vehicle_4
+garbage or refuse,other,17,vehicle_4
+jeep,other,1,vehicle_4
+large com veh(6 or more tires),other,58,vehicle_4
+lift boom,other,2,vehicle_4
+limo,other,8,vehicle_4
+livery vehicle,taxi,54,vehicle_4
+low speed vehicle,other,1,vehicle_4
+moped,motorcycle,25,vehicle_4
+motorbike,motorcycle,1,vehicle_4
+motorcycle,motorcycle,125,vehicle_4
+motorscooter,scooter,3,vehicle_4
+multi-wheeled vehicle,other,3,vehicle_4
+nyc transi,other,1,vehicle_4
+omni bus,bus,1,vehicle_4
+open body,other,1,vehicle_4
+other,unspecified,189,vehicle_4
+pas 5,other,1,vehicle_4
+passenger,passenger,2,vehicle_4
+passenger vehicle,passenger,5969,vehicle_4
+pedicab,other,2,vehicle_4
+pick up,truck,1,vehicle_4
+pick up tr,truck,3,vehicle_4
+pick-up,truck,1,vehicle_4
+pick-up tr,truck,1,vehicle_4
+pick-up truck,truck,703,vehicle_4
+pickup tru,truck,1,vehicle_4
+pk,other,28,vehicle_4
+police vehicle,other,4,vehicle_4
+refrigerated van,van,3,vehicle_4
+rv,other,1,vehicle_4
+rv motorho,other,1,vehicle_4
+sanitation,other,1,vehicle_4
+school bus,bus,3,vehicle_4
+scooter,scooter,4,vehicle_4
+sedan,passenger,12613,vehicle_4
+semi-truck,truck,1,vehicle_4
+small com veh(4 tires),other,56,vehicle_4
+snowmobile,other,1,vehicle_4
+sport utility / station wagon,suv,2852,vehicle_4
+sprin,other,1,vehicle_4
+stake or rack,other,1,vehicle_4
+station wagon/sport utility vehicle,suv,10867,vehicle_4
+street sweeper,other,1,vehicle_4
+subn,other,6,vehicle_4
+suburban,other,1,vehicle_4
+tanker,other,6,vehicle_4
+taxi,taxi,650,vehicle_4
+tlr,other,1,vehicle_4
+tow t,other,1,vehicle_4
+tow truck,truck,4,vehicle_4
+tow truck / wrecker,truck,14,vehicle_4
+toyot,other,1,vehicle_4
+tract,other,2,vehicle_4
+tractor tr,truck,1,vehicle_4
+tractor trailer,truck,3,vehicle_4
+tractor truck diesel,truck,57,vehicle_4
+tractor truck gasoline,truck,5,vehicle_4
+trail,other,2,vehicle_4
+trailer,truck,3,vehicle_4
+trailor,other,2,vehicle_4
+uhaul,other,1,vehicle_4
+unk,other,3,vehicle_4
+unknown,unspecified,595,vehicle_4
+unknown car,other,6,vehicle_4
+unknown truck,truck,3,vehicle_4
+utility,other,17,vehicle_4
+utility task vehicle,other,4,vehicle_4
+van,van,357,vehicle_4
+work van,van,1,vehicle_4
+2 dr sedan,passenger,22,vehicle_5
+4 dr sedan,passenger,249,vehicle_5
+ambulance,other,5,vehicle_5
+armored truck,truck,1,vehicle_5
+back,other,1,vehicle_5
+bicycle,bicycle,7,vehicle_5
+bicyclist,other,1,vehicle_5
+bike,bicycle,15,vehicle_5
+box truck,truck,46,vehicle_5
+bulk agriculture,other,1,vehicle_5
+bus,bus,31,vehicle_5
+c3,other,1,vehicle_5
+carry all,other,3,vehicle_5
+chassis cab,other,1,vehicle_5
+concrete mixer,other,1,vehicle_5
+convertible,other,15,vehicle_5
+delivery truck,truck,3,vehicle_5
+dump,truck,9,vehicle_5
+e-bike,bicycle,5,vehicle_5
+e-scooter,scooter,4,vehicle_5
+fdny truck,truck,1,vehicle_5
+flat bed,other,2,vehicle_5
+flat rack,other,1,vehicle_5
+ford super,other,1,vehicle_5
+front,other,1,vehicle_5
+garbage or refuse,other,2,vehicle_5
+jeep,other,1,vehicle_5
+large com veh(6 or more tires),other,13,vehicle_5
+livery vehicle,taxi,9,vehicle_5
+lunch wagon,other,1,vehicle_5
+moped,motorcycle,7,vehicle_5
+motorcycle,motorcycle,42,vehicle_5
+motorscooter,scooter,3,vehicle_5
+oml,other,1,vehicle_5
+other,unspecified,49,vehicle_5
+pallet,other,1,vehicle_5
+passenger vehicle,passenger,1487,vehicle_5
+pedicab,other,1,vehicle_5
+pick-up truck,truck,219,vehicle_5
+pk,other,7,vehicle_5
+police vehicle,other,1,vehicle_5
+ram,other,1,vehicle_5
+scooter,scooter,2,vehicle_5
+sedan,passenger,3628,vehicle_5
+small com veh(4 tires),other,10,vehicle_5
+snow plow,other,2,vehicle_5
+snowmobile,other,1,vehicle_5
+soccer,other,1,vehicle_5
+sport utility / station wagon,suv,802,vehicle_5
+station wagon/sport utility vehicle,suv,3098,vehicle_5
+street swe,other,1,vehicle_5
+tanker,other,1,vehicle_5
+taxi,taxi,157,vehicle_5
+tow truck / wrecker,truck,2,vehicle_5
+tractor tr,truck,1,vehicle_5
+tractor truck diesel,truck,14,vehicle_5
+tractor truck gasoline,truck,5,vehicle_5
+trailer,truck,3,vehicle_5
+trailor,other,1,vehicle_5
+trk,other,1,vehicle_5
+truck,truck,2,vehicle_5
+uhaul trai,other,1,vehicle_5
+unk,other,1,vehicle_5
+unknown,unspecified,94,vehicle_5
+unknown car,other,1,vehicle_5
+usps mail,other,1,vehicle_5
+utility,other,2,vehicle_5
+utility task vehicle,other,1,vehicle_5
+van,van,96,vehicle_5
+van ford,van,1,vehicle_5
+wagon,other,1,vehicle_5
+1,other,10,factor_1
+80,other,101,factor_1
+accelerator defective,other,1235,factor_1
+aggressive driving/road rage,other,11205,factor_1
+alcohol involvement,impairment,26246,factor_1
+animals action,other,1743,factor_1
+backing unsafely,other,81225,factor_1
+brakes defective,equipment,7570,factor_1
+cannabis involvement,other,43,factor_1
+cell phone (hand-held),distraction,698,factor_1
+cell phone (hands-free),distraction,282,factor_1
+does not apply,other,84737,factor_1
+driver inattention/distraction,distraction,454292,factor_1
+driver inexperience,other,36432,factor_1
+driverless/runaway vehicle,other,1460,factor_1
+drug involvement,impairment,15,factor_1
+drugs (illegal),impairment,1390,factor_1
+eating or drinking,other,148,factor_1
+failure to keep right,other,3448,factor_1
+failure to maintain lane,other,98,factor_1
+failure to yield right-of-way,yield,135613,factor_1
+failure to yield to an emergency vehicle,yield,48,factor_1
+fatigued/drowsy,impairment,47590,factor_1
+fell asleep,impairment,6520,factor_1
+following too closely,following,118644,factor_1
+glare,visibility,4469,factor_1
+headlights defective,other,158,factor_1
+illnes,other,2030,factor_1
+illness,other,2158,factor_1
+lane marking improper/inadequate,other,1086,factor_1
+listening/using headphones,other,27,factor_1
+lost consciousness,other,20918,factor_1
+obstruction/debris,visibility,4724,factor_1
+other electronic device,other,2348,factor_1
+other lighting defects,other,219,factor_1
+other vehicular,other,72538,factor_1
+outside car distraction,distraction,13241,factor_1
+over-correcting/over-steering,equipment,54,factor_1
+oversized vehicle,other,13260,factor_1
+passenger distraction,distraction,8657,factor_1
+passing or lane usage improper,turn_lane,63497,factor_1
+passing too closely,turn_lane,56350,factor_1
+pavement defective,road_weather,2688,factor_1
+pavement slippery,road_weather,21169,factor_1
+pedestrian/bicyclist/other pedestrian error/confusion,other,12335,factor_1
+physical disability,other,9457,factor_1
+prescription medication,other,15436,factor_1
+reaction to other uninvolved vehicle,other,1337,factor_1
+reaction to uninvolved vehicle,other,22229,factor_1
+related to bus stop,other,19,factor_1
+shoulders defective/improper,other,101,factor_1
+slow moving vehicle,other,54,factor_1
+steering failure,equipment,3336,factor_1
+texting,other,57,factor_1
+tinted windows,other,216,factor_1
+tire failure/inadequate,equipment,2798,factor_1
+tire/wheel failure/inadequate,equipment,80,factor_1
+tow hitch defective,other,249,factor_1
+traffic control device improper/non-working,signal,976,factor_1
+traffic control disregarded,signal,40828,factor_1
+turning improperly,turn_lane,54863,factor_1
+unsafe lane changing,turn_lane,43776,factor_1
+unsafe speed,speed,34447,factor_1
+unspecified,unspecified,730550,factor_1
+using on board navigation device,other,176,factor_1
+vehicle vandalism,other,158,factor_1
+view obstructed/limited,other,15780,factor_1
+windshield inadequate,other,91,factor_1
+1,other,5,factor_2
+80,other,22,factor_2
+accelerator defective,other,90,factor_2
+aggressive driving/road rage,other,2448,factor_2
+alcohol involvement,impairment,2691,factor_2
+animals action,other,78,factor_2
+backing unsafely,other,10629,factor_2
+brakes defective,equipment,658,factor_2
+cannabis involvement,other,31,factor_2
+cell phone (hand-held),distraction,125,factor_2
+cell phone (hands-free),distraction,61,factor_2
+does not apply,other,44389,factor_2
+driver inattention/distraction,distraction,121097,factor_2
+driver inexperience,other,9152,factor_2
+driverless/runaway vehicle,other,158,factor_2
+drug involvement,impairment,7,factor_2
+drugs (illegal),impairment,181,factor_2
+eating or drinking,other,23,factor_2
+failure to keep right,other,807,factor_2
+failure to maintain lane,other,241,factor_2
+failure to yield right-of-way,yield,21315,factor_2
+failure to yield to an emergency vehicle,yield,98,factor_2
+fatigued/drowsy,impairment,10882,factor_2
+fell asleep,impairment,626,factor_2
+following too closely,following,26470,factor_2
+glare,visibility,556,factor_2
+headlights defective,other,75,factor_2
+illnes,other,88,factor_2
+illness,other,436,factor_2
+lane marking improper/inadequate,other,601,factor_2
+listening/using headphones,other,16,factor_2
+lost consciousness,other,5280,factor_2
+obstruction/debris,visibility,815,factor_2
+other electronic device,other,632,factor_2
+other lighting defects,other,63,factor_2
+other vehicular,other,36257,factor_2
+outside car distraction,distraction,2741,factor_2
+over-correcting/over-steering,equipment,34,factor_2
+oversized vehicle,other,2617,factor_2
+passenger distraction,distraction,1757,factor_2
+passing or lane usage improper,turn_lane,17684,factor_2
+passing too closely,turn_lane,12587,factor_2
+pavement defective,road_weather,215,factor_2
+pavement slippery,road_weather,4622,factor_2
+pedestrian/bicyclist/other pedestrian error/confusion,other,3491,factor_2
+physical disability,other,2218,factor_2
+prescription medication,other,3028,factor_2
+reaction to other uninvolved vehicle,other,377,factor_2
+reaction to uninvolved vehicle,other,3883,factor_2
+related to bus stop,other,24,factor_2
+shoulders defective/improper,other,20,factor_2
+slow moving vehicle,other,35,factor_2
+steering failure,equipment,160,factor_2
+texting,other,4,factor_2
+tinted windows,other,61,factor_2
+tire failure/inadequate,equipment,123,factor_2
+tire/wheel failure/inadequate,equipment,17,factor_2
+tow hitch defective,other,37,factor_2
+traffic control device improper/non-working,signal,586,factor_2
+traffic control disregarded,signal,10378,factor_2
+turning improperly,turn_lane,11108,factor_2
+unsafe lane changing,turn_lane,9056,factor_2
+unsafe speed,speed,8378,factor_2
+unspecified,unspecified,1536911,factor_2
+using on board navigation device,other,16,factor_2
+vehicle vandalism,other,30,factor_2
+view obstructed/limited,other,3861,factor_2
+windshield inadequate,other,8,factor_2
+1,other,1,factor_3
+80,other,3,factor_3
+accelerator defective,other,8,factor_3
+aggressive driving/road rage,other,108,factor_3
+alcohol involvement,impairment,216,factor_3
+animals action,other,9,factor_3
+backing unsafely,other,122,factor_3
+brakes defective,equipment,59,factor_3
+cannabis involvement,other,4,factor_3
+cell phone (hand-held),distraction,1,factor_3
+cell phone (hands-free),distraction,2,factor_3
+does not apply,other,7909,factor_3
+driver inattention/distraction,distraction,2929,factor_3
+driver inexperience,other,282,factor_3
+driverless/runaway vehicle,other,21,factor_3
+drugs (illegal),impairment,13,factor_3
+eating or drinking,other,1,factor_3
+failure to keep right,other,32,factor_3
+failure to maintain lane,other,11,factor_3
+failure to yield right-of-way,yield,195,factor_3
+fatigued/drowsy,impairment,857,factor_3
+fell asleep,impairment,74,factor_3
+following too closely,following,2652,factor_3
+glare,visibility,20,factor_3
+headlights defective,other,1,factor_3
+illnes,other,9,factor_3
+illness,other,7,factor_3
+lane marking improper/inadequate,other,4,factor_3
+lost consciousness,other,44,factor_3
+obstruction/debris,visibility,83,factor_3
+other electronic device,other,38,factor_3
+other vehicular,other,3468,factor_3
+outside car distraction,distraction,180,factor_3
+oversized vehicle,other,25,factor_3
+passenger distraction,distraction,30,factor_3
+passing or lane usage improper,turn_lane,250,factor_3
+passing too closely,turn_lane,140,factor_3
+pavement defective,road_weather,20,factor_3
+pavement slippery,road_weather,451,factor_3
+pedestrian/bicyclist/other pedestrian error/confusion,other,48,factor_3
+physical disability,other,23,factor_3
+prescription medication,other,22,factor_3
+reaction to other uninvolved vehicle,other,2,factor_3
+reaction to uninvolved vehicle,other,258,factor_3
+related to bus stop,other,1,factor_3
+shoulders defective/improper,other,1,factor_3
+slow moving vehicle,other,3,factor_3
+steering failure,equipment,7,factor_3
+tinted windows,other,4,factor_3
+tire failure/inadequate,equipment,9,factor_3
+tire/wheel failure/inadequate,equipment,1,factor_3
+tow hitch defective,other,3,factor_3
+traffic control device improper/non-working,signal,15,factor_3
+traffic control disregarded,signal,206,factor_3
+turning improperly,turn_lane,117,factor_3
+unsafe lane changing,turn_lane,169,factor_3
+unsafe speed,speed,423,factor_3
+unspecified,unspecified,145950,factor_3
+vehicle vandalism,other,1,factor_3
+view obstructed/limited,other,58,factor_3
+accelerator defective,other,1,factor_4
+aggressive driving/road rage,other,23,factor_4
+alcohol involvement,impairment,50,factor_4
+animals action,other,3,factor_4
+backing unsafely,other,15,factor_4
+brakes defective,equipment,9,factor_4
+cell phone (hand-held),distraction,1,factor_4
+does not apply,other,2202,factor_4
+driver inattention/distraction,distraction,424,factor_4
+driver inexperience,other,38,factor_4
+driverless/runaway vehicle,other,5,factor_4
+drugs (illegal),impairment,5,factor_4
+failure to keep right,other,7,factor_4
+failure to maintain lane,other,1,factor_4
+failure to yield right-of-way,yield,25,factor_4
+failure to yield to an emergency vehicle,yield,1,factor_4
+fatigued/drowsy,impairment,171,factor_4
+fell asleep,impairment,22,factor_4
+following too closely,following,517,factor_4
+glare,visibility,1,factor_4
+illnes,other,2,factor_4
+illness,other,2,factor_4
+lost consciousness,other,3,factor_4
+obstruction/debris,visibility,24,factor_4
+other electronic device,other,9,factor_4
+other vehicular,other,781,factor_4
+outside car distraction,distraction,35,factor_4
+oversized vehicle,other,2,factor_4
+passenger distraction,distraction,2,factor_4
+passing or lane usage improper,turn_lane,32,factor_4
+passing too closely,turn_lane,14,factor_4
+pavement defective,road_weather,5,factor_4
+pavement slippery,road_weather,137,factor_4
+pedestrian/bicyclist/other pedestrian error/confusion,other,1,factor_4
+physical disability,other,3,factor_4
+prescription medication,other,3,factor_4
+reaction to uninvolved vehicle,other,59,factor_4
+steering failure,equipment,2,factor_4
+tire failure/inadequate,equipment,3,factor_4
+tow hitch defective,other,2,factor_4
+traffic control device improper/non-working,signal,2,factor_4
+traffic control disregarded,signal,34,factor_4
+turning improperly,turn_lane,10,factor_4
+unsafe lane changing,turn_lane,16,factor_4
+unsafe speed,speed,86,factor_4
+unspecified,unspecified,33661,factor_4
+view obstructed/limited,other,5,factor_4
+windshield inadequate,other,1,factor_4
+accelerator defective,other,1,factor_5
+aggressive driving/road rage,other,5,factor_5
+alcohol involvement,impairment,16,factor_5
+animals action,other,1,factor_5
+backing unsafely,other,2,factor_5
+brakes defective,equipment,3,factor_5
+does not apply,other,640,factor_5
+driver inattention/distraction,distraction,92,factor_5
+driver inexperience,other,14,factor_5
+driverless/runaway vehicle,other,1,factor_5
+drugs (illegal),impairment,2,factor_5
+failure to keep right,other,2,factor_5
+failure to yield right-of-way,yield,5,factor_5
+fatigued/drowsy,impairment,41,factor_5
+fell asleep,impairment,5,factor_5
+following too closely,following,134,factor_5
+glare,visibility,1,factor_5
+illness,other,1,factor_5
+lost consciousness,other,1,factor_5
+obstruction/debris,visibility,11,factor_5
+other electronic device,other,2,factor_5
+other vehicular,other,234,factor_5
+outside car distraction,distraction,8,factor_5
+oversized vehicle,other,1,factor_5
+passing or lane usage improper,turn_lane,5,factor_5
+passing too closely,turn_lane,4,factor_5
+pavement defective,road_weather,1,factor_5
+pavement slippery,road_weather,57,factor_5
+physical disability,other,1,factor_5
+reaction to uninvolved vehicle,other,15,factor_5
+slow moving vehicle,other,1,factor_5
+steering failure,equipment,1,factor_5
+tire failure/inadequate,equipment,1,factor_5
+tow hitch defective,other,1,factor_5
+traffic control device improper/non-working,signal,1,factor_5
+traffic control disregarded,signal,5,factor_5
+turning improperly,turn_lane,1,factor_5
+unsafe lane changing,turn_lane,3,factor_5
+unsafe speed,speed,20,factor_5
+unspecified,unspecified,9202,factor_5
+view obstructed/limited,other,1,factor_5
