@@ -1,0 +1,98 @@
+variable,dtype,source_or_definition
+crash_date,string,CRASH DATE
+crash_time,string,CRASH TIME
+borough,category,BOROUGH
+zip,category,ZIP CODE
+latitude,float64,LATITUDE
+longitude,float64,LONGITUDE
+location,string,LOCATION
+on_street,category,ON STREET NAME
+cross_street,category,CROSS STREET NAME
+off_street,category,OFF STREET NAME
+total_injuries,float64,NUMBER OF PERSONS INJURED
+total_fatalities,float64,NUMBER OF PERSONS KILLED
+pedestrian_injuries,float64,NUMBER OF PEDESTRIANS INJURED
+pedestrian_fatalities,float64,NUMBER OF PEDESTRIANS KILLED
+cyclist_injuries,float64,NUMBER OF CYCLIST INJURED
+cyclist_fatalities,float64,NUMBER OF CYCLIST KILLED
+motorist_injuries,float64,NUMBER OF MOTORIST INJURED
+motorist_fatalities,float64,NUMBER OF MOTORIST KILLED
+factor_1,category,CONTRIBUTING FACTOR VEHICLE 1
+factor_2,category,CONTRIBUTING FACTOR VEHICLE 2
+factor_3,category,CONTRIBUTING FACTOR VEHICLE 3
+factor_4,category,CONTRIBUTING FACTOR VEHICLE 4
+factor_5,category,CONTRIBUTING FACTOR VEHICLE 5
+collision_id,string,COLLISION_ID
+vehicle_1,category,VEHICLE TYPE CODE 1
+vehicle_2,category,VEHICLE TYPE CODE 2
+vehicle_3,category,VEHICLE TYPE CODE 3
+vehicle_4,category,VEHICLE TYPE CODE 4
+vehicle_5,category,VEHICLE TYPE CODE 5
+date,datetime64[ns],Derived: date
+year,Int16,Derived: year
+month,Int8,Derived: month
+weekday,Int8,Derived: weekday
+hour,Int8,Derived: hour
+period,period[M],Derived: period
+weekend,Int8,Derived: weekend
+season,category,Derived: season
+time_band,category,Derived: time_band
+rush_hour,Int8,Derived: rush_hour
+complete_injuries,bool,Derived: complete_injuries
+injury_crash,Int8,Derived: injury_crash
+fatal_crash,Int8,Derived: fatal_crash
+harmful_crash,Int8,Derived: harmful_crash
+road_user_injuries,float64,Derived: road_user_injuries
+pedestrian_injury_present,Int8,Derived: pedestrian_injury_present
+cyclist_injury_present,Int8,Derived: cyclist_injury_present
+motorist_injury_present,Int8,Derived: motorist_injury_present
+injury_discrepancy,bool,Derived: injury_discrepancy
+fatality_discrepancy,bool,Derived: fatality_discrepancy
+vg_1,category,Derived: vg_1
+vg_2,category,Derived: vg_2
+vg_3,category,Derived: vg_3
+vg_4,category,Derived: vg_4
+vg_5,category,Derived: vg_5
+fg_1,category,Derived: fg_1
+fg_2,category,Derived: fg_2
+fg_3,category,Derived: fg_3
+fg_4,category,Derived: fg_4
+fg_5,category,Derived: fg_5
+coordinate_ok,bool,Derived: coordinate_ok
+street_pair,category,Derived: street_pair
+easting,float64,Derived: easting
+northing,float64,Derived: northing
+grid,category,Derived: grid
+veh_passenger,int8,Derived: veh_passenger
+veh_suv,int8,Derived: veh_suv
+veh_truck,int8,Derived: veh_truck
+veh_bus,int8,Derived: veh_bus
+veh_taxi,int8,Derived: veh_taxi
+veh_van,int8,Derived: veh_van
+veh_bicycle,int8,Derived: veh_bicycle
+veh_motorcycle,int8,Derived: veh_motorcycle
+veh_scooter,int8,Derived: veh_scooter
+veh_other,int8,Derived: veh_other
+veh_unspecified,int8,Derived: veh_unspecified
+fac_distraction,int8,Derived: fac_distraction
+fac_yield,int8,Derived: fac_yield
+fac_following,int8,Derived: fac_following
+fac_speed,int8,Derived: fac_speed
+fac_turn_lane,int8,Derived: fac_turn_lane
+fac_signal,int8,Derived: fac_signal
+fac_impairment,int8,Derived: fac_impairment
+fac_visibility,int8,Derived: fac_visibility
+fac_road_weather,int8,Derived: fac_road_weather
+fac_equipment,int8,Derived: fac_equipment
+fac_other,int8,Derived: fac_other
+fac_unspecified,int8,Derived: fac_unspecified
+reported_vehicle_slots,int8,Derived: reported_vehicle_slots
+reported_factor_slots,int8,Derived: reported_factor_slots
+truck_yield_pair,int8,Derived: truck_yield_pair
+bicycle_truck,int8,Derived: bicycle_truck
+afternoon_weekend,int8,Derived: afternoon_weekend
+hour_sin,float64,Derived: hour_sin
+hour_cos,float64,Derived: hour_cos
+full_year,boolean,Derived: full_year
+diagnostic_ok,boolean,Derived: diagnostic_ok
+spatial_ok,bool,Derived: spatial_ok
