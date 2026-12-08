@@ -1,0 +1,232 @@
+{
+  "source": {
+    "source": "NYPD Motor Vehicle Collisions – Crashes",
+    "url": "https://data.cityofnewyork.us/Public-Safety/Motor-Vehicle-Collisions-Crashes/h9gi-nx95",
+    "expected_snapshot_download": "2026-11-24",
+    "sha256": "054bbdb21d3bab61a06a43fa71d9d85215e4856f3879cb3349cc4737baeccaf3",
+    "bytes": 599431438,
+    "python": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "pandas": "2.3.3",
+    "numpy": "2.4.6",
+    "sklearn": "1.9.1",
+    "scipy": "1.18.0",
+    "statsmodels": "0.14.6",
+    "pyproj": "3.8.0",
+    "rows": 2307963
+  },
+  "seed": 42,
+  "grid_size": 1000,
+  "min_area_crashes": 12,
+  "primary_capacity": 25,
+  "train_limit": 500000,
+  "inference_limit": 500000,
+  "forecast_features": {
+    "cyclist_injuries": "Trends",
+    "motorist_injuries": "Rolling history",
+    "pedestrian_injuries": "Rolling history"
+  },
+  "diagnostic_features": {
+    "cyclist_injuries": "Context + factors",
+    "motorist_injuries": "Interactions",
+    "pedestrian_injuries": "Interactions"
+  },
+  "selected_forecast": [
+    {
+      "target": "cyclist_injuries",
+      "model": "SVR",
+      "configuration": "1: {'C': 1.0, 'gamma': 'scale', 'epsilon': 0.1}",
+      "start_year": 2017,
+      "stable": true,
+      "MAE": 0.4619341623031818,
+      "RMSE": 0.8496949819407162,
+      "R2": 0.4478595861551582,
+      "Poisson_deviance": 1.1599892941479395,
+      "WAPE": 0.8188187609602804,
+      "bias": -0.13838530343954772
+    },
+    {
+      "target": "pedestrian_injuries",
+      "model": "SVR",
+      "configuration": "1: {'C': 1.0, 'gamma': 'scale', 'epsilon': 0.1}",
+      "start_year": 2022,
+      "stable": true,
+      "MAE": 0.7187886445029856,
+      "RMSE": 1.174423065127072,
+      "R2": 0.3836338132238798,
+      "Poisson_deviance": 1.580542279046741,
+      "WAPE": 0.7203705956492333,
+      "bias": -0.22216454720350245
+    },
+    {
+      "target": "motorist_injuries",
+      "model": "Boosting",
+      "configuration": "1: {'max_iter': 80, 'max_leaf_nodes': 15, 'learning_rate': 0.08}",
+      "start_year": 2017,
+      "stable": true,
+      "MAE": 2.115449870804828,
+      "RMSE": 3.1058509131920653,
+      "R2": 0.45790539077657544,
+      "Poisson_deviance": 2.270477427864161,
+      "WAPE": 0.5472855988458982,
+      "bias": -0.4381458259398858
+    }
+  ],
+  "best_baseline": {
+    "cyclist_injuries": "Historical mean",
+    "motorist_injuries": "Mean 12",
+    "pedestrian_injuries": "Historical mean"
+  },
+  "historical_priority": "Injury burden",
+  "test_years": [
+    2024,
+    2025
+  ],
+  "confirmation": true,
+  "forecast_svr": true,
+  "forecast_neural": true,
+  "revision": "retrospective revision after original evaluation",
+  "diagnostic_validation_folds": [
+    [
+      "2021-12-31",
+      "2022-01-01",
+      "2022-12-31"
+    ],
+    [
+      "2022-12-31",
+      "2023-01-01",
+      "2023-12-31"
+    ]
+  ],
+  "forecast_calibration": "[0.91853416 0.8133141  1.0220785 ]",
+  "forecast_refit_stable": {
+    "pedestrian_injuries": true,
+    "cyclist_injuries": true,
+    "motorist_injuries": true
+  },
+  "bias_limit": 0.1,
+  "allocation_scenarios": {
+    "Overall": [
+      0,
+      0,
+      0
+    ],
+    "Pedestrian only": [
+      25,
+      0,
+      0
+    ],
+    "Cyclist only": [
+      0,
+      25,
+      0
+    ],
+    "Motorist only": [
+      0,
+      0,
+      25
+    ],
+    "Balanced": [
+      8,
+      8,
+      9
+    ],
+    "Vulnerable road users": [
+      10,
+      10,
+      5
+    ],
+    "Motorist emphasis": [
+      5,
+      5,
+      15
+    ],
+    "Pedestrian emphasis": [
+      15,
+      5,
+      5
+    ],
+    "Cyclist emphasis": [
+      5,
+      15,
+      5
+    ]
+  },
+  "svr_limit": 25000,
+  "mlp_limit": 100000,
+  "bootstrap_replicates": 1000,
+  "local_max_sites": 500,
+  "local_min_crashes": 12,
+  "local_match_m": 50,
+  "local_ambiguity_m": 15,
+  "rnn_epochs": 25,
+  "rnn_status": [
+    {
+      "level": "grid",
+      "status": "completed",
+      "device": "cpu",
+      "selected": "LSTM",
+      "sequence_months": 24,
+      "epochs": 4,
+      "loss": "Poisson",
+      "calibration_factors": "[1.1305574178695679, 1.1841777563095093, 1.1546391248703003]"
+    },
+    {
+      "level": "intersection",
+      "status": "completed",
+      "device": "cpu",
+      "selected": "SimpleRNN",
+      "sequence_months": 6,
+      "epochs": 1,
+      "loss": "Poisson",
+      "calibration_factors": "[0.9185341596603394, 0.8133140802383423, 1.022078514099121]"
+    }
+  ],
+  "network_status": "official centerline available",
+  "supplemental_source_manifest": [
+    {
+      "source": "centerline",
+      "dataset_id": "inkn-q76z",
+      "url": "https://data.cityofnewyork.us/api/v3/views/inkn-q76z/query.geojson?accessType=DOWNLOAD",
+      "status": "downloaded",
+      "rows": 122358,
+      "sha256": "55c2a40494ddb38a5276b40da151a06fa3d161cdb31714c695762f59449eed7c",
+      "detail": ":id; :version; :created_at; :updated_at; physicalid; l_low_hn; l_high_hn; r_low_hn; r_high_hn; l_zip; r_zip; status; bike_lane; trafdir; rw_type; pre_type; post_type; objectid; fcc; l_blockfaceid; r_blockfaceid; avgtravtime; rwjurisdiction; nominaldir; accessible; nonped; boroughcode; borough_indicator; seglocstatus; sandist_ind; lsubsect; rsubsect; continuous_parity_flag; twisted_parity_flag; posted_speed; segmentlength; streetwidth; streetwidth_irr; special_disaster; fire_lane; created_date; modified_date; within_bndy_dist; truck_route_type; collectionmethod; from_level_code; to_level_code; b5sc; snow_priority; joinid; bphys_id; carto_display_level; number_travel_lanes; number_park_lanes; number_total_lanes; pre_modifier; pre_directional; post_directional; post_modifier; full_street_name; bike_trafdir; shape_length; globalid; segment_type; segment_type_value; street_name; stname_label; geometry",
+      "expected_rows": 122358,
+      "retrieved": "2026-12-08T14:08:16.279176"
+    },
+    {
+      "source": "intersection_projects",
+      "dataset_id": "shr7-eqdc",
+      "url": "https://data.cityofnewyork.us/api/v3/views/shr7-eqdc/query.geojson?accessType=DOWNLOAD",
+      "status": "downloaded",
+      "rows": 443,
+      "sha256": "be6b831ce43c8d371a8c55ab9f88efc930768f9ae9d499e147e1b5d8601cdf83",
+      "detail": ":id; :version; :created_at; :updated_at; pjct_name; sip_year; end_date; long; lat; x; y; geometry",
+      "expected_rows": 443,
+      "retrieved": "2026-12-08T14:08:18.847211"
+    },
+    {
+      "source": "corridor_projects",
+      "dataset_id": "if4c-w48d",
+      "url": "https://data.cityofnewyork.us/api/v3/views/if4c-w48d/query.geojson?accessType=DOWNLOAD",
+      "status": "downloaded",
+      "rows": 1029,
+      "sha256": "e0e401d45adacbefba60dc885f234ebcf6b1ce817b3e3b5b7943570bc878007c",
+      "detail": ":id; :version; :created_at; :updated_at; pjct_name; sip_year; end_date; shape_leng; geometry",
+      "expected_rows": 1029,
+      "retrieved": "2026-12-08T14:08:28.127149"
+    },
+    {
+      "source": "bike_routes",
+      "dataset_id": "mzxg-pwib",
+      "url": "https://data.cityofnewyork.us/api/v3/views/mzxg-pwib/query.geojson?accessType=DOWNLOAD",
+      "status": "downloaded",
+      "rows": 29695,
+      "sha256": "365a4838e95dc54bb2ca82620d2d9e206d4021f940d09da4a91be19782fc5ee4",
+      "detail": ":id; :version; :created_at; :updated_at; segmentid; bikeid; prevbikeid; status; boro; street; fromstreet; tostreet; onoffst; facilitycl; allclasses; bikedir; lanecount; ft_facilit; tf_facilit; ft2facilit; tf2facilit; instdate; ret_date; grnwy; gwsystem; gwsys2; spur; gwyjuris; geometry",
+      "expected_rows": 29695,
+      "retrieved": "2026-12-08T14:08:37.041634"
+    }
+  ]
+}

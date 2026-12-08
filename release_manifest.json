@@ -1,0 +1,1470 @@
+{
+  "run_id": "20261208_140703_626725",
+  "source_archive": "supplemental_data(1).zip",
+  "source_files": [
+    {
+      "file": "data/01_Data_Veracity/analysis_eligibility.csv",
+      "source": "research_results/20261208_140703_626725/01_Data_Veracity/analysis_eligibility.csv",
+      "bytes": 145,
+      "sha256": "649c30c68bcc4d5613ba5929d955ebc5a66bb4ad7a14d79d1dbfb5509eff25aa"
+    },
+    {
+      "file": "data/01_Data_Veracity/annual_coverage.csv",
+      "source": "research_results/20261208_140703_626725/01_Data_Veracity/annual_coverage.csv",
+      "bytes": 1221,
+      "sha256": "ed1f40429e9deabf3f167e3e3fc6b3625a205352e23288ed1f47c59144c83ca1"
+    },
+    {
+      "file": "data/01_Data_Veracity/calendar_coverage.csv",
+      "source": "research_results/20261208_140703_626725/01_Data_Veracity/calendar_coverage.csv",
+      "bytes": 234,
+      "sha256": "3153feb1c5da99df9d44ddd3cf455cd106aef7e82e4aad59f358f007077731fb"
+    },
+    {
+      "file": "data/01_Data_Veracity/feature_dictionary.csv",
+      "source": "research_results/20261208_140703_626725/01_Data_Veracity/feature_dictionary.csv",
+      "bytes": 4163,
+      "sha256": "d7307ef79418261297a45b78f1219323abc54da8c2a8156c9f789d4fcef21d92"
+    },
+    {
+      "file": "data/01_Data_Veracity/geographic_missingness_by_outcome.csv",
+      "source": "research_results/20261208_140703_626725/01_Data_Veracity/geographic_missingness_by_outcome.csv",
+      "bytes": 6166,
+      "sha256": "fdb993e65a29fe60d89d67ac07ba531c0d0556440d8a8ce20a3cd70107bb2f1d"
+    },
+    {
+      "file": "data/01_Data_Veracity/mapped_injury_coverage.png",
+      "source": "research_results/20261208_140703_626725/01_Data_Veracity/mapped_injury_coverage.png",
+      "bytes": 139381,
+      "sha256": "b442f28c95d545a373cb0c7845f38a8de5699aa329c6f14ea25bab24e06690f6"
+    },
+    {
+      "file": "data/01_Data_Veracity/outcome_validity.csv",
+      "source": "research_results/20261208_140703_626725/01_Data_Veracity/outcome_validity.csv",
+      "bytes": 246,
+      "sha256": "aff86f9dfc9b099428bdd988d1cfa2f164a105cbfcb2a02fc5b13e621b54e008"
+    },
+    {
+      "file": "data/01_Data_Veracity/raw_schema_missingness.csv",
+      "source": "research_results/20261208_140703_626725/01_Data_Veracity/raw_schema_missingness.csv",
+      "bytes": 1357,
+      "sha256": "594a37b42ac344a46b5056e732c016b4c9f53e03f44be93770333d2979b44d07"
+    },
+    {
+      "file": "data/01_Data_Veracity/reporting_changes.png",
+      "source": "research_results/20261208_140703_626725/01_Data_Veracity/reporting_changes.png",
+      "bytes": 167556,
+      "sha256": "33fa8a1b7ad53f21e1bfc75cb12718b75cfb0c28e9178ffd6d0c1a0029d42f53"
+    },
+    {
+      "file": "data/01_Data_Veracity/reporting_regimes.csv",
+      "source": "research_results/20261208_140703_626725/01_Data_Veracity/reporting_regimes.csv",
+      "bytes": 649,
+      "sha256": "f2fc97a2c5325c0fc16d58aacd4bfaab26073838cbf489c5cde22c0931c3cf2d"
+    },
+    {
+      "file": "data/01_Data_Veracity/street_field_audit.csv",
+      "source": "research_results/20261208_140703_626725/01_Data_Veracity/street_field_audit.csv",
+      "bytes": 98,
+      "sha256": "767d1d076945efb949d983cbae96be3445c2ba45313452023e7f1b5ab1c8143a"
+    },
+    {
+      "file": "data/02_Descriptive_Analysis/annual_outcomes.csv",
+      "source": "research_results/20261208_140703_626725/02_Descriptive_Analysis/annual_outcomes.csv",
+      "bytes": 1019,
+      "sha256": "63ab536b563248f676e98651422131c9550d1b842403c1efdd55bdca2aba406f"
+    },
+    {
+      "file": "data/02_Descriptive_Analysis/annual_road_user_injuries.png",
+      "source": "research_results/20261208_140703_626725/02_Descriptive_Analysis/annual_road_user_injuries.png",
+      "bytes": 139920,
+      "sha256": "06818bb13864f4021a36838cf949409df03c218e5c7f85ccf956a975a4d4162a"
+    },
+    {
+      "file": "data/02_Descriptive_Analysis/borough_outcomes.csv",
+      "source": "research_results/20261208_140703_626725/02_Descriptive_Analysis/borough_outcomes.csv",
+      "bytes": 346,
+      "sha256": "40eb9c31336dec51f6a39cd391993124055e9afc63d0ac4573bd1c1b21ce74b7"
+    },
+    {
+      "file": "data/02_Descriptive_Analysis/cyclist_injuries_distribution.png",
+      "source": "research_results/20261208_140703_626725/02_Descriptive_Analysis/cyclist_injuries_distribution.png",
+      "bytes": 78387,
+      "sha256": "5d1ec463fcf2ffde97070a29065fbe0356d2a5d89649181ea553f33422bb61d7"
+    },
+    {
+      "file": "data/02_Descriptive_Analysis/cyclist_injuries_weekday_hour.csv",
+      "source": "research_results/20261208_140703_626725/02_Descriptive_Analysis/cyclist_injuries_weekday_hour.csv",
+      "bytes": 3287,
+      "sha256": "01f8b5383703b911718dce8b9812d15248a791396d0d6a815f1c3f3c87e51e57"
+    },
+    {
+      "file": "data/02_Descriptive_Analysis/cyclist_injuries_weekday_hour.png",
+      "source": "research_results/20261208_140703_626725/02_Descriptive_Analysis/cyclist_injuries_weekday_hour.png",
+      "bytes": 79152,
+      "sha256": "50bbc2921c0a08c41c1b805a05552b18593d818990f78f6c15c2516be84cb44f"
+    },
+    {
+      "file": "data/02_Descriptive_Analysis/monthly_daily_injuries.csv",
+      "source": "research_results/20261208_140703_626725/02_Descriptive_Analysis/monthly_daily_injuries.csv",
+      "bytes": 744,
+      "sha256": "75ac7a4a72693329e834b75040df6c5b4d28d81f240d2fe90613e7f03dcfdcdd"
+    },
+    {
+      "file": "data/02_Descriptive_Analysis/motorist_injuries_distribution.png",
+      "source": "research_results/20261208_140703_626725/02_Descriptive_Analysis/motorist_injuries_distribution.png",
+      "bytes": 101694,
+      "sha256": "93f120e7ab26e693ba2dd1901452b67fc4d60d2ed6652fd679551180301f454f"
+    },
+    {
+      "file": "data/02_Descriptive_Analysis/motorist_injuries_weekday_hour.csv",
+      "source": "research_results/20261208_140703_626725/02_Descriptive_Analysis/motorist_injuries_weekday_hour.csv",
+      "bytes": 3122,
+      "sha256": "e4dd486b165de75ed0ddbed880e47b976f9b77aa2b0adf65e3faed103e5a9c84"
+    },
+    {
+      "file": "data/02_Descriptive_Analysis/motorist_injuries_weekday_hour.png",
+      "source": "research_results/20261208_140703_626725/02_Descriptive_Analysis/motorist_injuries_weekday_hour.png",
+      "bytes": 69139,
+      "sha256": "d82d5c701c0772d270cad84f81878d49df9887ee99607bcf437e8230d89f07d7"
+    },
+    {
+      "file": "data/02_Descriptive_Analysis/pedestrian_injuries_distribution.png",
+      "source": "research_results/20261208_140703_626725/02_Descriptive_Analysis/pedestrian_injuries_distribution.png",
+      "bytes": 91012,
+      "sha256": "e4a0254718d49679bcb9bcb62a0f1002b474aa6216d3ffbe2190a46defdd2ef8"
+    },
+    {
+      "file": "data/02_Descriptive_Analysis/pedestrian_injuries_weekday_hour.csv",
+      "source": "research_results/20261208_140703_626725/02_Descriptive_Analysis/pedestrian_injuries_weekday_hour.csv",
+      "bytes": 3254,
+      "sha256": "622bbd0d7b29f1231da0ebbc5ece4694178477ce51f720eb0d478f21aaaa834d"
+    },
+    {
+      "file": "data/02_Descriptive_Analysis/pedestrian_injuries_weekday_hour.png",
+      "source": "research_results/20261208_140703_626725/02_Descriptive_Analysis/pedestrian_injuries_weekday_hour.png",
+      "bytes": 72351,
+      "sha256": "0a08c239ed9286a6063f2a797ef5ee7eca7e3197003191cc5cbf24c37574aa5e"
+    },
+    {
+      "file": "data/02_Descriptive_Analysis/recorded_characteristics.csv",
+      "source": "research_results/20261208_140703_626725/02_Descriptive_Analysis/recorded_characteristics.csv",
+      "bytes": 982,
+      "sha256": "833181bdc79a0b36cabf008ac150052894f5d1fcbe597a1f919c98c43ba4860f"
+    },
+    {
+      "file": "data/02_Descriptive_Analysis/recorded_street_pair_candidates.csv",
+      "source": "research_results/20261208_140703_626725/02_Descriptive_Analysis/recorded_street_pair_candidates.csv",
+      "bytes": 3157575,
+      "sha256": "cf03c6e504b956e8be58ba27771af9313b00caf09ac59dcfb22fe7ae2278e9ad"
+    },
+    {
+      "file": "data/02_Descriptive_Analysis/seasonal_injuries.png",
+      "source": "research_results/20261208_140703_626725/02_Descriptive_Analysis/seasonal_injuries.png",
+      "bytes": 138067,
+      "sha256": "38591df53cc736f13365ed1350b8c01461fb92a248e97623ae5943f8a1fd49c2"
+    },
+    {
+      "file": "data/02_Descriptive_Analysis/target_distributions.csv",
+      "source": "research_results/20261208_140703_626725/02_Descriptive_Analysis/target_distributions.csv",
+      "bytes": 374,
+      "sha256": "c5dd9978a07cab6757e5c1d69b93f1aa1147b7fbf6dee784dcdd481744fec3d5"
+    },
+    {
+      "file": "data/03_Geographic_Analysis/eligible_grid_coverage.csv",
+      "source": "research_results/20261208_140703_626725/03_Geographic_Analysis/eligible_grid_coverage.csv",
+      "bytes": 1077,
+      "sha256": "0cd12abdee4cd0e1e840c50e5170b6db41a6d3b6a3b5c918e63e6dd81d4481d9"
+    },
+    {
+      "file": "data/03_Geographic_Analysis/geographic_injury_burden.png",
+      "source": "research_results/20261208_140703_626725/03_Geographic_Analysis/geographic_injury_burden.png",
+      "bytes": 158702,
+      "sha256": "574f88dbf660a665bf5d159d384b107b3740604da172f81b565afcee895446e6"
+    },
+    {
+      "file": "data/03_Geographic_Analysis/geographic_trend_map.png",
+      "source": "research_results/20261208_140703_626725/03_Geographic_Analysis/geographic_trend_map.png",
+      "bytes": 159431,
+      "sha256": "facbdc85cf6eb1d250453526ee8d7583e6f5b3a73f551dc3147baa8553dd96a9"
+    },
+    {
+      "file": "data/03_Geographic_Analysis/geographic_trends.csv",
+      "source": "research_results/20261208_140703_626725/03_Geographic_Analysis/geographic_trends.csv",
+      "bytes": 89978,
+      "sha256": "023c173fb3dafa29e3152b6f03a3a206599e79ab69886169870f17dacb535564"
+    },
+    {
+      "file": "data/03_Geographic_Analysis/grid_sensitivity.csv",
+      "source": "research_results/20261208_140703_626725/03_Geographic_Analysis/grid_sensitivity.csv",
+      "bytes": 478,
+      "sha256": "4497dbbf441e430927c8480b807f30c90a31ce969e45ef1f45d48fc97d225624"
+    },
+    {
+      "file": "data/03_Geographic_Analysis/historical_priority_capture.png",
+      "source": "research_results/20261208_140703_626725/03_Geographic_Analysis/historical_priority_capture.png",
+      "bytes": 90962,
+      "sha256": "53b2aceac73da3177db519bc686b837177a589fe81ac5239260ad1732b700539"
+    },
+    {
+      "file": "data/03_Geographic_Analysis/historical_priority_comparison.csv",
+      "source": "research_results/20261208_140703_626725/03_Geographic_Analysis/historical_priority_comparison.csv",
+      "bytes": 4400,
+      "sha256": "0411fc9778723004f5ab1883ea4e1c93f617c4b30919b89eb28c3024220040a8"
+    },
+    {
+      "file": "data/03_Geographic_Analysis/injury_discrepancy_sensitivity.csv",
+      "source": "research_results/20261208_140703_626725/03_Geographic_Analysis/injury_discrepancy_sensitivity.csv",
+      "bytes": 498,
+      "sha256": "c8e75179bcafa4f0ad10a6203df4f70a73a7e22130be1e3530800bfb594ccb6d"
+    },
+    {
+      "file": "data/03_Geographic_Analysis/priority_weight_sensitivity.csv",
+      "source": "research_results/20261208_140703_626725/03_Geographic_Analysis/priority_weight_sensitivity.csv",
+      "bytes": 192,
+      "sha256": "6e4cb5c1df6060bdac0da25868d779d4fac8c9892b206c3f697af15a685dd342"
+    },
+    {
+      "file": "data/03_Geographic_Analysis/spatial_dependence.csv",
+      "source": "research_results/20261208_140703_626725/03_Geographic_Analysis/spatial_dependence.csv",
+      "bytes": 90,
+      "sha256": "bfffe62e0ae914060b0899b58d247886d96a9ec587dd85ed22c1158dee2d2737"
+    },
+    {
+      "file": "data/04_Diagnostic_Analysis/adjusted_associations.png",
+      "source": "research_results/20261208_140703_626725/04_Diagnostic_Analysis/adjusted_associations.png",
+      "bytes": 209705,
+      "sha256": "0836f82a4f44e09e1624e54ed1edd5dcdc62ab304e460e9c6d3b83c9dd338d02"
+    },
+    {
+      "file": "data/04_Diagnostic_Analysis/adjusted_count_associations.csv",
+      "source": "research_results/20261208_140703_626725/04_Diagnostic_Analysis/adjusted_count_associations.csv",
+      "bytes": 38582,
+      "sha256": "949e70acdd5f3c0f645931913414dbb3903b8de7efe2e4f7e71e916c67850329"
+    },
+    {
+      "file": "data/04_Diagnostic_Analysis/adjusted_discrepancy_sensitivity.csv",
+      "source": "research_results/20261208_140703_626725/04_Diagnostic_Analysis/adjusted_discrepancy_sensitivity.csv",
+      "bytes": 23753,
+      "sha256": "dccaf01a66e7dc5c3771d59304f73163548e3360043ed4283387b1d5191c7821"
+    },
+    {
+      "file": "data/04_Diagnostic_Analysis/diagnostic_binary_comparison.csv",
+      "source": "research_results/20261208_140703_626725/04_Diagnostic_Analysis/diagnostic_binary_comparison.csv",
+      "bytes": 1373,
+      "sha256": "760c39cfa685a425b65be5547d5de858c08d74cb8e07615e857ff98095dba1f4"
+    },
+    {
+      "file": "data/04_Diagnostic_Analysis/diagnostic_comparison.png",
+      "source": "research_results/20261208_140703_626725/04_Diagnostic_Analysis/diagnostic_comparison.png",
+      "bytes": 99239,
+      "sha256": "4bcf963de73b91836f154adeb05dab456e747efc851c90e947b061ea87a41ba4"
+    },
+    {
+      "file": "data/04_Diagnostic_Analysis/diagnostic_feature_comparison.csv",
+      "source": "research_results/20261208_140703_626725/04_Diagnostic_Analysis/diagnostic_feature_comparison.csv",
+      "bytes": 4724,
+      "sha256": "12cd3300872b33ec8004de62f62b64f7c1ecfe47b0f01f5ae2b19f7855e93d1b"
+    },
+    {
+      "file": "data/04_Diagnostic_Analysis/diagnostic_group_importance.csv",
+      "source": "research_results/20261208_140703_626725/04_Diagnostic_Analysis/diagnostic_group_importance.csv",
+      "bytes": 956,
+      "sha256": "2a100a73e1c5397eb5e832738cecdd533bbc96936ad0c633bbe6a86627152131"
+    },
+    {
+      "file": "data/04_Diagnostic_Analysis/diagnostic_importance.png",
+      "source": "research_results/20261208_140703_626725/04_Diagnostic_Analysis/diagnostic_importance.png",
+      "bytes": 95103,
+      "sha256": "3516c9267daf854f3c0e3c35db1f1af8a5497c3ea49445edba10c9b6bd35388f"
+    },
+    {
+      "file": "data/04_Diagnostic_Analysis/diagnostic_model_comparison.csv",
+      "source": "research_results/20261208_140703_626725/04_Diagnostic_Analysis/diagnostic_model_comparison.csv",
+      "bytes": 3056,
+      "sha256": "32230fdb1c8e5a55a99df30ab72423746f98a163919a01a16f474f17a8d15b69"
+    },
+    {
+      "file": "data/04_Diagnostic_Analysis/diagnostic_rolling_validation.csv",
+      "source": "research_results/20261208_140703_626725/04_Diagnostic_Analysis/diagnostic_rolling_validation.csv",
+      "bytes": 10947,
+      "sha256": "333e3de7f16e72600dad4f09fd42535c57fb68be52664697386277280038dfd9"
+    },
+    {
+      "file": "data/04_Diagnostic_Analysis/diagnostic_training_size_sensitivity.csv",
+      "source": "research_results/20261208_140703_626725/04_Diagnostic_Analysis/diagnostic_training_size_sensitivity.csv",
+      "bytes": 2908,
+      "sha256": "61db224d44f117faf5a45e18b4454ef34639af601969bd8327a7106aadc6af77"
+    },
+    {
+      "file": "data/04_Diagnostic_Analysis/diagnostic_training_size_sensitivity.png",
+      "source": "research_results/20261208_140703_626725/04_Diagnostic_Analysis/diagnostic_training_size_sensitivity.png",
+      "bytes": 216973,
+      "sha256": "28831b9ee47778fc5698be25b672f5bf3e9303b747d05a93ab9c193ea1d32ea3"
+    },
+    {
+      "file": "data/04_Diagnostic_Analysis/diagnostic_validation.csv",
+      "source": "research_results/20261208_140703_626725/04_Diagnostic_Analysis/diagnostic_validation.csv",
+      "bytes": 3789,
+      "sha256": "cc447eecde4534fd91b3b9f829b70fc38dfec0a751db18142e2a656d85177e57"
+    },
+    {
+      "file": "data/04_Diagnostic_Analysis/interaction_joint_support.csv",
+      "source": "research_results/20261208_140703_626725/04_Diagnostic_Analysis/interaction_joint_support.csv",
+      "bytes": 854,
+      "sha256": "056ae0052d5dd08d50206e9d0dd4940aae4162d558bed710b3071f932b72cf3a"
+    },
+    {
+      "file": "data/04_Diagnostic_Analysis/interaction_support.csv",
+      "source": "research_results/20261208_140703_626725/04_Diagnostic_Analysis/interaction_support.csv",
+      "bytes": 5357,
+      "sha256": "cad10db7a2d592f4584821957be38516e770cd670c69c252055671ad7fbdbb2d"
+    },
+    {
+      "file": "data/04_Diagnostic_Analysis/involvement_ablation.csv",
+      "source": "research_results/20261208_140703_626725/04_Diagnostic_Analysis/involvement_ablation.csv",
+      "bytes": 1347,
+      "sha256": "aaf9acf0f5f143e6fab76a950c3b5317e64978039380b77cd288601cdf86eabb"
+    },
+    {
+      "file": "data/04_Diagnostic_Analysis/replicated_associations.csv",
+      "source": "research_results/20261208_140703_626725/04_Diagnostic_Analysis/replicated_associations.csv",
+      "bytes": 14547,
+      "sha256": "a2b6074bc21a8ee6dbb2ba6fc7c60c8740efca32cccbb458841cf2dc75c28a52"
+    },
+    {
+      "file": "data/04_Diagnostic_Analysis/supported_exploratory_interactions.csv",
+      "source": "research_results/20261208_140703_626725/04_Diagnostic_Analysis/supported_exploratory_interactions.csv",
+      "bytes": 976,
+      "sha256": "68a7087e31e72d8cc6763d40e362dbe769e213fcfbc7cb6fcabebca9132db642"
+    },
+    {
+      "file": "data/04_Diagnostic_Analysis/unadjusted_associations.csv",
+      "source": "research_results/20261208_140703_626725/04_Diagnostic_Analysis/unadjusted_associations.csv",
+      "bytes": 9509,
+      "sha256": "ac5a89c794c9962fde4066944b3fdabc68dde825870e42b03dcaf45357ea5158"
+    },
+    {
+      "file": "data/05_Predictive_Analysis/confirmation_2026.csv",
+      "source": "research_results/20261208_140703_626725/05_Predictive_Analysis/confirmation_2026.csv",
+      "bytes": 348,
+      "sha256": "f5f9f5d6b1fe1bffe7acdf5a9f542c6f971f2c4dffcee4182896a56c81b3f80e"
+    },
+    {
+      "file": "data/05_Predictive_Analysis/forecast_baseline_validation.csv",
+      "source": "research_results/20261208_140703_626725/05_Predictive_Analysis/forecast_baseline_validation.csv",
+      "bytes": 2686,
+      "sha256": "f58b9405bd6d32df6e5c3f50b0e04c386033c59bf2f9c6a6b3efb6c2aae92b65"
+    },
+    {
+      "file": "data/05_Predictive_Analysis/forecast_calibration.csv",
+      "source": "research_results/20261208_140703_626725/05_Predictive_Analysis/forecast_calibration.csv",
+      "bytes": 501,
+      "sha256": "70a83fb155f294eb8e1161d79c1689320ff51081498228812cdfac2edba48b3b"
+    },
+    {
+      "file": "data/05_Predictive_Analysis/forecast_feature_comparison.csv",
+      "source": "research_results/20261208_140703_626725/05_Predictive_Analysis/forecast_feature_comparison.csv",
+      "bytes": 6871,
+      "sha256": "91951f48229825987dc5550245b1228a4741336c78e793c0686a049a7907d669"
+    },
+    {
+      "file": "data/05_Predictive_Analysis/forecast_group_importance.csv",
+      "source": "research_results/20261208_140703_626725/05_Predictive_Analysis/forecast_group_importance.csv",
+      "bytes": 1043,
+      "sha256": "d3c7ac721e54892f2e323a75c96900de9cc841d573f4202a46567bdc4854e11c"
+    },
+    {
+      "file": "data/05_Predictive_Analysis/forecast_group_importance.png",
+      "source": "research_results/20261208_140703_626725/05_Predictive_Analysis/forecast_group_importance.png",
+      "bytes": 120610,
+      "sha256": "6fd334391271160a541777fff1b0fcf7d16891c16350df0cecad507b26fc97fd"
+    },
+    {
+      "file": "data/05_Predictive_Analysis/forecast_hyperparameters.csv",
+      "source": "research_results/20261208_140703_626725/05_Predictive_Analysis/forecast_hyperparameters.csv",
+      "bytes": 7838,
+      "sha256": "87395c87a6a33cfd15d6e28c97b6bd5cae1af82d61ad34eca8b26f953e8f0476"
+    },
+    {
+      "file": "data/05_Predictive_Analysis/forecast_model_comparison.csv",
+      "source": "research_results/20261208_140703_626725/05_Predictive_Analysis/forecast_model_comparison.csv",
+      "bytes": 5931,
+      "sha256": "3e475551d9bb41c8c26eba64be29bd3930ebece91704861231b519a0b3784447"
+    },
+    {
+      "file": "data/05_Predictive_Analysis/forecast_model_comparison.png",
+      "source": "research_results/20261208_140703_626725/05_Predictive_Analysis/forecast_model_comparison.png",
+      "bytes": 175668,
+      "sha256": "6f168e6fa340b90d885edaea8c211151ad7be3755221ef2e915df3811e0027c0"
+    },
+    {
+      "file": "data/05_Predictive_Analysis/forecast_residuals.png",
+      "source": "research_results/20261208_140703_626725/05_Predictive_Analysis/forecast_residuals.png",
+      "bytes": 500391,
+      "sha256": "21a5f3881630789a91210fd89d6a0476c4f75b43bc8481fc9b0a2858e7a7e781"
+    },
+    {
+      "file": "data/05_Predictive_Analysis/forecast_skill_uncertainty.csv",
+      "source": "research_results/20261208_140703_626725/05_Predictive_Analysis/forecast_skill_uncertainty.csv",
+      "bytes": 774,
+      "sha256": "3ba947d8fd5397a9ee15c491d179884df24e2f69997dab7bb2b2c5a635b7eec6"
+    },
+    {
+      "file": "data/05_Predictive_Analysis/forecast_training_history.csv",
+      "source": "research_results/20261208_140703_626725/05_Predictive_Analysis/forecast_training_history.csv",
+      "bytes": 10684,
+      "sha256": "3ca73b9b5ae51955342678ec8591e182b7da1092c7a213a520cf4423c11d43cf"
+    },
+    {
+      "file": "data/05_Predictive_Analysis/forecast_tuning_curves.png",
+      "source": "research_results/20261208_140703_626725/05_Predictive_Analysis/forecast_tuning_curves.png",
+      "bytes": 258246,
+      "sha256": "bb4756ff30f5d5d3d934feb3eae8fa10e6a80764e1810a1372f9497297ed996f"
+    },
+    {
+      "file": "data/05_Predictive_Analysis/grid_month_test_predictions.csv",
+      "source": "research_results/20261208_140703_626725/05_Predictive_Analysis/grid_month_test_predictions.csv",
+      "bytes": 4601602,
+      "sha256": "d0328335b31b28ee4966815e04f7253cf7f8f7d2e3420eb7bf321fd3e8583710"
+    },
+    {
+      "file": "data/05_Predictive_Analysis/monthly_actual_predicted.png",
+      "source": "research_results/20261208_140703_626725/05_Predictive_Analysis/monthly_actual_predicted.png",
+      "bytes": 410795,
+      "sha256": "f4272040216396395957351f11b88a40d4570b065415c8870c4bbaad38c5de1f"
+    },
+    {
+      "file": "data/05_Predictive_Analysis/monthly_forecasts.csv",
+      "source": "research_results/20261208_140703_626725/05_Predictive_Analysis/monthly_forecasts.csv",
+      "bytes": 3432,
+      "sha256": "91358515c91adcb249a39ab6ee2eb4a4e42975fb0319ce2c4d91ae5135f49183"
+    },
+    {
+      "file": "data/05_Predictive_Analysis/neural_network_architectures.png",
+      "source": "research_results/20261208_140703_626725/05_Predictive_Analysis/neural_network_architectures.png",
+      "bytes": 45361,
+      "sha256": "7a293c42526e04b3aa63b019fc068cd0f0d26ef6c6fbed1a3bd1e1b01a57fc95"
+    },
+    {
+      "file": "data/05_Predictive_Analysis/rolling_origin_validation.csv",
+      "source": "research_results/20261208_140703_626725/05_Predictive_Analysis/rolling_origin_validation.csv",
+      "bytes": 591,
+      "sha256": "489235af17ca8409aaaf5dec2657df894a38ac804437f1b92c131281c7da6456"
+    },
+    {
+      "file": "data/05_Predictive_Analysis/two_month_delay_sensitivity.csv",
+      "source": "research_results/20261208_140703_626725/05_Predictive_Analysis/two_month_delay_sensitivity.csv",
+      "bytes": 288,
+      "sha256": "8ac8295b57243fcceb44d4922ccd2fb69f448c6cb9f311f78cde5a5d9bcbe173"
+    },
+    {
+      "file": "data/06_Prescriptive_Analysis/allocation_tradeoffs.csv",
+      "source": "research_results/20261208_140703_626725/06_Prescriptive_Analysis/allocation_tradeoffs.csv",
+      "bytes": 987,
+      "sha256": "4f5faa880f147ad5363f5c6c3ef4a191987045104d233238b48cd7195b9eac75"
+    },
+    {
+      "file": "data/06_Prescriptive_Analysis/balanced_allocation_comparison.csv",
+      "source": "research_results/20261208_140703_626725/06_Prescriptive_Analysis/balanced_allocation_comparison.csv",
+      "bytes": 5734,
+      "sha256": "fc5a2441dc3caa39bd28f71fbe1af988c1398ab62dfe4fc89e111b025e111ffb"
+    },
+    {
+      "file": "data/06_Prescriptive_Analysis/balanced_allocations.png",
+      "source": "research_results/20261208_140703_626725/06_Prescriptive_Analysis/balanced_allocations.png",
+      "bytes": 199913,
+      "sha256": "08c13371909788d42642b970370bb09a9086c2a0e9fd8c3810ddb147c43a60eb"
+    },
+    {
+      "file": "data/06_Prescriptive_Analysis/balanced_priorities.csv",
+      "source": "research_results/20261208_140703_626725/06_Prescriptive_Analysis/balanced_priorities.csv",
+      "bytes": 10780,
+      "sha256": "4caca48ca820118fecff5da7e606049ca2516b46ee32863e062472cfdbe0a886"
+    },
+    {
+      "file": "data/06_Prescriptive_Analysis/community_priority_map.png",
+      "source": "research_results/20261208_140703_626725/06_Prescriptive_Analysis/community_priority_map.png",
+      "bytes": 157194,
+      "sha256": "efa290115bf4b567fbaab87d5fb26ce30e9353ec9fe677784101a3af5fd52c89"
+    },
+    {
+      "file": "data/06_Prescriptive_Analysis/community_priority_profiles.csv",
+      "source": "research_results/20261208_140703_626725/06_Prescriptive_Analysis/community_priority_profiles.csv",
+      "bytes": 190750,
+      "sha256": "76e1f63fc75fa644bfd6ce82eed145dfd584d00a4bf98b2d3dcb97e39db51ee3"
+    },
+    {
+      "file": "data/06_Prescriptive_Analysis/community_safety_profiles.csv",
+      "source": "research_results/20261208_140703_626725/06_Prescriptive_Analysis/community_safety_profiles.csv",
+      "bytes": 24082,
+      "sha256": "bd40e32877ded176a9613a98d52afca4673778d99049973c3073d5f2493c75ee"
+    },
+    {
+      "file": "data/06_Prescriptive_Analysis/cyclist_emphasis_priorities.csv",
+      "source": "research_results/20261208_140703_626725/06_Prescriptive_Analysis/cyclist_emphasis_priorities.csv",
+      "bytes": 10768,
+      "sha256": "3034bf854bf1a5a3562cfc9ea84ac38a7853604f7eb2527b64b082588300d77c"
+    },
+    {
+      "file": "data/06_Prescriptive_Analysis/cyclist_only_priorities.csv",
+      "source": "research_results/20261208_140703_626725/06_Prescriptive_Analysis/cyclist_only_priorities.csv",
+      "bytes": 10783,
+      "sha256": "ffa2ede95cd04585ff4a2721264e5c044702aed85533a6537a15de8a208b6a45"
+    },
+    {
+      "file": "data/06_Prescriptive_Analysis/forecast_acceptance.csv",
+      "source": "research_results/20261208_140703_626725/06_Prescriptive_Analysis/forecast_acceptance.csv",
+      "bytes": 1188,
+      "sha256": "fda58748b121946e313b8f7ff55dae1330f0784d48b3b45094f64095fe679568"
+    },
+    {
+      "file": "data/06_Prescriptive_Analysis/forecast_priority_gains.csv",
+      "source": "research_results/20261208_140703_626725/06_Prescriptive_Analysis/forecast_priority_gains.csv",
+      "bytes": 470,
+      "sha256": "37c0aaaf9996e8c6c8362eaf096c6ab79e351150cfe90e4f95759c410fe6d969"
+    },
+    {
+      "file": "data/06_Prescriptive_Analysis/local_injury_collision_characteristics.csv",
+      "source": "research_results/20261208_140703_626725/06_Prescriptive_Analysis/local_injury_collision_characteristics.csv",
+      "bytes": 55327,
+      "sha256": "84176790286e097e648a3274e824a43006db8d94794f32d45b8646205acb2e73"
+    },
+    {
+      "file": "data/06_Prescriptive_Analysis/matched_priority_comparison.csv",
+      "source": "research_results/20261208_140703_626725/06_Prescriptive_Analysis/matched_priority_comparison.csv",
+      "bytes": 3028,
+      "sha256": "a99964f013648e25c99efcd16b078baeabea14c5395bab004546d68bca83ce37"
+    },
+    {
+      "file": "data/06_Prescriptive_Analysis/motorist_emphasis_priorities.csv",
+      "source": "research_results/20261208_140703_626725/06_Prescriptive_Analysis/motorist_emphasis_priorities.csv",
+      "bytes": 10772,
+      "sha256": "54b659778c4f4506aa64eda1ad0bd5954ea4b4fb8c7984d419e41836b7670ad6"
+    },
+    {
+      "file": "data/06_Prescriptive_Analysis/motorist_only_priorities.csv",
+      "source": "research_results/20261208_140703_626725/06_Prescriptive_Analysis/motorist_only_priorities.csv",
+      "bytes": 10777,
+      "sha256": "658b8028fd2786926ad3b7438371449a9a5691c022b7fc9ccd96e601d56e056f"
+    },
+    {
+      "file": "data/06_Prescriptive_Analysis/overall_priorities.csv",
+      "source": "research_results/20261208_140703_626725/06_Prescriptive_Analysis/overall_priorities.csv",
+      "bytes": 10756,
+      "sha256": "05e0c54a7a20b6091cdb96818fc92b33eff7f722095c62659bf3d0a0ec09ea7b"
+    },
+    {
+      "file": "data/06_Prescriptive_Analysis/pedestrian_emphasis_priorities.csv",
+      "source": "research_results/20261208_140703_626725/06_Prescriptive_Analysis/pedestrian_emphasis_priorities.csv",
+      "bytes": 10732,
+      "sha256": "91b2a037f8a31679b3a18df4046b44188b289f083e8c6ca22c599d001b698fa0"
+    },
+    {
+      "file": "data/06_Prescriptive_Analysis/pedestrian_only_priorities.csv",
+      "source": "research_results/20261208_140703_626725/06_Prescriptive_Analysis/pedestrian_only_priorities.csv",
+      "bytes": 10717,
+      "sha256": "e1090cf18a5075bb887dfc4f776b7e4d1eaac6d3b54a777e3374cf037c15d7cd"
+    },
+    {
+      "file": "data/06_Prescriptive_Analysis/priority_strategy_uncertainty.csv",
+      "source": "research_results/20261208_140703_626725/06_Prescriptive_Analysis/priority_strategy_uncertainty.csv",
+      "bytes": 6165,
+      "sha256": "c43350025ada49fb344b5e179d3fcbc417076b2831552b8b80a6413128171a52"
+    },
+    {
+      "file": "data/06_Prescriptive_Analysis/resource_capacity_comparison.png",
+      "source": "research_results/20261208_140703_626725/06_Prescriptive_Analysis/resource_capacity_comparison.png",
+      "bytes": 690527,
+      "sha256": "1ca35c5d5d725c08ef81b5e44fbeb38b4f2a7f1e59f4180e051362c613f4f49c"
+    },
+    {
+      "file": "data/06_Prescriptive_Analysis/safety_review_recommendations.csv",
+      "source": "research_results/20261208_140703_626725/06_Prescriptive_Analysis/safety_review_recommendations.csv",
+      "bytes": 63335,
+      "sha256": "67bbc7a40f11a4f27895cfe94eb2e808de7ba6629c5a0243f00fbe172d975a3c"
+    },
+    {
+      "file": "data/06_Prescriptive_Analysis/validated_historical_priorities.csv",
+      "source": "research_results/20261208_140703_626725/06_Prescriptive_Analysis/validated_historical_priorities.csv",
+      "bytes": 10756,
+      "sha256": "05e0c54a7a20b6091cdb96818fc92b33eff7f722095c62659bf3d0a0ec09ea7b"
+    },
+    {
+      "file": "data/06_Prescriptive_Analysis/vulnerable_road_users_priorities.csv",
+      "source": "research_results/20261208_140703_626725/06_Prescriptive_Analysis/vulnerable_road_users_priorities.csv",
+      "bytes": 10786,
+      "sha256": "4be858c385bb042fe128628de891f8be8bf56e0eb239dc79e0ea602af75a7fde"
+    },
+    {
+      "file": "data/07_Validation/model_fit_log.csv",
+      "source": "research_results/20261208_140703_626725/07_Validation/model_fit_log.csv",
+      "bytes": 21457,
+      "sha256": "d2bd16a2624a3113e41cc1b51587a0434428977909a0de5545a8a7e244ad060f"
+    },
+    {
+      "file": "data/07_Validation/neural_network_convergence.csv",
+      "source": "research_results/20261208_140703_626725/07_Validation/neural_network_convergence.csv",
+      "bytes": 79100,
+      "sha256": "453c1e9fabd88bea46689307d58e450f699d5ba740dda965b00f15a731d8ee4c"
+    },
+    {
+      "file": "data/07_Validation/prediction_stability.csv",
+      "source": "research_results/20261208_140703_626725/07_Validation/prediction_stability.csv",
+      "bytes": 35446,
+      "sha256": "d289bf5e252cd8803328a377d20bc1250c91b7ea553b36238a08eeaee3c86c46"
+    },
+    {
+      "file": "data/07_Validation/selected_model_status.csv",
+      "source": "research_results/20261208_140703_626725/07_Validation/selected_model_status.csv",
+      "bytes": 130,
+      "sha256": "9f5ed832c7620f1832627a1b76833eb97fb9e2c3dd9af5b9496936e88c5165b3"
+    },
+    {
+      "file": "data/07_Validation/verification_checks.csv",
+      "source": "research_results/20261208_140703_626725/07_Validation/verification_checks.csv",
+      "bytes": 14001,
+      "sha256": "d49005dfc79fa360188e82a9589963c0d5aab227819a4fe02912102ee5c34c1e"
+    },
+    {
+      "file": "data/09_Report_Figures/adjusted_associations.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/adjusted_associations.pdf",
+      "bytes": 14469,
+      "sha256": "028dc4ad40d069012db249f91fd55e39df818080dbe23b5dbc5cf6a0bc427c7b"
+    },
+    {
+      "file": "data/09_Report_Figures/adjusted_associations.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/adjusted_associations.png",
+      "bytes": 209705,
+      "sha256": "0836f82a4f44e09e1624e54ed1edd5dcdc62ab304e460e9c6d3b83c9dd338d02"
+    },
+    {
+      "file": "data/09_Report_Figures/annual_road_user_injuries.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/annual_road_user_injuries.pdf",
+      "bytes": 16272,
+      "sha256": "07cda09d4fc7e9b721607bdf80fa8147ccb17114b1d0f308d4d2179a18ab0676"
+    },
+    {
+      "file": "data/09_Report_Figures/annual_road_user_injuries.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/annual_road_user_injuries.png",
+      "bytes": 139920,
+      "sha256": "06818bb13864f4021a36838cf949409df03c218e5c7f85ccf956a975a4d4162a"
+    },
+    {
+      "file": "data/09_Report_Figures/balanced_allocations.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/balanced_allocations.pdf",
+      "bytes": 16918,
+      "sha256": "9f712900bf619b9e714ccc77444983ea36d6bac7fd9cc0d98463ba3c7adddea3"
+    },
+    {
+      "file": "data/09_Report_Figures/balanced_allocations.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/balanced_allocations.png",
+      "bytes": 199913,
+      "sha256": "08c13371909788d42642b970370bb09a9086c2a0e9fd8c3810ddb147c43a60eb"
+    },
+    {
+      "file": "data/09_Report_Figures/community_priority_map.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/community_priority_map.pdf",
+      "bytes": 27407,
+      "sha256": "bc4fe24f8f0741c93f263461d4be4e1d859afcb2e10543fad9e6f040675c1a3c"
+    },
+    {
+      "file": "data/09_Report_Figures/community_priority_map.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/community_priority_map.png",
+      "bytes": 157194,
+      "sha256": "efa290115bf4b567fbaab87d5fb26ce30e9353ec9fe677784101a3af5fd52c89"
+    },
+    {
+      "file": "data/09_Report_Figures/cyclist_injuries_weekday_hour.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/cyclist_injuries_weekday_hour.pdf",
+      "bytes": 17409,
+      "sha256": "2b9c9d951ef360a864d2a9fb6470c9fd8e86fc490707305b2a01328b09a0b86a"
+    },
+    {
+      "file": "data/09_Report_Figures/cyclist_injuries_weekday_hour.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/cyclist_injuries_weekday_hour.png",
+      "bytes": 79152,
+      "sha256": "50bbc2921c0a08c41c1b805a05552b18593d818990f78f6c15c2516be84cb44f"
+    },
+    {
+      "file": "data/09_Report_Figures/diagnostic_comparison.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/diagnostic_comparison.pdf",
+      "bytes": 14036,
+      "sha256": "90ca205a060b96d071206c2090c90b3c1e8ae3dba6db2b7ddb876a4339e60869"
+    },
+    {
+      "file": "data/09_Report_Figures/diagnostic_comparison.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/diagnostic_comparison.png",
+      "bytes": 99239,
+      "sha256": "4bcf963de73b91836f154adeb05dab456e747efc851c90e947b061ea87a41ba4"
+    },
+    {
+      "file": "data/09_Report_Figures/diagnostic_importance.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/diagnostic_importance.pdf",
+      "bytes": 13737,
+      "sha256": "0d45470671377530594b882d177bdd9ae68c29159b3d42505fdb7d33a5da5438"
+    },
+    {
+      "file": "data/09_Report_Figures/diagnostic_importance.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/diagnostic_importance.png",
+      "bytes": 95103,
+      "sha256": "3516c9267daf854f3c0e3c35db1f1af8a5497c3ea49445edba10c9b6bd35388f"
+    },
+    {
+      "file": "data/09_Report_Figures/diagnostic_training_size_sensitivity.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/diagnostic_training_size_sensitivity.pdf",
+      "bytes": 15037,
+      "sha256": "c0aedc1af30b869a66ff94219064c25d0b3d7756516dc167f5559bc9abbd5d61"
+    },
+    {
+      "file": "data/09_Report_Figures/diagnostic_training_size_sensitivity.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/diagnostic_training_size_sensitivity.png",
+      "bytes": 216973,
+      "sha256": "28831b9ee47778fc5698be25b672f5bf3e9303b747d05a93ab9c193ea1d32ea3"
+    },
+    {
+      "file": "data/09_Report_Figures/forecast_group_importance.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/forecast_group_importance.pdf",
+      "bytes": 14658,
+      "sha256": "402cda301cc304ec008a48765f74c3095054cc72ed3f226706cd91c0890a0d35"
+    },
+    {
+      "file": "data/09_Report_Figures/forecast_group_importance.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/forecast_group_importance.png",
+      "bytes": 120610,
+      "sha256": "6fd334391271160a541777fff1b0fcf7d16891c16350df0cecad507b26fc97fd"
+    },
+    {
+      "file": "data/09_Report_Figures/forecast_model_comparison.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/forecast_model_comparison.pdf",
+      "bytes": 18236,
+      "sha256": "1a42c603c4a111e4f6e47e174343db9519e5cbff7e93be5bab1ce51f04c9c144"
+    },
+    {
+      "file": "data/09_Report_Figures/forecast_model_comparison.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/forecast_model_comparison.png",
+      "bytes": 175668,
+      "sha256": "6f168e6fa340b90d885edaea8c211151ad7be3755221ef2e915df3811e0027c0"
+    },
+    {
+      "file": "data/09_Report_Figures/forecast_residuals.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/forecast_residuals.pdf",
+      "bytes": 756172,
+      "sha256": "fbe3e09b635583a52a3ad26d8c656a59c87bf9cf0fb415859506ca0b7f1f01ca"
+    },
+    {
+      "file": "data/09_Report_Figures/forecast_residuals.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/forecast_residuals.png",
+      "bytes": 500391,
+      "sha256": "21a5f3881630789a91210fd89d6a0476c4f75b43bc8481fc9b0a2858e7a7e781"
+    },
+    {
+      "file": "data/09_Report_Figures/forecast_tuning_curves.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/forecast_tuning_curves.pdf",
+      "bytes": 23372,
+      "sha256": "11eca9a6aba0fea10d7e308056a0b23a732c53f128ef4bd2dd6a2501ce309da6"
+    },
+    {
+      "file": "data/09_Report_Figures/forecast_tuning_curves.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/forecast_tuning_curves.png",
+      "bytes": 258246,
+      "sha256": "bb4756ff30f5d5d3d934feb3eae8fa10e6a80764e1810a1372f9497297ed996f"
+    },
+    {
+      "file": "data/09_Report_Figures/geographic_injury_burden.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/geographic_injury_burden.pdf",
+      "bytes": 25067,
+      "sha256": "0847a204469ca2b7d678ee8fa88fee5da6dbc2d3f33db3b21ed211e912189517"
+    },
+    {
+      "file": "data/09_Report_Figures/geographic_injury_burden.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/geographic_injury_burden.png",
+      "bytes": 158702,
+      "sha256": "574f88dbf660a665bf5d159d384b107b3740604da172f81b565afcee895446e6"
+    },
+    {
+      "file": "data/09_Report_Figures/geographic_trend_map.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/geographic_trend_map.pdf",
+      "bytes": 24060,
+      "sha256": "fc30afc75f89517e12a1a0f0ad21b3c2bed3ad3ac4a4739ac64f31220be20f6b"
+    },
+    {
+      "file": "data/09_Report_Figures/geographic_trend_map.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/geographic_trend_map.png",
+      "bytes": 159431,
+      "sha256": "facbdc85cf6eb1d250453526ee8d7583e6f5b3a73f551dc3147baa8553dd96a9"
+    },
+    {
+      "file": "data/09_Report_Figures/historical_priority_capture.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/historical_priority_capture.pdf",
+      "bytes": 15564,
+      "sha256": "3533be47942376dc54943053b9b75dfb4f00a01261d3a5f4ffa712ef6305f508"
+    },
+    {
+      "file": "data/09_Report_Figures/historical_priority_capture.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/historical_priority_capture.png",
+      "bytes": 90962,
+      "sha256": "53b2aceac73da3177db519bc686b837177a589fe81ac5239260ad1732b700539"
+    },
+    {
+      "file": "data/09_Report_Figures/local_forecast_skill.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/local_forecast_skill.pdf",
+      "bytes": 15320,
+      "sha256": "6f51fe1a47a3b2baec3094d694f458f930018f4ebe5d526b4a094aadb6d95a7c"
+    },
+    {
+      "file": "data/09_Report_Figures/local_forecast_skill.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/local_forecast_skill.png",
+      "bytes": 101624,
+      "sha256": "970e2e71171213038a4e936fe25592378437095c371f6e2909fea42e56d0a65d"
+    },
+    {
+      "file": "data/09_Report_Figures/mapped_injury_coverage.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/mapped_injury_coverage.pdf",
+      "bytes": 15894,
+      "sha256": "379d308179618b391e3877aa2a515d1e3e7b0297a18723c71254c3cb474de936"
+    },
+    {
+      "file": "data/09_Report_Figures/mapped_injury_coverage.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/mapped_injury_coverage.png",
+      "bytes": 139381,
+      "sha256": "b442f28c95d545a373cb0c7845f38a8de5699aa329c6f14ea25bab24e06690f6"
+    },
+    {
+      "file": "data/09_Report_Figures/matched_intervention_outcomes.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/matched_intervention_outcomes.pdf",
+      "bytes": 16046,
+      "sha256": "d6a7c7da4a11c502d1e53dd5ef81993c1be8d52b0329174a805b0d975a10dcc5"
+    },
+    {
+      "file": "data/09_Report_Figures/matched_intervention_outcomes.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/matched_intervention_outcomes.png",
+      "bytes": 122331,
+      "sha256": "e7a165f0d23ee620ea1278dc214c4b6d0d7dce48f80872d90033b08419a679d2"
+    },
+    {
+      "file": "data/09_Report_Figures/monthly_actual_predicted.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/monthly_actual_predicted.pdf",
+      "bytes": 17385,
+      "sha256": "b689ca6bc93b509e2d57c1fca92c16ca062b67de09a2de50b9d1b8a787830992"
+    },
+    {
+      "file": "data/09_Report_Figures/monthly_actual_predicted.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/monthly_actual_predicted.png",
+      "bytes": 410795,
+      "sha256": "f4272040216396395957351f11b88a40d4570b065415c8870c4bbaad38c5de1f"
+    },
+    {
+      "file": "data/09_Report_Figures/motorist_injuries_weekday_hour.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/motorist_injuries_weekday_hour.pdf",
+      "bytes": 17733,
+      "sha256": "dd1e3c6453f97cfbdd11c5651fa49b873e5c29bf79d487b1959eb907ae16bbe9"
+    },
+    {
+      "file": "data/09_Report_Figures/motorist_injuries_weekday_hour.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/motorist_injuries_weekday_hour.png",
+      "bytes": 69139,
+      "sha256": "d82d5c701c0772d270cad84f81878d49df9887ee99607bcf437e8230d89f07d7"
+    },
+    {
+      "file": "data/09_Report_Figures/pedestrian_injuries_weekday_hour.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/pedestrian_injuries_weekday_hour.pdf",
+      "bytes": 17704,
+      "sha256": "555fe7225a4a7561ea2dd08cedc8414c08b034675aa43afbfc4cd736407bed80"
+    },
+    {
+      "file": "data/09_Report_Figures/pedestrian_injuries_weekday_hour.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/pedestrian_injuries_weekday_hour.png",
+      "bytes": 72351,
+      "sha256": "0a08c239ed9286a6063f2a797ef5ee7eca7e3197003191cc5cbf24c37574aa5e"
+    },
+    {
+      "file": "data/09_Report_Figures/recurrent_skill.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/recurrent_skill.pdf",
+      "bytes": 15466,
+      "sha256": "ea093796982be7e3ef14541419d7256991b0cc20d24d01490de1e756faff9280"
+    },
+    {
+      "file": "data/09_Report_Figures/recurrent_skill.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/recurrent_skill.png",
+      "bytes": 99892,
+      "sha256": "0444d7fa8b7e6b0e9e773737c8fd2eb2cfa44a26fca91a629898edab0ddaf2c7"
+    },
+    {
+      "file": "data/09_Report_Figures/recurrent_validation_grid.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/recurrent_validation_grid.pdf",
+      "bytes": 18320,
+      "sha256": "692948bf964a124731892b525bc1692e4e916d70a1f60fa0b49634e24c48cb25"
+    },
+    {
+      "file": "data/09_Report_Figures/recurrent_validation_grid.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/recurrent_validation_grid.png",
+      "bytes": 599621,
+      "sha256": "27eb34141881f050a453c0dcd241a6ba78b1815b1c89a59f42e1cce51cca7419"
+    },
+    {
+      "file": "data/09_Report_Figures/recurrent_validation_intersection.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/recurrent_validation_intersection.pdf",
+      "bytes": 16840,
+      "sha256": "c523c459595b61b7f544d8130051fdbcba4b8654000a7d27dc760b259e2b0859"
+    },
+    {
+      "file": "data/09_Report_Figures/recurrent_validation_intersection.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/recurrent_validation_intersection.png",
+      "bytes": 217050,
+      "sha256": "86c88e3759f78f1dc214295265bd6899ba1a2453d1f64113fe277c9b5ec5b1e5"
+    },
+    {
+      "file": "data/09_Report_Figures/reporting_changes.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/reporting_changes.pdf",
+      "bytes": 15330,
+      "sha256": "1d49a7ba5d35830a82ae09c940179d8998b3d2e8d462b3a697743112bbbacfa9"
+    },
+    {
+      "file": "data/09_Report_Figures/reporting_changes.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/reporting_changes.png",
+      "bytes": 167556,
+      "sha256": "33fa8a1b7ad53f21e1bfc75cb12718b75cfb0c28e9178ffd6d0c1a0029d42f53"
+    },
+    {
+      "file": "data/09_Report_Figures/resource_capacity_comparison.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/resource_capacity_comparison.pdf",
+      "bytes": 29760,
+      "sha256": "6ea11adc82d37df2127297bf6595a4ff42c2fceb12a9dde3cacf632084f32966"
+    },
+    {
+      "file": "data/09_Report_Figures/resource_capacity_comparison.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/resource_capacity_comparison.png",
+      "bytes": 690527,
+      "sha256": "1ca35c5d5d725c08ef81b5e44fbeb38b4f2a7f1e59f4180e051362c613f4f49c"
+    },
+    {
+      "file": "data/09_Report_Figures/seasonal_injuries.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/seasonal_injuries.pdf",
+      "bytes": 17467,
+      "sha256": "449f989af917e484580b9964726171e15eeef93c3da528fb3e95f185c8473791"
+    },
+    {
+      "file": "data/09_Report_Figures/seasonal_injuries.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/seasonal_injuries.png",
+      "bytes": 138067,
+      "sha256": "38591df53cc736f13365ed1350b8c01461fb92a248e97623ae5943f8a1fd49c2"
+    },
+    {
+      "file": "data/09_Report_Figures/segment_id_highest_location_burdens.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/segment_id_highest_location_burdens.pdf",
+      "bytes": 20794,
+      "sha256": "a0117b688c91a3ecb5c35f328e1f9b0007da08fbd849995253d09fc5a52de49e"
+    },
+    {
+      "file": "data/09_Report_Figures/segment_id_highest_location_burdens.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/segment_id_highest_location_burdens.png",
+      "bytes": 276400,
+      "sha256": "3ff96d358b6be472b78772da404419fba8af5112b46554c079c7b9dbd720d747"
+    },
+    {
+      "file": "data/09_Report_Figures/segment_id_location_burden_map.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/segment_id_location_burden_map.pdf",
+      "bytes": 168282,
+      "sha256": "7c1f3111313980903ed3420814a1b828997ce240561afedbc9b4557e3a348616"
+    },
+    {
+      "file": "data/09_Report_Figures/segment_id_location_burden_map.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/segment_id_location_burden_map.png",
+      "bytes": 524908,
+      "sha256": "8b00574d8ca219a1cf5ba17e68f5122e0c3ac9e1890ef5cd26ebef8bfe34b5e9"
+    },
+    {
+      "file": "data/09_Report_Figures/site_id_highest_location_burdens.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/site_id_highest_location_burdens.pdf",
+      "bytes": 22004,
+      "sha256": "fa7b9d75479e5eafff54cadb4acadf67c77c790bba8746ce97ce126a47bb15f7"
+    },
+    {
+      "file": "data/09_Report_Figures/site_id_highest_location_burdens.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/site_id_highest_location_burdens.png",
+      "bytes": 292716,
+      "sha256": "f2680462df04c4677479151c6e11401c56336eaf32da2729ea2e4b74df7caeb3"
+    },
+    {
+      "file": "data/09_Report_Figures/site_id_location_burden_map.pdf",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/site_id_location_burden_map.pdf",
+      "bytes": 373661,
+      "sha256": "47ff3763e88b6b13f8f8d84755550165dc8c2c417a71a2382331e02dd3831dea"
+    },
+    {
+      "file": "data/09_Report_Figures/site_id_location_burden_map.png",
+      "source": "research_results/20261208_140703_626725/09_Report_Figures/site_id_location_burden_map.png",
+      "bytes": 372249,
+      "sha256": "fc169520eca07ecf32792d515849f7c0a52cddc42fbd9c05191147f8301df59c"
+    },
+    {
+      "file": "data/10_Final_Results/adaptive_feedback.csv",
+      "source": "research_results/20261208_140703_626725/10_Final_Results/adaptive_feedback.csv",
+      "bytes": 4127,
+      "sha256": "abb1db9a14ab76a5bd3f475e0aeff61292405dbd187f2963279c492987c243ca"
+    },
+    {
+      "file": "data/10_Final_Results/community_value_summary.csv",
+      "source": "research_results/20261208_140703_626725/10_Final_Results/community_value_summary.csv",
+      "bytes": 987,
+      "sha256": "4f5faa880f147ad5363f5c6c3ef4a191987045104d233238b48cd7195b9eac75"
+    },
+    {
+      "file": "data/10_Final_Results/export_manifest.csv",
+      "source": "research_results/20261208_140703_626725/10_Final_Results/export_manifest.csv",
+      "bytes": 51047,
+      "sha256": "0013150767e57665e7beaf4c7b282835591f71533ce8389dea89a3b0b87b2505"
+    },
+    {
+      "file": "data/10_Final_Results/grid_research_question_answers.csv",
+      "source": "research_results/20261208_140703_626725/10_Final_Results/grid_research_question_answers.csv",
+      "bytes": 557,
+      "sha256": "bf2e8b6e0e36ae8e01706a17394260e9d19d7466016b4d9eba8435cdcc3dd6f9"
+    },
+    {
+      "file": "data/10_Final_Results/hypothesis_results.csv",
+      "source": "research_results/20261208_140703_626725/10_Final_Results/hypothesis_results.csv",
+      "bytes": 543,
+      "sha256": "afa29088c103847d4736a76a570769b88a4dce9dfd905d1090328377222fa07e"
+    },
+    {
+      "file": "data/10_Final_Results/justification_analysis.csv",
+      "source": "research_results/20261208_140703_626725/10_Final_Results/justification_analysis.csv",
+      "bytes": 861,
+      "sha256": "af760b1f1c5d5ebcdfea118705ca0998816e34eebea1e78b84ae6ba06afb117e"
+    },
+    {
+      "file": "data/10_Final_Results/refined_hypothesis_evidence.csv",
+      "source": "research_results/20261208_140703_626725/10_Final_Results/refined_hypothesis_evidence.csv",
+      "bytes": 1565,
+      "sha256": "35dd58297eaa7f2651fc269ae54be30ed277a05b1fab5ee2c7ea85cb06b51965"
+    },
+    {
+      "file": "data/10_Final_Results/refined_hypothesis_results.csv",
+      "source": "research_results/20261208_140703_626725/10_Final_Results/refined_hypothesis_results.csv",
+      "bytes": 769,
+      "sha256": "2e0f1148e5efe9c30a3a97f7ec62a1f31235cd3e7d387ddb5e2a9df66f16a1ba"
+    },
+    {
+      "file": "data/10_Final_Results/research_question_answers.csv",
+      "source": "research_results/20261208_140703_626725/10_Final_Results/research_question_answers.csv",
+      "bytes": 1134,
+      "sha256": "392ed8a83e0d2689960f8b9a890dad08fff6f906e948383a7d315890e6a45f7d"
+    },
+    {
+      "file": "data/10_Final_Results/results_interpretation.md",
+      "source": "research_results/20261208_140703_626725/10_Final_Results/results_interpretation.md",
+      "bytes": 4415,
+      "sha256": "344493210c3b5e85bbd7e501f89127ce4421d98fca99ea83bfdc437aab618e6f"
+    },
+    {
+      "file": "data/10_Final_Results/training_data_usage.csv",
+      "source": "research_results/20261208_140703_626725/10_Final_Results/training_data_usage.csv",
+      "bytes": 241,
+      "sha256": "0a3b25368b7cbce4c89f39d3b6258450719b0d87c41251cd6eecd08a7b788fb9"
+    },
+    {
+      "file": "data/11_Supplemental_Data/supplemental_source_availability.csv",
+      "source": "research_results/20261208_140703_626725/11_Supplemental_Data/supplemental_source_availability.csv",
+      "bytes": 859,
+      "sha256": "3b52cd1f1850eeb42867c572f3b2baa40f3a01517cddb0a31fc6b65976df6e31"
+    },
+    {
+      "file": "data/11_Supplemental_Data/supplemental_source_manifest.csv",
+      "source": "research_results/20261208_140703_626725/11_Supplemental_Data/supplemental_source_manifest.csv",
+      "bytes": 2372,
+      "sha256": "e821c812a508bbae6cb05b610ea31bc10ffae01828e285226af5b2d9e54ff504"
+    },
+    {
+      "file": "data/12_Intersection_Analysis/intersection_catalog.csv",
+      "source": "research_results/20261208_140703_626725/12_Intersection_Analysis/intersection_catalog.csv",
+      "bytes": 9080933,
+      "sha256": "d2aa2a4a3b4dedb8a568814f71fcdc81681313fa0f12687bc5e4c8be5e5fd7a4"
+    },
+    {
+      "file": "data/12_Intersection_Analysis/intersection_priority_rankings.csv",
+      "source": "research_results/20261208_140703_626725/12_Intersection_Analysis/intersection_priority_rankings.csv",
+      "bytes": 5740058,
+      "sha256": "65cc2384c2f23103e44a82bb713de00a3f0163a95694e076b705211eab20df0b"
+    },
+    {
+      "file": "data/12_Intersection_Analysis/location_distance_sensitivity.csv",
+      "source": "research_results/20261208_140703_626725/12_Intersection_Analysis/location_distance_sensitivity.csv",
+      "bytes": 590,
+      "sha256": "9796bf456f569d26ab5bb0807517b99ab4562b679c6724b6774e6e6401e8c95d"
+    },
+    {
+      "file": "data/12_Intersection_Analysis/location_matching_coverage.csv",
+      "source": "research_results/20261208_140703_626725/12_Intersection_Analysis/location_matching_coverage.csv",
+      "bytes": 4079,
+      "sha256": "1d49ba8abd2952415ab39a2a60ffe5d18a47d03eeefe414466bd324b1cd11e77"
+    },
+    {
+      "file": "data/12_Intersection_Analysis/location_matching_denominators.csv",
+      "source": "research_results/20261208_140703_626725/12_Intersection_Analysis/location_matching_denominators.csv",
+      "bytes": 907,
+      "sha256": "a1a89cb1d8df252b90ae54229765611163750d676be572974801e2170ab58230"
+    },
+    {
+      "file": "data/12_Intersection_Analysis/location_matching_reasons.csv",
+      "source": "research_results/20261208_140703_626725/12_Intersection_Analysis/location_matching_reasons.csv",
+      "bytes": 2295,
+      "sha256": "f5e98a4a9bf6eb4bffd685d238b47e4a089fcb565015eaa30c06d18f8e9cbf2b"
+    },
+    {
+      "file": "data/12_Intersection_Analysis/site_id_highest_location_burdens.png",
+      "source": "research_results/20261208_140703_626725/12_Intersection_Analysis/site_id_highest_location_burdens.png",
+      "bytes": 292716,
+      "sha256": "f2680462df04c4677479151c6e11401c56336eaf32da2729ea2e4b74df7caeb3"
+    },
+    {
+      "file": "data/12_Intersection_Analysis/site_id_location_burden_map.png",
+      "source": "research_results/20261208_140703_626725/12_Intersection_Analysis/site_id_location_burden_map.png",
+      "bytes": 372249,
+      "sha256": "fc169520eca07ecf32792d515849f7c0a52cddc42fbd9c05191147f8301df59c"
+    },
+    {
+      "file": "data/13_Street_Corridor_Analysis/segment_id_highest_location_burdens.png",
+      "source": "research_results/20261208_140703_626725/13_Street_Corridor_Analysis/segment_id_highest_location_burdens.png",
+      "bytes": 276400,
+      "sha256": "3ff96d358b6be472b78772da404419fba8af5112b46554c079c7b9dbd720d747"
+    },
+    {
+      "file": "data/13_Street_Corridor_Analysis/segment_id_location_burden_map.png",
+      "source": "research_results/20261208_140703_626725/13_Street_Corridor_Analysis/segment_id_location_burden_map.png",
+      "bytes": 524908,
+      "sha256": "8b00574d8ca219a1cf5ba17e68f5122e0c3ac9e1890ef5cd26ebef8bfe34b5e9"
+    },
+    {
+      "file": "data/13_Street_Corridor_Analysis/street_priority_rankings.csv",
+      "source": "research_results/20261208_140703_626725/13_Street_Corridor_Analysis/street_priority_rankings.csv",
+      "bytes": 2350115,
+      "sha256": "a50b0344a05cff1360b0eaeedb8369ac6e8c2b2ccd846fd2fe8c479fa6f8095e"
+    },
+    {
+      "file": "data/13_Street_Corridor_Analysis/street_segment_catalog.csv",
+      "source": "research_results/20261208_140703_626725/13_Street_Corridor_Analysis/street_segment_catalog.csv",
+      "bytes": 21556749,
+      "sha256": "52fe4369b5d38846019b776a7345e124deb8cd5b059111d705337180abab7fd7"
+    },
+    {
+      "file": "data/14_Spatial_Temporal_Analysis/intersection_exact_hour_counts.csv",
+      "source": "research_results/20261208_140703_626725/14_Spatial_Temporal_Analysis/intersection_exact_hour_counts.csv",
+      "bytes": 394184,
+      "sha256": "bd2bb50b5c79bf4b67b9b563d323b0dcecd9d2b1d86c9f1372c460cb5176393a"
+    },
+    {
+      "file": "data/14_Spatial_Temporal_Analysis/intersection_replicated_windows.csv",
+      "source": "research_results/20261208_140703_626725/14_Spatial_Temporal_Analysis/intersection_replicated_windows.csv",
+      "bytes": 1804,
+      "sha256": "e870dd5f59b971983bf34b16bd0ee6b1e30eda2ae3a80701bbaa58166573ea85"
+    },
+    {
+      "file": "data/14_Spatial_Temporal_Analysis/intersection_seasonal_hourly.csv",
+      "source": "research_results/20261208_140703_626725/14_Spatial_Temporal_Analysis/intersection_seasonal_hourly.csv",
+      "bytes": 16005117,
+      "sha256": "229db9a0947021c5b6cd090b6340bbbce65438cc70cf5f898b260a845c818885"
+    },
+    {
+      "file": "data/14_Spatial_Temporal_Analysis/joint_window_summary.csv",
+      "source": "research_results/20261208_140703_626725/14_Spatial_Temporal_Analysis/joint_window_summary.csv",
+      "bytes": 238,
+      "sha256": "8985328aa637ae625bac96df0ffd3efe99d9062957702b50910ad61029adb4f9"
+    },
+    {
+      "file": "data/14_Spatial_Temporal_Analysis/local_observed_peak_windows.csv",
+      "source": "research_results/20261208_140703_626725/14_Spatial_Temporal_Analysis/local_observed_peak_windows.csv",
+      "bytes": 65963,
+      "sha256": "57d4ec1fae7802546fdd3ea6be56806d0e0caab7a2a098e6f9a51f0e52476475"
+    },
+    {
+      "file": "data/14_Spatial_Temporal_Analysis/segment_seasonal_hourly.csv",
+      "source": "research_results/20261208_140703_626725/14_Spatial_Temporal_Analysis/segment_seasonal_hourly.csv",
+      "bytes": 13484643,
+      "sha256": "f534cf53bc616d73a3ff05aadac5cba271752db32b7945402297a6c303407318"
+    },
+    {
+      "file": "data/14_Spatial_Temporal_Analysis/street_exact_hour_counts.csv",
+      "source": "research_results/20261208_140703_626725/14_Spatial_Temporal_Analysis/street_exact_hour_counts.csv",
+      "bytes": 271630,
+      "sha256": "7f2849c4a3c820c757bb73b0a3e21a40b57bc6ec64185d18aac71d4ec73b3245"
+    },
+    {
+      "file": "data/14_Spatial_Temporal_Analysis/street_replicated_windows.csv",
+      "source": "research_results/20261208_140703_626725/14_Spatial_Temporal_Analysis/street_replicated_windows.csv",
+      "bytes": 17966,
+      "sha256": "ae2a57307166a6ea9aacc058a89eb4549eaa17077a21ef9abae022d5ddbbee96"
+    },
+    {
+      "file": "data/15_Local_Diagnostics/local_contributing_factors.csv",
+      "source": "research_results/20261208_140703_626725/15_Local_Diagnostics/local_contributing_factors.csv",
+      "bytes": 94306,
+      "sha256": "2c6a38a69939d73559d09b176d348c1f3dedf67c0d30e292a62bfb4b672e36af"
+    },
+    {
+      "file": "data/15_Local_Diagnostics/replicated_local_factors.csv",
+      "source": "research_results/20261208_140703_626725/15_Local_Diagnostics/replicated_local_factors.csv",
+      "bytes": 155,
+      "sha256": "6eea98974040ea5215e2a1b64ea87541db05f24dab75d6e76ad774ba1636e776"
+    },
+    {
+      "file": "data/16_Local_Forecasting/local_forecast_acceptance.csv",
+      "source": "research_results/20261208_140703_626725/16_Local_Forecasting/local_forecast_acceptance.csv",
+      "bytes": 1403,
+      "sha256": "0b149b79d56a25209b4e696f863850d21fec1a4381eccdca303dd32eecc225be"
+    },
+    {
+      "file": "data/16_Local_Forecasting/local_forecast_model_comparison.csv",
+      "source": "research_results/20261208_140703_626725/16_Local_Forecasting/local_forecast_model_comparison.csv",
+      "bytes": 7773,
+      "sha256": "28721c7fc432d53ca494742d5e2f8735092f83ccc3dbc0a77f1296ab619b3569"
+    },
+    {
+      "file": "data/16_Local_Forecasting/local_forecast_skill.png",
+      "source": "research_results/20261208_140703_626725/16_Local_Forecasting/local_forecast_skill.png",
+      "bytes": 101624,
+      "sha256": "970e2e71171213038a4e936fe25592378437095c371f6e2909fea42e56d0a65d"
+    },
+    {
+      "file": "data/16_Local_Forecasting/local_historical_priority_comparison.csv",
+      "source": "research_results/20261208_140703_626725/16_Local_Forecasting/local_historical_priority_comparison.csv",
+      "bytes": 3551,
+      "sha256": "2604b46813dfb89a52a7b266a976f46c21645b416deb5e6b77f9bf22aebeeb69"
+    },
+    {
+      "file": "data/16_Local_Forecasting/local_model_validation.csv",
+      "source": "research_results/20261208_140703_626725/16_Local_Forecasting/local_model_validation.csv",
+      "bytes": 9517,
+      "sha256": "863a117ed7ffd92592e0f2b73f021600e928f1224ed832c3aba272cbcec889a9"
+    },
+    {
+      "file": "data/16_Local_Forecasting/local_resource_capture.csv",
+      "source": "research_results/20261208_140703_626725/16_Local_Forecasting/local_resource_capture.csv",
+      "bytes": 5477,
+      "sha256": "ab084dce6733ac18ff4d65a7877876a49838983b9f567b0d298729e8f9e8f154"
+    },
+    {
+      "file": "data/17_Recurrent_Networks/neural_network_comparison.csv",
+      "source": "research_results/20261208_140703_626725/17_Recurrent_Networks/neural_network_comparison.csv",
+      "bytes": 12810,
+      "sha256": "4944e53db232600c784152f12ac0861294f0e3602335f979a4ba04553def980d"
+    },
+    {
+      "file": "data/17_Recurrent_Networks/recurrent_acceptance.csv",
+      "source": "research_results/20261208_140703_626725/17_Recurrent_Networks/recurrent_acceptance.csv",
+      "bytes": 1680,
+      "sha256": "6a1a36b3308efe9e9420c6d394f34b5104984f24df349aee6bab24caad0c5042"
+    },
+    {
+      "file": "data/17_Recurrent_Networks/recurrent_skill.png",
+      "source": "research_results/20261208_140703_626725/17_Recurrent_Networks/recurrent_skill.png",
+      "bytes": 99892,
+      "sha256": "0444d7fa8b7e6b0e9e773737c8fd2eb2cfa44a26fca91a629898edab0ddaf2c7"
+    },
+    {
+      "file": "data/17_Recurrent_Networks/recurrent_status.csv",
+      "source": "research_results/20261208_140703_626725/17_Recurrent_Networks/recurrent_status.csv",
+      "bytes": 291,
+      "sha256": "a0bcc93f5cb6c2f0781b7788cf1837a13a520a4273c09dbaf92825e8db4cd9ac"
+    },
+    {
+      "file": "data/17_Recurrent_Networks/recurrent_training_history.csv",
+      "source": "research_results/20261208_140703_626725/17_Recurrent_Networks/recurrent_training_history.csv",
+      "bytes": 32759,
+      "sha256": "9800dcf3cfd65bb871656ce3665f0611db3f799862e7f46eba57d0206ebfb293"
+    },
+    {
+      "file": "data/17_Recurrent_Networks/recurrent_validation_grid.png",
+      "source": "research_results/20261208_140703_626725/17_Recurrent_Networks/recurrent_validation_grid.png",
+      "bytes": 599621,
+      "sha256": "27eb34141881f050a453c0dcd241a6ba78b1815b1c89a59f42e1cce51cca7419"
+    },
+    {
+      "file": "data/17_Recurrent_Networks/recurrent_validation_intersection.png",
+      "source": "research_results/20261208_140703_626725/17_Recurrent_Networks/recurrent_validation_intersection.png",
+      "bytes": 217050,
+      "sha256": "86c88e3759f78f1dc214295265bd6899ba1a2453d1f64113fe277c9b5ec5b1e5"
+    },
+    {
+      "file": "data/18_Intervention_Outcomes/documented_project_catalog.csv",
+      "source": "research_results/20261208_140703_626725/18_Intervention_Outcomes/documented_project_catalog.csv",
+      "bytes": 129927,
+      "sha256": "688ea566aa41a9585f89aaf0a8f4e0d7ec1c6ac53cee713107ec9b33f36044f6"
+    },
+    {
+      "file": "data/18_Intervention_Outcomes/intervention_analysis_status.csv",
+      "source": "research_results/20261208_140703_626725/18_Intervention_Outcomes/intervention_analysis_status.csv",
+      "bytes": 756,
+      "sha256": "c6ef7cf2ac0883acb3736a14054e71fa315ed64457366542c3707a741346b146"
+    },
+    {
+      "file": "data/18_Intervention_Outcomes/intervention_effectiveness.csv",
+      "source": "research_results/20261208_140703_626725/18_Intervention_Outcomes/intervention_effectiveness.csv",
+      "bytes": 1202,
+      "sha256": "19c0d842a56ea63cba4ca6f75334051a923ec3eac9dc07690737c20e7a9c62d5"
+    },
+    {
+      "file": "data/18_Intervention_Outcomes/intervention_matching_audit.csv",
+      "source": "research_results/20261208_140703_626725/18_Intervention_Outcomes/intervention_matching_audit.csv",
+      "bytes": 515,
+      "sha256": "40a091e8cc3d9c131e54b73faf7c1834d4c8e7e870c49071993c8ec1811cbcd9"
+    },
+    {
+      "file": "data/18_Intervention_Outcomes/intervention_outcomes.csv",
+      "source": "research_results/20261208_140703_626725/18_Intervention_Outcomes/intervention_outcomes.csv",
+      "bytes": 2902,
+      "sha256": "6b95ba96da7da7085004d665882b680fffc2364468b22101ead0124a5041d6de"
+    },
+    {
+      "file": "data/18_Intervention_Outcomes/matched_intervention_outcomes.png",
+      "source": "research_results/20261208_140703_626725/18_Intervention_Outcomes/matched_intervention_outcomes.png",
+      "bytes": 122331,
+      "sha256": "e7a165f0d23ee620ea1278dc214c4b6d0d7dce48f80872d90033b08419a679d2"
+    },
+    {
+      "file": "data/19_Community_Action_Plan/annual_safety_schedule.csv",
+      "source": "research_results/20261208_140703_626725/19_Community_Action_Plan/annual_safety_schedule.csv",
+      "bytes": 1243,
+      "sha256": "8ad4383d77f8b309eca1b51f410857cf76f8ee5608f85fc371b8f8f335574178"
+    },
+    {
+      "file": "data/19_Community_Action_Plan/intersection_and_street_recommendations.csv",
+      "source": "research_results/20261208_140703_626725/19_Community_Action_Plan/intersection_and_street_recommendations.csv",
+      "bytes": 91700,
+      "sha256": "76de7b8e8b3e3b99cb8fee4e0eb7e2f00301801409ae07127dbe8c7305a389da"
+    },
+    {
+      "file": "data/19_Community_Action_Plan/intersection_safety_profiles.csv",
+      "source": "research_results/20261208_140703_626725/19_Community_Action_Plan/intersection_safety_profiles.csv",
+      "bytes": 61601,
+      "sha256": "261032e03358674987e319529811704867e65b87ad7cfad3ec7bb943f13ef9bb"
+    },
+    {
+      "file": "data/19_Community_Action_Plan/street_safety_profiles.csv",
+      "source": "research_results/20261208_140703_626725/19_Community_Action_Plan/street_safety_profiles.csv",
+      "bytes": 31198,
+      "sha256": "43d92d6d321f325aa55922ba5aefa704033b101a6190e414ccceb421883bff1e"
+    },
+    {
+      "file": "data/manifest.json",
+      "source": "research_results/20261208_140703_626725/NYC_Traffic_Safety_Streamlit_Data.zip::manifest.json",
+      "bytes": 25183,
+      "sha256": "84e4bc8ddb4626f31f99d5a24f75db8e0c36c207faaa75b263b1bfaf47d8c0c8"
+    },
+    {
+      "file": "data/panels/geographic_monthly.parquet",
+      "source": "processed/20261208_140703_626725/geographic_monthly.parquet",
+      "bytes": 703877,
+      "sha256": "09fdcca346d5bdfe0bc5a4dff2c200bf660532912cb86b2baf336e44a2860ca9"
+    },
+    {
+      "file": "data/panels/intersection_monthly.parquet",
+      "source": "processed/20261208_140703_626725/intersection_monthly.parquet",
+      "bytes": 62020,
+      "sha256": "a5b29737723e6b0bce105b34760d764bd47fa9b5f2a069a86647c3ca1ced33c5"
+    },
+    {
+      "file": "data/panels/local_forecast_predictions.parquet",
+      "source": "processed/20261208_140703_626725/local_forecast_predictions.parquet",
+      "bytes": 561079,
+      "sha256": "7805d2634b82b6708a5a873a157032570b65e30c5783f0770ef3b1f879250732"
+    },
+    {
+      "file": "data/panels/street_monthly.parquet",
+      "source": "processed/20261208_140703_626725/street_monthly.parquet",
+      "bytes": 56684,
+      "sha256": "5e9f971e845d0a6e3139832b633a90bd485fa5c7812237d3976728eff3d1f8ff"
+    },
+    {
+      "file": "models/diagnostic_cyclist_injuries.joblib",
+      "source": "research_results/20261208_140703_626725/08_Trained_Models/diagnostic_cyclist_injuries.joblib",
+      "bytes": 4797043,
+      "sha256": "8292405020bf6d966a0898708fc21b6e5785c7cf4e75c47ba1ec0210301ea5ca"
+    },
+    {
+      "file": "models/diagnostic_motorist_injuries.joblib",
+      "source": "research_results/20261208_140703_626725/08_Trained_Models/diagnostic_motorist_injuries.joblib",
+      "bytes": 5118199,
+      "sha256": "64354a2a0d566bbba9fbb5139a303d29d7eda78a047dce667af3dafa4da2eb24"
+    },
+    {
+      "file": "models/diagnostic_pedestrian_injuries.joblib",
+      "source": "research_results/20261208_140703_626725/08_Trained_Models/diagnostic_pedestrian_injuries.joblib",
+      "bytes": 3272071,
+      "sha256": "e7df5f68658b6eeeb90b65f0cdce52960ba6050157fe7def42e8c313fca685ae"
+    },
+    {
+      "file": "models/forecast_calibration_factors.json",
+      "source": "research_results/20261208_140703_626725/08_Trained_Models/forecast_calibration_factors.json",
+      "bytes": 121,
+      "sha256": "2346a5ef1f657182b294295aa8601828124b8cd8765ae80d3f5ddca911def575"
+    },
+    {
+      "file": "models/forecast_cyclist_injuries.joblib",
+      "source": "research_results/20261208_140703_626725/08_Trained_Models/forecast_cyclist_injuries.joblib",
+      "bytes": 1643431,
+      "sha256": "3d776fa0ef75a521adda6f319bfa832263042b619737d39c92de8a7e48ae7410"
+    },
+    {
+      "file": "models/forecast_motorist_injuries.joblib",
+      "source": "research_results/20261208_140703_626725/08_Trained_Models/forecast_motorist_injuries.joblib",
+      "bytes": 66657,
+      "sha256": "33c1abd04149d25422f56c2679f97a4cbbdcf8b59ec896d92ccb2aa541407739"
+    },
+    {
+      "file": "models/forecast_pedestrian_injuries.joblib",
+      "source": "research_results/20261208_140703_626725/08_Trained_Models/forecast_pedestrian_injuries.joblib",
+      "bytes": 1042996,
+      "sha256": "e3508ca41f0fd078c91b124325ef6fa64cebae449698cde74c64d27696a2316f"
+    },
+    {
+      "file": "models/local_models/grid_recurrent.pt",
+      "source": "research_results/20261208_140703_626725/08_Trained_Models/local_models/grid_recurrent.pt",
+      "bytes": 37993,
+      "sha256": "6d1438d30ca569d8774ce5cfb4ba9fc15055985536e88ae349b9f09acbc41834"
+    },
+    {
+      "file": "models/local_models/intersection_cyclist_injuries.joblib",
+      "source": "research_results/20261208_140703_626725/08_Trained_Models/local_models/intersection_cyclist_injuries.joblib",
+      "bytes": 17479,
+      "sha256": "9ceff0f16695b0d79dc7a8c7d7f8b5bd6d6395c1e7e2f89a99c93ac2d375f776"
+    },
+    {
+      "file": "models/local_models/intersection_motorist_injuries.joblib",
+      "source": "research_results/20261208_140703_626725/08_Trained_Models/local_models/intersection_motorist_injuries.joblib",
+      "bytes": 181896,
+      "sha256": "1311d6025eafcd53a5fac2a5472873aaf0792172276181ab4f5d756f3e11edb8"
+    },
+    {
+      "file": "models/local_models/intersection_pedestrian_injuries.joblib",
+      "source": "research_results/20261208_140703_626725/08_Trained_Models/local_models/intersection_pedestrian_injuries.joblib",
+      "bytes": 17482,
+      "sha256": "9c4acb20d8f5a38ad7ac0d574f65e33c069eeda90df48b0833bced267048ac05"
+    },
+    {
+      "file": "models/local_models/intersection_recurrent.pt",
+      "source": "research_results/20261208_140703_626725/08_Trained_Models/local_models/intersection_recurrent.pt",
+      "bytes": 26249,
+      "sha256": "a37167da7a1c5e36b0885279217489c8a60297968268ef52df10748cfc1b4ac7"
+    },
+    {
+      "file": "models/local_models/street_cyclist_injuries.joblib",
+      "source": "research_results/20261208_140703_626725/08_Trained_Models/local_models/street_cyclist_injuries.joblib",
+      "bytes": 67662,
+      "sha256": "904d9657e483cb6b2e93abc35945c76207ba1c03c616db22deb4b08c1563fd82"
+    },
+    {
+      "file": "models/local_models/street_motorist_injuries.joblib",
+      "source": "research_results/20261208_140703_626725/08_Trained_Models/local_models/street_motorist_injuries.joblib",
+      "bytes": 83055,
+      "sha256": "9a23ab8027436dffd3a8061f6c993aebf2fef6cb45692dcf50d59698280520f5"
+    },
+    {
+      "file": "models/local_models/street_pedestrian_injuries.joblib",
+      "source": "research_results/20261208_140703_626725/08_Trained_Models/local_models/street_pedestrian_injuries.joblib",
+      "bytes": 100361,
+      "sha256": "7d566250804803172399508ebced1272ca55c24d052621b2a2c7b42f08746560"
+    }
+  ]
+}
