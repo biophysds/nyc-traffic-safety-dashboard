@@ -1,0 +1,9 @@
+level,target,projects,matched_locations,mean_difference_in_changes,lower,upper,mean_pretrend_difference,interpretation
+corridor,cyclist_injuries,3,3,-0.3333333333333333,,,0.6666666666666666,Retrospective matched comparison using available project layers; not a causal effect
+corridor,injuries,3,3,0.0,,,0.0,Retrospective matched comparison using available project layers; not a causal effect
+corridor,motorist_injuries,3,3,0.3333333333333333,,,-0.6666666666666666,Retrospective matched comparison using available project layers; not a causal effect
+corridor,pedestrian_injuries,3,3,0.0,,,0.0,Retrospective matched comparison using available project layers; not a causal effect
+intersection,cyclist_injuries,1,1,0.5,,,-1.0,Retrospective matched comparison using available project layers; not a causal effect
+intersection,injuries,1,1,-4.0,,,0.0,Retrospective matched comparison using available project layers; not a causal effect
+intersection,motorist_injuries,1,1,-3.5,,,1.0,Retrospective matched comparison using available project layers; not a causal effect
+intersection,pedestrian_injuries,1,1,-1.0,,,0.0,Retrospective matched comparison using available project layers; not a causal effect

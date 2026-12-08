@@ -1,0 +1,17 @@
+level,project_id,project_name,treated_location,comparison_location,project_year,post_year,target,treated_before_per_year,treated_after,comparison_before_per_year,comparison_after,treated_change,comparison_change,difference_in_changes,pretrend_difference
+intersection,intersection:row-eyce_x43k-4uy8,Belmont Ave & Pennsylvania Ave - RC,I:BROOKLYN:593348:4502782,I:BROOKLYN:591427:4498745,2024,2025,pedestrian_injuries,0.0,0.0,0.0,1.0,0.0,1.0,-1.0,0.0
+intersection,intersection:row-eyce_x43k-4uy8,Belmont Ave & Pennsylvania Ave - RC,I:BROOKLYN:593348:4502782,I:BROOKLYN:591427:4498745,2024,2025,cyclist_injuries,0.0,0.0,0.5,0.0,0.0,-0.5,0.5,-1.0
+intersection,intersection:row-eyce_x43k-4uy8,Belmont Ave & Pennsylvania Ave - RC,I:BROOKLYN:593348:4502782,I:BROOKLYN:591427:4498745,2024,2025,motorist_injuries,4.0,2.0,4.5,6.0,-2.0,1.5,-3.5,1.0
+intersection,intersection:row-eyce_x43k-4uy8,Belmont Ave & Pennsylvania Ave - RC,I:BROOKLYN:593348:4502782,I:BROOKLYN:591427:4498745,2024,2025,injuries,4.0,2.0,5.0,7.0,-2.0,2.0,-4.0,0.0
+corridor,corridor:row-4vav.pvif~nku8,"Kings Hwy Markings, E 98 St to Ave J",S:47932:73322,S:43191:88474,2023,2024,pedestrian_injuries,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+corridor,corridor:row-4vav.pvif~nku8,"Kings Hwy Markings, E 98 St to Ave J",S:47932:73322,S:43191:88474,2023,2024,cyclist_injuries,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+corridor,corridor:row-4vav.pvif~nku8,"Kings Hwy Markings, E 98 St to Ave J",S:47932:73322,S:43191:88474,2023,2024,motorist_injuries,7.0,2.0,7.5,6.0,-5.0,-1.5,-3.5,1.0
+corridor,corridor:row-4vav.pvif~nku8,"Kings Hwy Markings, E 98 St to Ave J",S:47932:73322,S:43191:88474,2023,2024,injuries,7.0,2.0,7.5,6.0,-5.0,-1.5,-3.5,1.0
+corridor,corridor:row-5mep.wqrw-kk5s,Fordham Area Bike Network Phase II,S:41138:18156,S:50548:72679,2023,2024,pedestrian_injuries,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+corridor,corridor:row-5mep.wqrw-kk5s,Fordham Area Bike Network Phase II,S:41138:18156,S:50548:72679,2023,2024,cyclist_injuries,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+corridor,corridor:row-5mep.wqrw-kk5s,Fordham Area Bike Network Phase II,S:41138:18156,S:50548:72679,2023,2024,motorist_injuries,4.0,2.0,4.0,1.0,-2.0,-3.0,1.0,-2.0
+corridor,corridor:row-5mep.wqrw-kk5s,Fordham Area Bike Network Phase II,S:41138:18156,S:50548:72679,2023,2024,injuries,4.0,2.0,4.0,1.0,-2.0,-3.0,1.0,-2.0
+corridor,corridor:row-wpxq~ux9m_6gfc,96th St Bus Lanes,S:116954:22763,S:351:56176,2024,2025,pedestrian_injuries,0.5,0.0,0.5,0.0,-0.5,-0.5,0.0,0.0
+corridor,corridor:row-wpxq~ux9m_6gfc,96th St Bus Lanes,S:116954:22763,S:351:56176,2024,2025,cyclist_injuries,1.0,0.0,0.0,0.0,-1.0,0.0,-1.0,2.0
+corridor,corridor:row-wpxq~ux9m_6gfc,96th St Bus Lanes,S:116954:22763,S:351:56176,2024,2025,motorist_injuries,1.5,2.0,3.0,0.0,0.5,-3.0,3.5,-1.0
+corridor,corridor:row-wpxq~ux9m_6gfc,96th St Bus Lanes,S:116954:22763,S:351:56176,2024,2025,injuries,3.0,2.0,3.5,0.0,-1.0,-3.5,2.5,1.0

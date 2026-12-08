@@ -1,0 +1,3 @@
+level,status,device,selected,sequence_months,epochs,loss,calibration_factors
+grid,completed,cpu,LSTM,24,4,Poisson,"[1.1305574178695679, 1.1841777563095093, 1.1546391248703003]"
+intersection,completed,cpu,SimpleRNN,6,1,Poisson,"[0.9185341596603394, 0.8133140802383423, 1.022078514099121]"

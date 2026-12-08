@@ -1,0 +1,7 @@
+location_type,road_user,selected_windows,recurring_windows
+intersection,Pedestrians,0,0
+intersection,Cyclists,0,0
+intersection,Motorists,3,2
+street segment,Pedestrians,0,0
+street segment,Cyclists,0,0
+street segment,Motorists,44,10

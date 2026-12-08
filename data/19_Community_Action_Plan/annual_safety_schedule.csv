@@ -1,0 +1,8 @@
+location_type,season,season_priority,location_id,location,borough,road_user,weekday,time_window,action,injuries_2023_2025
+site_id,Summer,1,I:QUEENS:607538:4505211,CROSS ISLAND PKWY & CROSS ISLAND PY SB EN LINDEN BL / LINDEN BLVD,QUEENS,Motorists,All days,00:00–24:00,Inspect roadway geometry and traffic operations,57.0
+site_id,Fall,1,I:BROOKLYN:593174:4503616,JACKIE ROBINSON PKWY & JAMAICA AVE / PENNSYLVANIA AVE,BROOKLYN,Motorists,All days,00:00–24:00,Inspect roadway geometry and traffic operations,52.0
+segment_id,Summer,1,S:51491:45528,BROOKLYN QUEENS EXPY,BROOKLYN,Motorists,All days,00:00–24:00,Inspect roadway geometry and traffic operations,65.0
+segment_id,Fall,1,S:51460:9106,BROOKLYN QUEENS EXPY,BROOKLYN,Motorists,All days,00:00–24:00,Inspect roadway geometry and traffic operations,70.0
+segment_id,Fall,2,S:67838:6872,BELT PKWY,BROOKLYN,Motorists,All days,00:00–24:00,Inspect roadway geometry and traffic operations,60.0
+segment_id,Fall,3,S:70163:72940,CROSS ISLAND PKWY,QUEENS,Motorists,All days,00:00–24:00,Inspect roadway geometry and traffic operations,60.0
+segment_id,Fall,4,S:51601:8532,BROOKLYN QUEENS EXPY,BROOKLYN,Motorists,All days,00:00–24:00,Inspect roadway geometry and traffic operations,53.0

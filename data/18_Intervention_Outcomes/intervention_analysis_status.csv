@@ -1,0 +1,13 @@
+type,status,source_records,candidate_treatment_sites,matched_projects_or_sites
+intersection,read,443.0,,
+corridor,read,1029.0,,
+intersection,geometry audit: nearby locations,20701.0,11495.0,
+intersection,"geometry audit: after distance, type, grade/overlap filters",,308.0,
+intersection,outside eligible completion years,,265.0,
+intersection,insufficient pre-period support or repeated site,,42.0,
+intersection,comparison evaluated,,308.0,1.0
+corridor,geometry audit: nearby locations,44687.0,24808.0,
+corridor,"geometry audit: after distance, type, grade/overlap filters",,9880.0,
+corridor,outside eligible completion years,,8773.0,
+corridor,insufficient pre-period support or repeated site,,1104.0,
+corridor,comparison evaluated,,9880.0,3.0

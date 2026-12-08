@@ -1,0 +1,5 @@
+level,project_id,treated,comparison,project_year,match_score,pre_total_treated,pre_total_comparison
+intersection,intersection:row-eyce_x43k-4uy8,I:BROOKLYN:593348:4502782,I:BROOKLYN:591427:4498745,2024,0.20067069546215124,8.0,10.0
+corridor,corridor:row-4vav.pvif~nku8,S:47932:73322,S:43191:88474,2023,0.1359670925661426,14.0,15.0
+corridor,corridor:row-5mep.wqrw-kk5s,S:41138:18156,S:50548:72679,2023,0.25,8.0,8.0
+corridor,corridor:row-wpxq~ux9m_6gfc,S:116954:22763,S:351:56176,2024,0.30019805929118926,6.0,7.0
