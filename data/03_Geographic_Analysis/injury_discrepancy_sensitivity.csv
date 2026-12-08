@@ -1,0 +1,9 @@
+target,strategy,city_capture,captured
+pedestrian_injuries,Original,0.13050666666666666,2447.0
+pedestrian_injuries,Exclude inconsistent,0.13056,2448.0
+cyclist_injuries,Original,0.20148102437519283,1959.0
+cyclist_injuries,Exclude inconsistent,0.20148102437519283,1959.0
+motorist_injuries,Original,0.09440773111632203,6643.0
+motorist_injuries,Exclude inconsistent,0.09419455695303063,6628.0
+injuries,Original,0.09760416034318785,9647.0
+injuries,Exclude inconsistent,0.0974928671158866,9636.0
