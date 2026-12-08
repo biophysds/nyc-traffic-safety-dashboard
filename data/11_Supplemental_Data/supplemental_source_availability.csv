@@ -1,0 +1,5 @@
+source,dataset_id,url,status,rows,expected_rows,sha256
+centerline,inkn-q76z,https://data.cityofnewyork.us/api/v3/views/inkn-q76z/query.geojson?accessType=DOWNLOAD,downloaded,122358,122358,55c2a40494ddb38a5276b40da151a06fa3d161cdb31714c695762f59449eed7c
+intersection_projects,shr7-eqdc,https://data.cityofnewyork.us/api/v3/views/shr7-eqdc/query.geojson?accessType=DOWNLOAD,downloaded,443,443,be6b831ce43c8d371a8c55ab9f88efc930768f9ae9d499e147e1b5d8601cdf83
+corridor_projects,if4c-w48d,https://data.cityofnewyork.us/api/v3/views/if4c-w48d/query.geojson?accessType=DOWNLOAD,downloaded,1029,1029,e0e401d45adacbefba60dc885f234ebcf6b1ce817b3e3b5b7943570bc878007c
+bike_routes,mzxg-pwib,https://data.cityofnewyork.us/api/v3/views/mzxg-pwib/query.geojson?accessType=DOWNLOAD,downloaded,29695,29695,365a4838e95dc54bb2ca82620d2d9e206d4021f940d09da4a91be19782fc5ee4

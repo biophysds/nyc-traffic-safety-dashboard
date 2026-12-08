@@ -1,0 +1,9 @@
+location_type,target,stricter_radius_m,matched_injuries,strict_matched_injuries,top25_overlap,broad_sites,strict_sites
+site_id,pedestrian_injuries,25,15183.0,15138.0,25,25004,24941
+site_id,cyclist_injuries,25,7728.0,7716.0,25,25004,24941
+site_id,motorist_injuries,25,43433.0,43213.0,25,25004,24941
+site_id,injuries,25,66344.0,66067.0,25,25004,24941
+segment_id,pedestrian_injuries,15,2698.0,2669.0,25,9587,9470
+segment_id,cyclist_injuries,15,1311.0,1305.0,25,9587,9470
+segment_id,motorist_injuries,15,20212.0,19943.0,25,9587,9470
+segment_id,injuries,15,24221.0,23917.0,25,9587,9470

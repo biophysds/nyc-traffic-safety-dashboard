@@ -1,0 +1,12 @@
+question,scope,finding,difference_in_captured_injuries,interpretation
+RQ1,intersection pedestrian_injuries,Historical 12-month injury burden vs collision frequency,29.0,Gain not established by block interval
+RQ1,intersection cyclist_injuries,Historical 12-month injury burden vs collision frequency,45.0,Retrospective gain supported by block interval
+RQ1,intersection motorist_injuries,Historical 12-month injury burden vs collision frequency,-40.0,Gain not established by block interval
+RQ1,intersection injuries,Historical 12-month injury burden vs collision frequency,-69.0,Gain not established by block interval
+RQ1,street pedestrian_injuries,Historical 12-month injury burden vs collision frequency,56.0,Retrospective gain supported by block interval
+RQ1,street cyclist_injuries,Historical 12-month injury burden vs collision frequency,39.0,Retrospective gain supported by block interval
+RQ1,street motorist_injuries,Historical 12-month injury burden vs collision frequency,-102.0,Gain not established by block interval
+RQ1,street injuries,Historical 12-month injury burden vs collision frequency,-111.0,Gain not established by block interval
+RQ2,citywide,44 replicated adjusted associations,,Conditional on reported collisions; not causal
+RQ2,location-time windows,0 replicated positive unadjusted local associations,,Sparse unsupported windows are excluded from factor-specific claims
+RQ3,grid/local/recurrent,"0 original grid, 0 local conventional, 0 recurrent outcomes accepted",,All are retrospective and must satisfy the prespecified screens

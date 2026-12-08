@@ -1,0 +1,49 @@
+year,level,reason,records
+2021,intersection,missing or identical street names,54215
+2021,intersection,matched,36135
+2021,intersection,outside distance or ambiguous,5830
+2021,intersection,street pair absent from network,4716
+2021,segment,ambiguous nearby compatible segments,52454
+2021,segment,missing primary street,28517
+2021,segment,matched,14780
+2021,segment,no compatible nearby segment,5145
+2022,intersection,missing or identical street names,49187
+2022,intersection,matched,33538
+2022,intersection,outside distance or ambiguous,5948
+2022,intersection,street pair absent from network,4408
+2022,segment,ambiguous nearby compatible segments,48580
+2022,segment,missing primary street,26559
+2022,segment,matched,13534
+2022,segment,no compatible nearby segment,4408
+2023,intersection,missing or identical street names,45611
+2023,intersection,matched,33132
+2023,intersection,outside distance or ambiguous,5949
+2023,intersection,street pair absent from network,4325
+2023,segment,ambiguous nearby compatible segments,46567
+2023,segment,missing primary street,25902
+2023,segment,matched,12540
+2023,segment,no compatible nearby segment,4008
+2024,intersection,missing or identical street names,39055
+2024,intersection,matched,34477
+2024,intersection,outside distance or ambiguous,5997
+2024,intersection,street pair absent from network,4169
+2024,segment,ambiguous nearby compatible segments,42648
+2024,segment,missing primary street,24956
+2024,segment,matched,12231
+2024,segment,no compatible nearby segment,3863
+2025,intersection,matched,39784
+2025,intersection,missing or identical street names,32645
+2025,intersection,outside distance or ambiguous,7455
+2025,intersection,street pair absent from network,3035
+2025,segment,ambiguous nearby compatible segments,42829
+2025,segment,missing primary street,24391
+2025,segment,matched,12288
+2025,segment,no compatible nearby segment,3411
+2026,intersection,missing or identical street names,32865
+2026,intersection,matched,31464
+2026,intersection,outside distance or ambiguous,5857
+2026,intersection,street pair absent from network,2667
+2026,segment,ambiguous nearby compatible segments,37119
+2026,segment,missing primary street,22352
+2026,segment,matched,10865
+2026,segment,no compatible nearby segment,2517
