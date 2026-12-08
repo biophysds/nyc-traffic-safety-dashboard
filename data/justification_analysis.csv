@@ -1,9 +1,0 @@
-decision,justification
-Outcome definition,Three separate injury counts; fatalities retained separately.
-Geography,Fixed metric grid avoids reliance on incomplete ZIP/street information; compare alternate origins and resolutions.
-Count regression,Nonnegative counts; conditional dispersion estimates and cluster-aware inference.
-Independent variables,Matched-row feature groups evaluated on 2023 validation.
-Forecast validation,Chronological splits and historical-only features; retrospective snapshot limitation.
-Model selection,Development-period configuration selection; all revised tests are retrospective because earlier results were examined.
-Prioritization,Equal number of locations and subsequent recorded injury capture.
-Practical significance,"Forecast acceptance requires skill, uncertainty, capture, delay robustness and interval coverage."

@@ -1,4 +1,0 @@
-question,hypothesis,result,evidence
-RQ1,Composite priorities improve future injury capture vs collision-frequency ranking,Not established,"Mean monthly gain -0.010; block interval [-0.013, -0.007]"
-RQ2,Adjusted associations with injuries persist across periods,Replicated adjusted associations found,44 replicated target-term associations (FDR and effect-size screen)
-RQ3,Historical-feature forecasts improve on strong baselines and support prioritization,No outcome met all acceptance criteria,0 of 3 outcomes met all predefined criteria
